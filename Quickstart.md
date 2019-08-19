@@ -40,4 +40,4 @@ The minimal project set you need to run OpenChrom is
 * `net.openchrom.rcp.compilation.community.product`
 * `openchrom.targetplatform`
 
-    ![pics/clean-workspace-01.png](pics/clean-workspace-01.png)
+    ![pics/minimal-workspace-01.png](pics/minimal-workspace-01.png)
