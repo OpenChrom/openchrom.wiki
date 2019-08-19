@@ -22,3 +22,19 @@ Welcome to the OpenChrom developer manual.
 0. Wait until it is resolved and click on *Set as Active Target Platform*.
 
     ![pics/workspace-01.png](pics/target-set-01.png)
+
+0. All compile errors should be gone.
+
+0. Press <kbd>strg</kbd> + <kbd>shift</kbd> + <kbd>R</kbd> to open the product definition.
+
+    ![pics/workspace-01.png](pics/openchrom-product-01.png)
+
+0. Press the run or debug button to start OpenChrom.
+
+    ![pics/workspace-01.png](pics/openchrom-welcome-01.png)
+
+OpenChrom is now running from the sources. You can now import your own Plug-in into the workspace or take a look at the existing sources.
+
+**Tipp:** You don't need to import all projects into your workspace. We recommend to import only those projects you are also working on.
+The minimal project set you need to run OpenChrom is
+* 
