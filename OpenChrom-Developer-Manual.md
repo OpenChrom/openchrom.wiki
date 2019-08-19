@@ -35,7 +35,7 @@ Welcome to the OpenChrom developer manual.
 
 OpenChrom is now running from the sources. You can now import your own Plug-in into the workspace or take a look at the existing sources.
 
-##Tipp##
+## Tipp
 
 You don't need to import all projects into your workspace. We recommend to import only those projects you are also working on.
 
