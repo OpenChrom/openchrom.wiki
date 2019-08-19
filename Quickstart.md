@@ -24,7 +24,7 @@
 
 0. Press <kbd>strg</kbd> + <kbd>shift</kbd> + <kbd>R</kbd> to open the product definition.
 
-    ![pics/workspace-01.png](pics/openchrom-product-01.png)
+    ![pics/open-product-01.png](pics/open-product-01.png)
 
 0. Press the run or debug button to start OpenChrom.
 
