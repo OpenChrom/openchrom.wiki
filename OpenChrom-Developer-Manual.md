@@ -3,5 +3,22 @@ Welcome to the OpenChrom developer manual.
 # Quickstart
 ## Build and run from source
 
-0. Clone the OpenChrom repository `git clone git@github.com:OpenChrom/openchrom.git`.
-0. Start the [Eclipse IDE](https://www.eclipse.org/eclipseide/), preferably with a fresh workspace.
+0. Clone the OpenChrom repository: `git clone git@github.com:OpenChrom/openchrom.git`.
+0. `cd` into `openchrom` and make sure you are on the `develop` branch: ` git checkout develop`. 
+0. Start the [Eclipse RCP IDE](https://www.eclipse.org/downloads/packages/release/oxygen/3a/eclipse-rcp-and-rap-developers), preferably with a fresh workspace.
+0. Use the *Import Existing Projects* Wizard to import all project into the workspace. Make sure you select *Search for nested projects* to see all projects.
+
+    ![pics/clean-workspace-01.png](pics/clean-workspace-01.png)
+    ![pics/import-existing-projects-01.png](pics/import-existing-projects-01.png)
+
+0. After the import, all projects should appear in your Project Explorer.
+
+    ![pics/workspace-01.png](pics/workspace-01.png)
+
+0. Press <kbd>strg</kbd> + <kbd>shift</kbd> + <kbd>R</kbd> to open the target platform definition.
+
+    ![pics/workspace-01.png](pics/open-target-01.png)
+
+0. Wait until it is resolved and click on *Set as Active Target Platform*.
+
+    ![pics/workspace-01.png](pics/target-set-01.png)
