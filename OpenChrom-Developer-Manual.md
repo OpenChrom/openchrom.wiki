@@ -1,3 +1,5 @@
+Welcome to the OpenChrom developer manual.
+
 # Quickstart
 ## Build and run from source
 
