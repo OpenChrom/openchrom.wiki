@@ -30,7 +30,7 @@
 
     ![pics/workspace-01.png](pics/openchrom-welcome-01.png)
 
-OpenChrom is now running from the sources. You can now import your own Plug-in into the workspace or take a look at the existing sources.
+OpenChrom is now running from sources. You can now import your own Plug-in into the workspace or take a look at the existing sources.
 
 # Tipp
 
