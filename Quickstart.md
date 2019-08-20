@@ -1,4 +1,4 @@
-# Build and run from source
+# Build and run OpenChrom Community Edition from source
 
 0. Clone the OpenChrom repository: `git clone git@github.com:OpenChrom/openchrom.git`.
 0. `cd` into `openchrom` and make sure you are on the `develop` branch: ` git checkout develop`. 
