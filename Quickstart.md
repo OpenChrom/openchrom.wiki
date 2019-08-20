@@ -32,7 +32,7 @@
 
 OpenChrom is now running from sources. You can now import your own Plug-in into the workspace or take a look at the existing sources.
 
-# Tipp
+# Tip
 
 You don't need to import all projects into your workspace. We recommend to import only those projects you are also working on.
 
