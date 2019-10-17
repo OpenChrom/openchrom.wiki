@@ -28,8 +28,3 @@ Likewise, there is currently no user-interaction possible for the different proc
 
 OpenChrom's NMR-processors are also available as [KNIME](https://www.knime.com/) nodes. Please refer to [this project](https://github.com/OpenChrom/knimeconnector) for more information.
 
-# ToDo
-
-+ Option to provide settings/ parameters to processing methods
-+ Option to perform some of the processing interactively
-
