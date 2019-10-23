@@ -28,33 +28,33 @@ Likewise, there is currently no user-interaction possible for the different proc
 
 The following screenshots illustrate NMR-batch-processing on the example of JCamp-DX files.
 
-     ![batch](pics/batch-01.png)
+![batch](pics/batch-01.png)
      
-     ![batch](pics/batch-02.png)
+![batch](pics/batch-02.png)
      
-     ![batch](pics/batch-03.png)
+![batch](pics/batch-03.png)
      
-     ![batch](pics/batch-04.png)
+![batch](pics/batch-04.png)
      
-     ![batch](pics/batch-05.png)
+![batch](pics/batch-05.png)
      
-     ![batch](pics/batch-06.png)
+![batch](pics/batch-06.png)
      
-     ![batch](pics/batch-07.png)
+![batch](pics/batch-07.png)
      
-     ![batch](pics/batch-08.png)
+![batch](pics/batch-08.png)
      
-     ![batch](pics/batch-09.png)
+![batch](pics/batch-09.png)
      
-     ![batch](pics/batch-10.png)
+![batch](pics/batch-10.png)
      
-     ![batch](pics/batch-11.png)
+![batch](pics/batch-11.png)
      
-     ![batch](pics/batch-12.png)
+![batch](pics/batch-12.png)
      
-     ![batch](pics/batch-13.png)
+![batch](pics/batch-13.png)
      
-     ![batch](pics/batch-14.png)
+![batch](pics/batch-14.png)
           
 ---
 
