@@ -1,4 +1,4 @@
-This pages provide you with some information on how to batch-process data using OpenChrom.
+This page provides you with some information on how to batch-process data using OpenChrom.
 
 # Batch Process
 
