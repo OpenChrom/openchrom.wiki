@@ -24,7 +24,8 @@ From the *Welcome* Perspective, select the _**NMR**_ tile to open the *NMR* Pers
 ## Batch-Processing
 
 OpenChrom offers batch-processing for most types of data.
-See [here](https://wiki.openchrom.net/index.php/Batch_Processing) for more information.
+
+#### [Batch Processing.md](Batch Processing)
 
 ## Statistics
 
