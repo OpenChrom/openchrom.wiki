@@ -1,8 +1,8 @@
-This pages provides you with some information on how to batch-process data using OpenChrom.
+This pages provide you with some information on how to batch-process data using OpenChrom.
 
 # Batch Process
 
-This section shows an example how to convert file manually and via the batch process. But the batch process can be also used to process chromatograms in various ways.
+This section shows an example how to convert files manually and via the batch process. But the batch process can be also used to process chromatograms in various other ways.
 
 ## Convert manually
 
@@ -17,7 +17,7 @@ You can convert chromatograms by opening the files via the "Data Explorer" and t
 
 ## Convert batchwise
 
-Alternatively, use the batch process to convert files automatically.
+Alternatively, use the batch process to convert chromatograms automatically.
 
 ![batch-convert](pics/batch-convert-01.png)
 
