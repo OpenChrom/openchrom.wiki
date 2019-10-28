@@ -1,6 +1,6 @@
 This pages provides you with some information on how to pre-process NMR data using OpenChrom.
 
-# From a FID signal to a NMR-Spektrum
+# From a FID signal to an NMR-Spektrum
 
 0. Start OpenChrom Communtiy Edition and select the *NMR-Perspective*. If the perspective is not available, it can be added via *+Add shortcut*.
 
