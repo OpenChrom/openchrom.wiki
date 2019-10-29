@@ -9,6 +9,8 @@ From the *Welcome* Perspective, select the _**Data Analysis**_ tile to open the 
 
 #### [Peak Detection](Peak-Detection)
 
+#### [AMDIS](Peak-Detection-AMDIS)
+
 #### [Peak Integration](Peak-Integration)
 
 #### [Peak-Identification](Peak-Identification)
