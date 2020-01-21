@@ -4,9 +4,6 @@ Welcome to the OpenChrom user manual. Here you can find help on the following to
 
 ### [Keyboard and Mouse](Keyboard-and-Mouse)
 
-* **Select a scan**: Double click into the chromatogram editor.
-* **Select a peak**: <kbd>STRG</kbd>+<kbd>ALT</kbd> double click.
-
 ## Chromatography and Mass Spectrometry
 Right after starting OpenChrom, you will see the *Welcome* Perspective with tiles for the most common tasks. 
 
