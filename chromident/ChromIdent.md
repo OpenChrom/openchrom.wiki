@@ -36,6 +36,12 @@ To de-noise the result a bit, it is advisable to do some peak filtering.
 
 ![pics/filtered-chromatogram.png](pics/filtered-chromatogram.png)
 
+## Peak Identification
+
+This step is not necessarily required. Nevertheless, peak identification is performed for this data set for illustration purposes on how peak annotations are handled within ChromIdent.
+
+For this data set, [peak identification via the NIST Mass Spectral Library]() is used.
+
 # Direct Chromatogram Comparison
 
 ChromIdent is able to perform powerful chromatogram matches against a chromatogram library but provides a direct comparison mode as well.
