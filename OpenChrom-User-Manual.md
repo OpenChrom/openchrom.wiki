@@ -4,6 +4,8 @@ Welcome to the OpenChrom user manual. Here you can find help on the following to
 
 ### [Keyboard and Mouse](Keyboard-and-Mouse)
 
+### [List of Views](List-of-Views)
+
 ## Chromatography and Mass Spectrometry
 Right after starting OpenChrom, you will see the *Welcome* Perspective with tiles for the most common tasks. 
 
@@ -37,3 +39,4 @@ OpenChrom offers batch-processing for most types of data.
 
 OpenChrom offers tools for statistical analysis.
 #### [PCA](PCA)
+
