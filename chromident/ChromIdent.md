@@ -70,16 +70,29 @@ The *Results* view explains the match quality numerically. It contains a table w
 Columns:
 
 0. **Union**
-    The union score is calculated over all peaks from **query** and **matched**/ **library** chromatogram. It is a good overall match quality measure.
+    The union score is calculated over all peaks from **query** and *Match Source*. It is a good overall match quality measure.
 0. **Forward**
     The forward score is calculated over all peaks from the **query** chromatogram.
 0. **Intersection**
+    The intersection score is calculated over all peaks that match.
 0. **Reverse**
+    The reverse score is calculated over all peaks from the **matched**/**library** chromatogram.
 0. **Marker Peaks**
+    Only meaningful when matching against a reasonable large library. It is the number of peaks, that have been identified exclusively for one sample only.
 0. **Ambiguous Peaks**
+    Only meaningful when matching against a reasonable large library. It is the number of peaks, that have been identified in more than one distinct sample.
 0. **Unidentified Peaks**
+    The number of peaks in the query chromatogram that could not match to any peaks in the *Match Source*.
+
+Union, Forward, Intersection and Reverse scores are in the range of 0 to 100.
 
 **Careful:** Columns should show a tooltip displaying the total number of peaks that were considered for score calculation. **The lower this number, the less meaningful is the score.**
+
+## Examples
+
+### Identifying a Compound Mixture Against a Library of Pure Compounds
+
+### Identifying a Compound Mixture Against a Library of Compounds Mixtures
 
 # Building a Database
 
@@ -89,6 +102,8 @@ Columns:
 
 # Terminology
 
+0. **Match Source**
+    Either a single chromatogram or a library. 
 0. **Origin**
     The source of a chromatogram, for example a data file.
 0. **Sample**
