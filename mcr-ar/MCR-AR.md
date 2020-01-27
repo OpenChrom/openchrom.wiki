@@ -1,6 +1,8 @@
 # MCR-AR Peak Detection and Deconvolution
 
-MCR-AR is a commercially available extension, that features a peak detection and deconvolution based on Multivariate Curve Resolution with Alternating Regression. This extension is strongly inspired by work or Karjalainen in the 80's and later implementations of Karjalainens algorithms published by other groups (Jonsson et al. 2005, Anal. Chem. 2005, 77, 17, 5635-5642), (Gerber et al. 2012, JAAP 95:95–100).
+MCR-AR is a commercially available extension, that features a peak detection and deconvolution based on Multivariate Curve Resolution with Alternating Regression. 
+
+This extension is strongly inspired by work of Karjalainen in the 80's and later implementations of Karjalainens algorithms by other groups (Jonsson et al. 2005, Anal. Chem. 2005, 77, 17, 5635-5642), (Gerber et al. 2012, JAAP 95:95–100). A significant difference to the aforementioned  implementations is that the extension offered by Lablicate provides peak detection and deconvolution in individual, single chromatograms.
 
 ## Overview of the MCR-AR Algorithm
 ![flowchart](pics/mcrar_simplified.png)
