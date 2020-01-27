@@ -31,4 +31,6 @@ Before the maximum number of peaks is obtained, the main loop can also stopped w
 ### Output Data
 The raw output from the MCR-AR algorithm consists of two data tables with chromatographic profiles and mass-spectra. From these tables, the peak table in OpenChrom is populated.
 
-Find more information [here](https://lablicate.com/marketplace/extensions/mcr-ar).
+---
+
+MCR-AR is a commercial OpenChrom extension. A license and download link can be requested [here](https://lablicate.com/marketplace/extensions/mcr-ar).
