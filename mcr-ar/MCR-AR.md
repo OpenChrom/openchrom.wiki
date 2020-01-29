@@ -12,10 +12,12 @@ This extension is strongly inspired by work of Karjalainen in the 80's and later
 MCR-AR uses as input data segments of 50 to 500 scans. The main property of a 'good' such segment is that it should not cut a potential peak apart. Currently two main methods are available to automatically determine appropriate analysis segments: 
 
 1. Noise Segements
-There are a number of methodologies to identify segments of an analytical signal as noise. The noise segment detection currently implements two algorithms, from 'Dyson' and from 'Stein'. They determine segments in the chromatogram where the signal is considered to consist only of noise, hence such segments are well suited as edge of an MCR-AR analysis segment. 
+
+   There are a number of methodologies to identify segments of an analytical signal as noise. The noise segment detection currently implements two algorithms, from 'Dyson' and from 'Stein'. They determine segments in the chromatogram where the signal is considered to consist only of noise, hence such segments are well suited as edge of an MCR-AR analysis segment. 
 
 2. Local Minima Scans
-This classifier detects local minima in the total ion chromatogram using the first derivate of the signal. A couple of parameters can be used to adjust the sensitivity of this algorithm.
+
+   This classifier detects local minima in the total ion chromatogram using the first derivate of the signal. A couple of parameters can be used to adjust the sensitivity of this algorithm.
 
 Both _Noise Segments_ and _First Derivate Local Minima_ algorithms are implemented as _OpenChrom Chromatogram Classifier_ that can be run independently of the MCR-AR method. The results are presented in the OpenChrom _Measurement Results_ Tab and when selected, visualised in the chromatogram view. On starting MCR-AR, the processor checks whether analysis segments have been determined already. If not, the _Local Minima Scans_ classifier is used by default to obtain edges for setting analysis segments. The only settings for Analysis Segment determination is the **Minimum Analysis Segment Width** that can be chosen between 50 and 500 scans.
 
