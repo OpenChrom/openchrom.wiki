@@ -63,6 +63,8 @@ ChromIdent is able to perform powerful chromatogram matches against a chromatogr
 
 # Interpretation of Results
 
+## Results View
+
 ![pics/match-explained-results.png](pics/match-explained-results.png)
 
 The *Results* view explains the match quality numerically. It contains a table with multiple columns and rows. Every row represents one matched *Sample*. Every sample row is a summary of all *Origins* that constitute to this sample (for an explanation of terms, please take a look at [the terminology section](#Terminology)).
@@ -88,6 +90,12 @@ Union, Forward, Intersection and Reverse scores are in the range of 0 to 100.
 
 **Careful:** Columns should show a tooltip displaying the total number of peaks that were considered for score calculation. **The lower this number, the less meaningful is the score.**
 
+## Peak List
+The *Peak List* view contains a table with all *Query Peaks* and all *Library Peaks*. Every row contains one peak (match). If the according peak could be matched, the row can be expanded. In this case, the root element is the *Query Peak*. Rows on the first expansion level show matched Library Peaks. The row on the next expansion level shows all Reference Peaks grouped into this Library Peak.
+
+## Scan Compare
+The *Scan Compare* view shows the *Query Peak*'s mass spectrum (red, upper side) and the *Library Peak*'S mass spectrum (black, lower side).
+
 ## Examples
 
 ### Identifying a Compound Mixture Against a Library of Pure Compounds
@@ -108,9 +116,14 @@ Union, Forward, Intersection and Reverse scores are in the range of 0 to 100.
     The source of a chromatogram, for example a data file.
 0. **Sample**
     An analytical meaningful unit, for example a *Species*. Can consist of multiple *Origins*, for example if multiple replicates have been measured for the same species.
-
-
- 
+0. **Query Chromatogram** 
+    A chromatogram that is matched against a *Match Source*.
+0. **Query Peak**
+    A *Query Chromatograms*'s peak.
+0. **Library Peak**
+    A peak already contained in the library.
+0. **Reference Peak**
+    A Peak that has been assigned to a *Library Peak*. A *Library Peak* may contain multiple *Reference Peak*s but only one from each Origin.
  
  
 
