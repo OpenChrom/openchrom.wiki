@@ -27,7 +27,7 @@ From the *Welcome* Perspective, select the _**Data Analysis**_ tile to open the 
 
 From the *Welcome* Perspective, select the _**NMR**_ tile to open the *NMR* Perspective.
 
-#### [NMR Pre-Processing](NMR-Pre-Processing)
+#### [NMR Processing](NMR-Processing)
 
 ## Batch-Processing
 
