@@ -61,6 +61,8 @@ ChromIdent is able to perform powerful chromatogram matches against a chromatogr
 
 ![pics/chromatogram-match-green-02.png](pics/chromatogram-match-green-02.png)
 
+# Matching Against a Library
+
 # Interpretation of Results
 
 ## Results View
@@ -103,10 +105,6 @@ The *Scan Compare* view shows the *Query Peak*'s mass spectrum (red, upper side)
 ### Identifying a Compound Mixture Against a Library of Compounds Mixtures
 
 # Building a Database
-
-# User Interface
-
-## [List of Views](List-of-Views)
 
 # Terminology
 
