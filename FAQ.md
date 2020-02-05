@@ -12,6 +12,10 @@
    + MacOS (Java installation required)
    + Linux
 
-+ *I cannot unzip the download, Windows reports 'File Path too Long', what can I do?*
++ *I cannot unzip the download, Windows reports `File Path too Long`, what can I do?*
 
    Try to extract to a more shallow directory or use another program for unzipping, for example [7-Zip](https://www.7-zip.org/).
+
++ *I cannot open OpenChrom, I get the following error: `cannot be opened because the developer cannot be verified`*
+
+    Please have a look at the [MacOS user guide](https://support.apple.com/en-vn/guide/mac-help/mh40616/mac).
