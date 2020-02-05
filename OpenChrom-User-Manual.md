@@ -29,14 +29,18 @@ From the *Welcome* Perspective, select the _**NMR**_ tile to open the *NMR* Pers
 
 ## [NMR Processing](NMR-Processing)
 
-### Batch-Processing
+# Batch-Processing
 
 OpenChrom offers batch-processing for most types of data.
 
-### [Batch Processing](Batch-Processing)
+## [Batch Processing](Batch-Processing)
 
-## Statistics
+# Statistics
 
 OpenChrom offers tools for statistical analysis.
-### [PCA](PCA)
+## [PCA](PCA)
+
+# Frequently Asked Questions
+
+Please also have a look at our [FAQ](FAQ).
 
