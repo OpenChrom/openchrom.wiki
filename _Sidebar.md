@@ -5,6 +5,7 @@
 #### Documentation
 
 + [User Manual](OpenChrom-User-Manual)
+    + [FAQ](FAQ)
 + [Developer Manual](OpenChrom-Developer-Manual)
 
 #### Commercial Extensions
