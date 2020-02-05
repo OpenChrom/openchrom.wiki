@@ -9,7 +9,7 @@
 + *Which operating systems are supported?*
 
    + Windows
-   + MacOS
+   + MacOS (Java installation required)
    + Linux
 
 + *I cannot unzip the download, Windows reports 'File Path too Long', what can I do?*
