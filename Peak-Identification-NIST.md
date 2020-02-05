@@ -14,4 +14,10 @@ You are all set now to use the NIST Peak Identifier from the context menu.
 
 ![nist-identifier](pics/context-menu-nist-peak-identifier.png)
 
+Make sure you run a [Peak Detection](https://github.com/OpenChrom/openchrom/wiki/OpenChrom-User-Manual#peak-detection) first.
+
+---
+
+See also [Peak Detektion](https://github.com/OpenChrom/openchrom/wiki/OpenChrom-User-Manual#peak-detection) and [Peak Integration](https://github.com/OpenChrom/openchrom/wiki/OpenChrom-User-Manual#peak-integration).
+
 
