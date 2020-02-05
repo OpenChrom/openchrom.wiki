@@ -18,6 +18,10 @@ Make sure you run a [Peak Detection](https://github.com/OpenChrom/openchrom/wiki
 
 ---
 
-See also [Peak Detektion](https://github.com/OpenChrom/openchrom/wiki/OpenChrom-User-Manual#peak-detection) and [Peak Integration](https://github.com/OpenChrom/openchrom/wiki/OpenChrom-User-Manual#peak-integration).
+This is part of the [Peak Identification](https://github.com/OpenChrom/openchrom/wiki/Peak-Identification) workflow.
+
+Workflow orientation:
+
+[Peak Detektion](https://github.com/OpenChrom/openchrom/wiki/OpenChrom-User-Manual#peak-detection) &rarr; [Peak Integration](https://github.com/OpenChrom/openchrom/wiki/OpenChrom-User-Manual#peak-integration) &rarr; **[Peak Identification](https://github.com/OpenChrom/openchrom/wiki/Peak-Identification)**.
 
 
