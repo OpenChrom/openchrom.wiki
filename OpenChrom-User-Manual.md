@@ -42,5 +42,5 @@ OpenChrom offers tools for statistical analysis.
 
 # Frequently Asked Questions
 
-Please also have a look at our [FAQ](FAQ).
+For frequently asked questions and known issues, please also have a look at our [FAQ](FAQ).
 
