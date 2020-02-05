@@ -2,7 +2,7 @@ OpenChrom offers different approaches to *identify* peaks, that is, assigning me
 
 Relevant views:
 
-+ Peak/ Scan List.
++ Peak/ Scan List
 + Peak Traces
 + Targets
 + Peak Chart
