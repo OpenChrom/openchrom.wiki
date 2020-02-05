@@ -8,6 +8,6 @@
 
 + *Which operating systems are supported?*
 
- + Windows
- + MacOS
- + Linux
+   + Windows
+   + MacOS
+   + Linux
