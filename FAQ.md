@@ -11,3 +11,7 @@
    + Windows
    + MacOS
    + Linux
+
++ *I cannot unzip the download, Windows reports 'File Path too Long', what can I do?*
+
+   Try to extract to a more shallow directory or use another program for unzipping, for example [7-Zip](https://www.7-zip.org/).
