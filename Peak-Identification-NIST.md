@@ -18,7 +18,7 @@ Make sure you run a [Peak Detection](https://github.com/OpenChrom/openchrom/wiki
 
 ---
 
-This is part of the [Peak Identification](https://github.com/OpenChrom/openchrom/wiki/Peak-Identification) workflow.
+These steps are part of the [Peak Identification](https://github.com/OpenChrom/openchrom/wiki/Peak-Identification) workflow.
 
 Workflow orientation:
 
