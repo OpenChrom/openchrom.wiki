@@ -4,7 +4,7 @@
 
 + *Will OpenChrom be able to read my data?*
   
-  Give it a try! We are constantly improving data reading and add support for new file formats.
+  Give it a try! We are improving data reading and add support for new file formats constantly.
 
 + *Which operating systems are supported?*
 
