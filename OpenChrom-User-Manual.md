@@ -21,6 +21,8 @@ From the *Welcome* Perspective, select the _**Data Analysis**_ tile to open the 
 
 ## [Displaying a Selected Ion Chromatogram](Selected-Ion-Chromatogram)
 
+## [Quantitation Internal Standards](Quantitation-ISTD)
+
 ## [Quantitation External Standards](Quantitation-ESTD)
 
 # NMR-Spectroscopy
