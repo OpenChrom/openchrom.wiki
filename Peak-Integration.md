@@ -1,0 +1,1 @@
+OpenChrom offers various ways to integrate peaks.
