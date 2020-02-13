@@ -1,0 +1,1 @@
+In this case, an example for one peak is explained. It's also possible to use several peaks as internal standards.
