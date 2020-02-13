@@ -1,0 +1,1 @@
+This page describes how to run a principal component analysis (PCA).
