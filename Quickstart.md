@@ -38,6 +38,6 @@ You don't need to import all projects into your workspace. We recommend to impor
 
 The minimal project set you need to run OpenChrom is
 * `net.openchrom.rcp.compilation.community.product`
-* `openchrom.targetplatform`
+* `net.openchrom.targetplatform`
 
     ![pics/minimal-workspace-01.png](pics/minimal-workspace-01.png)
