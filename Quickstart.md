@@ -1,43 +1,43 @@
-# Build and run OpenChrom Community Edition from source
+# OpenChrom Community Edition
 
-0. Clone the OpenChrom repository: `git clone git@github.com:OpenChrom/openchrom.git`.
-0. `cd` into `openchrom` and make sure you are on the `develop` branch: ` git checkout develop`. 
-0. Start the [Eclipse RCP IDE](https://www.eclipse.org/downloads/packages/release/oxygen/3a/eclipse-rcp-and-rap-developers) (Photon or newer are recommended), preferably with a fresh workspace.
-0. Use the *Import Existing Projects* Wizard to import all project into the workspace. Make sure you select *Search for nested projects* to see all projects.
+0. Download the Eclipse Installer:
 
-    ![pics/clean-workspace-01.png](pics/clean-workspace-01.png)
-    ![pics/import-existing-projects-01.png](pics/import-existing-projects-01.png)
+    [Eclipse Installer](https://www.eclipse.org/downloads)
 
-0. After the import, all projects should appear in your Project Explorer.
+0. Install the "Eclipse IDE for RCP and RAP Developers" package:
 
-    ![pics/workspace-01.png](pics/workspace-01.png)
+    ![pics/eclipse-installer-02.png](pics/eclipse-installer-01.png)
 
-0. Press <kbd>strg</kbd> + <kbd>shift</kbd> + <kbd>R</kbd> to open the target platform definition.
+    ![pics/eclipse-installer-02.png](pics/eclipse-installer-02.png)
 
-    ![pics/workspace-01.png](pics/open-target-01.png)
+0. Clone the repositories via the "Git Repositories" view in the Eclipse IDE:
 
-0. Wait until it is resolved and click on *Set as Active Target Platform*.
+    * `git clone git@github.com:OpenChrom/openchrom.git`
+    * `git clone git@github.com:OpenChrom/bundlejre.git`
 
-    ![pics/workspace-01.png](pics/target-set-01.png)
+0. The minimal project set you need to run OpenChrom e.g. on Linux is:
+
+    * `net.openchrom.jre.feature`
+    * `net.openchrom.jre.linux.gtk.x86_64.feature`
+    * `net.openchrom.platform.feature`
+    * `net.openchrom.rcp.compilation.community.product`
+    * `net.openchrom.targetplatform`
+
+0. You don't need to import all projects into your workspace. We recommend to import only projects you'd like to work with. Use the *Import Existing Projects* Wizard to import bundles into the workspace.
+
+    ![pics/workspace-import-projects-01.png](pics/workspace-import-projects-01.png)
+
+    ![pics/workspace-import-projects-02.png](pics/workspace-import-projects-02.png)
+
+0. Select the specific JRE fragment of your operating system.
+
+0. Select the target platform via the preferences dialog.
+
+    ![pics/target-platform-01.png](pics/target-platform-01.png)
 
 0. All compile errors should be gone.
 
-0. Press <kbd>strg</kbd> + <kbd>shift</kbd> + <kbd>R</kbd> to open the product definition.
-
-    ![pics/open-product-01.png](pics/open-product-01.png)
-
 0. Press the run or debug button to start OpenChrom.
 
-    ![pics/workspace-01.png](pics/openchrom-welcome-01.png)
+    ![pics/openchrom-welcome-01.png](pics/openchrom-welcome-01.png)
 
-OpenChrom is now running from sources. You can now import your own Plug-in into the workspace or take a look at the existing sources.
-
-## Minimum Project Setup
-
-You don't need to import all projects into your workspace. We recommend to import only those projects you are also working on.
-
-The minimal project set you need to run OpenChrom is
-* `net.openchrom.rcp.compilation.community.product`
-* `net.openchrom.targetplatform`
-
-    ![pics/minimal-workspace-01.png](pics/minimal-workspace-01.png)
