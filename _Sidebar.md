@@ -8,5 +8,5 @@
 
 #### Commercial Extensions
 
-+ [ChromIdent](chromident/ChromIdent)
-+ [MCR-AR](mcr-ar/MCR-AR)
++ [ChromIdent](chromident)
++ [MCR-AR](mcr-ar)
