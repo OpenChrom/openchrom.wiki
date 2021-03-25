@@ -1,7 +1,5 @@
 #### [Home](Home)
 
-#### Project Management
-
 #### Documentation
 
 + [User Manual](OpenChrom-User-Manual)
