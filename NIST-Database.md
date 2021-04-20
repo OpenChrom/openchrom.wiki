@@ -1,5 +1,3 @@
-# NIST Database
-
 OpenChrom can be configured to perform peak identification by searching the NIST Mass Spectral and Retention Index Libraries.
 
 The [NIST MS Search Demo](https://chemdata.nist.gov/mass-spc/ms-search/) can be used to evaluate with a limited dataset.
