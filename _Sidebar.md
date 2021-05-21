@@ -2,9 +2,9 @@
 
 #### Documentation
 
-+ [User Manual](OpenChrom-User-Manual)
-    + [FAQ](FAQ)
-+ [Developer Manual](OpenChrom-Developer-Manual)
++ [Users](users)
+    + [FAQ](faq)
++ [Developers](developers)
 
 #### Commercial Extensions
 
