@@ -1,0 +1,23 @@
+# 1.4.0
+## 202105271247
+
+* Fixed peak integration for WSD chromatograms. [ChemClipse#620](https://github.com/eclipse/chemclipse/issues/620)
+* Fixed the NMR perspective not resetting properly. [OpenChrom#110](https://github.com/OpenChrom/openchrom/pull/110)
+* Added read support for the `.mz5` file format. [OpenChrom#111](https://github.com/OpenChrom/openchrom/pull/111)
+* Fixed the molecule view being disabled by default. [ChemClipse#619](https://github.com/eclipse/chemclipse/issues/619)
+* Added support for profiles inside process methods. [ChemClipse#617](https://github.com/eclipse/chemclipse/issues/618)
+* Fixed ruler mode in the chromatogram overlay disturbing the other modes. [ChemClipse#616](https://github.com/eclipse/chemclipse/issues/616)
+* Added chromatogram overlay hotkeys to the integrated help system. [ChemClipse#613](https://github.com/eclipse/chemclipse/pull/613)
+* Added a right-click menu entry to refresh the `Data Explorer`. ​[ChemClipse#610](https://github.com/eclipse/chemclipse/pull/610)
+* Added icons for `Data Explorer` file/folder open with right-click actions. ​[ChemClipse#610](https://github.com/eclipse/chemclipse/pull/610)
+* Added support for HPLC-DAD Converter files in the `.arw` format. [ChemClipse#611](https://github.com/eclipse/chemclipse/issues/611)
+* Fixed shifting Y-axis in a chromatogram overlay changes the x-axis units. [ChemClipse#606](https://github.com/eclipse/chemclipse/issues/606)/[OpenChrom#109](https://github.com/OpenChrom/openchrom/issues/109)
+* Increased the limits for highest and lowest setting on the High/Low Pass Peaks filter. [ChemClipse#605](https://github.com/eclipse/chemclipse/issues/605)
+* Increased the limits for highest and lowest setting on the High/Low Pass Ions filter. [ChemClipse#604](https://github.com/eclipse/chemclipse/issues/604)
+* Added support to remember the table width in the user preferences. [ChemClipse#596](https://github.com/eclipse/chemclipse/issues/596)
+* Added a `Close` and `Close All` entry to the `File` menu. [ChemClipse#600](https://github.com/eclipse/chemclipse/pull/600)
+* Fixed `Project Explorer` being used twice. Renamed to `Workspace`. [ChemClipse#597](https://github.com/eclipse/chemclipse/pull/597)
+* Fixed `Welcome` and `Logging` perspectives not resetting properly ​[ChemClipse#598](https://github.com/eclipse/chemclipse/pull/598)
+* Added a dialog reminding the user that a restart is required when installing assets. [ChemClipse#595](https://github.com/eclipse/chemclipse/issues/595)
+
+## 20210513
