@@ -19,5 +19,6 @@
 * Fixed `Project Explorer` being used twice. Renamed to `Workspace`. [ChemClipse#597](https://github.com/eclipse/chemclipse/pull/597)
 * Fixed `Welcome` and `Logging` perspectives not resetting properly ​[ChemClipse#598](https://github.com/eclipse/chemclipse/pull/598)
 * Added a dialog reminding the user that a restart is required when installing assets. [ChemClipse#595](https://github.com/eclipse/chemclipse/issues/595)
+* Added support to reset mappings in the `Chromatogram Overlay`. [SWTChart#235](https://github.com/eclipse/swtchart/issues/235)
 
 ## 20210513
