@@ -10,7 +10,7 @@
 * Added chromatogram overlay hotkeys to the integrated help system. [ChemClipse#613](https://github.com/eclipse/chemclipse/pull/613)
 * Added a right-click menu entry to refresh the `Data Explorer`. ​[ChemClipse#610](https://github.com/eclipse/chemclipse/pull/610)
 * Added icons for `Data Explorer` file/folder open with right-click actions. ​[ChemClipse#610](https://github.com/eclipse/chemclipse/pull/610)
-* Added support for HPLC-DAD Converter files in the `.arw` format. [ChemClipse#611](https://github.com/eclipse/chemclipse/issues/611)
+* Added support for HPLC-DAD instrument files in the `.arw` format. [ChemClipse#611](https://github.com/eclipse/chemclipse/issues/611)
 * Fixed shifting Y-axis in a chromatogram overlay changes the x-axis units. [ChemClipse#606](https://github.com/eclipse/chemclipse/issues/606)/[OpenChrom#109](https://github.com/OpenChrom/openchrom/issues/109)
 * Increased the limits for highest and lowest setting on the High/Low Pass Peaks filter. [ChemClipse#605](https://github.com/eclipse/chemclipse/issues/605)
 * Increased the limits for highest and lowest setting on the High/Low Pass Ions filter. [ChemClipse#604](https://github.com/eclipse/chemclipse/issues/604)
