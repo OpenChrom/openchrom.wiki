@@ -1,4 +1,11 @@
 # 1.4.0
+## 202106080414
+* Added support for [.gaml](http://www.gaml.org/) files containing LC/GC-CSD/MSD/WSD, NMR or FT-IR data. [OpenChrom#113](https://github.com/OpenChrom/openchrom/pull/113)
+* Fixed the unit for IR spectra. [ChemClipse#621](https://github.com/eclipse/chemclipse/pull/621)
+* Enabled the `Molecule` view by default. [ChemClipse#619](https://github.com/eclipse/chemclipse/issues/619)
+* Improved editing of ISTD and classifiers in the `Peak/Scan List`. [ChemClipse#622](https://github.com/eclipse/chemclipse/issues/622)
+* Fixed potential crashes in the CSV reader (MSD). [ChemClipse#624](https://github.com/eclipse/chemclipse/issues/624)
+
 ## 202105271247
 
 * Fixed peak integration for WSD chromatograms. [ChemClipse#620](https://github.com/eclipse/chemclipse/issues/620)
