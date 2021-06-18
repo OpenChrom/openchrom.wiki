@@ -1,4 +1,10 @@
 # 1.4.0
+## 202106171904
+* Added support for color compensated real-time PCR data and corrected the X axis label for PCR charts. [ChemClipse#625](https://github.com/eclipse/chemclipse/issues/625)
+* Improved support for meta methods. [ChemClipse#635](https://github.com/eclipse/chemclipse/issues/635)
+* Fixed the zeroset to use the global minimum signal for WSD chromatograms. [ChemClipse#632](https://github.com/eclipse/chemclipse/issues/632)
+* Added a `delete peak` button to the peak/scan list. [ChemClipse#628](https://github.com/eclipse/chemclipse/issues/628)
+
 ## 202106080414
 * Added support for [.gaml](http://www.gaml.org/) files containing LC/GC-CSD/MSD/WSD, NMR or FT-IR data. [OpenChrom#113](https://github.com/OpenChrom/openchrom/pull/113)
 * Fixed the unit for IR spectra. [ChemClipse#621](https://github.com/eclipse/chemclipse/pull/621)
