@@ -23,6 +23,8 @@
 * Added write support for `.mzData` chromatograms. [ChemClipse#642](https://github.com/eclipse/chemclipse/pull/642)
 * Added support for exporting `mzXML` chromatogram with optional value compression. [ChemClipse#640](https://github.com/eclipse/chemclipse/pull/640)/[ChemClipse#637](https://github.com/eclipse/chemclipse/pull/637)
 * Fixed minimum limit of `1` being disallowed high/low pass peak/ion filter. [ChemClipse#639](https://github.com/eclipse/chemclipse/issues/639)/[ChemClipse#638](https://github.com/eclipse/chemclipse/issues/638)
+* Added a button to switch visibility of all chart legend entries at once. [SWTChart#251](https://github.com/eclipse/swtchart/pull/251)
+* Added an icon for the sort table button in the chart legend. [SWTChart#248](https://github.com/eclipse/swtchart/issues/248)
 
 ## 202106171904
 * Added support for color compensated real-time PCR data and corrected the X axis label for PCR charts. [ChemClipse#625](https://github.com/eclipse/chemclipse/issues/625)
