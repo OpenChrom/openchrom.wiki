@@ -1,4 +1,19 @@
 # 1.4.0
+## 202107151111
+* System Processor - Peak Detector & Identifier [OpenChrom#124](https://github.com/OpenChrom/openchrom/pull/124)
+* Review Export - system settings processor [OpenChrom#123](https://github.com/OpenChrom/openchrom/pull/123)
+* Template Review Export - option optimize range [OpenChrom#122](https://github.com/OpenChrom/openchrom/pull/122)
+* Classifier Export - file extension with dot [OpenChrom#121](https://github.com/OpenChrom/openchrom/pull/121)
+* Extend CDF converter to support TSD [OpenChrom#119](https://github.com/OpenChrom/openchrom/issues/119)
+* Quantitation Flags [ChemClipse#686](https://github.com/eclipse/chemclipse/issues/686)
+* Process Supplier - System Options [ChemClipse#684](https://github.com/eclipse/chemclipse/issues/684)
+* Peak filter to add a distinct classification [ChemClipse#683](https://github.com/eclipse/chemclipse/issues/683)
+* Peak classifier remove filter [ChemClipse#682](https://github.com/eclipse/chemclipse/issues/682)
+* Optimize the peak classifier [ChemClipse#681](https://github.com/eclipse/chemclipse/issues/681)
+* Charts - Button to easily show/hide grid lines [ChemClipse#680](https://github.com/eclipse/chemclipse/issues/680)
+* Chromatogram Filter SCAN/SIM [ChemClipse#679](https://github.com/eclipse/chemclipse/issues/679)
+* Channel wise Chromatogram Subtraction for MSD / WSD [ChemClipse#677](https://github.com/eclipse/chemclipse/issues/677)
+
 ## 202107050846
 * Added initial support for reading [.nmrML](https://nmrml.org/) fid data. [OpenChrom#118](https://github.com/OpenChrom/openchrom/pull/118)
 * Improved detection speed for `.msl` `.msp` `.xlsx` `.jdx` `.jdl` files. [ChemClipse#675](https://github.com/eclipse/chemclipse/pull/675)
