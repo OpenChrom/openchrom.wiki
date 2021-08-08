@@ -1,7 +1,7 @@
 # 1.4.0
 ## 202108040502
-* mzMLb Support [OpenChrom#125](https://github.com/OpenChrom/openchrom/issues/125)
-* mz* Converter - Performance improvements [ChemClipse#689](https://github.com/eclipse/chemclipse/issues/689) [OpenChrom#127](https://github.com/OpenChrom/openchrom/pull/127)
+* Added support for `.mzMLb` files [OpenChrom#125](https://github.com/OpenChrom/openchrom/issues/125)
+* Improved performance of the Data Explorer when working with larger `.*mz` files [ChemClipse#689](https://github.com/eclipse/chemclipse/issues/689) [OpenChrom#127](https://github.com/OpenChrom/openchrom/pull/127)
 
 ## 202107151111
 * System Processor - Peak Detector & Identifier [OpenChrom#124](https://github.com/OpenChrom/openchrom/pull/124)
