@@ -1,4 +1,25 @@
 # 1.4.0
+## 202108271134
+* Fixed performance problems with extracted wavelength chromatograms (XWC). [ChemClipse#694](https://github.com/eclipse/chemclipse/issues/694)
+* Fixed an error that delayed application startup. [ChemClipse#696](https://github.com/eclipse/chemclipse/pull/696)
+* Enabled tooltips by default in the PCR chart. [ChemClipse#698](https://github.com/eclipse/chemclipse/pull/698)
+* Moved all views but the charts from the PCR perspective into the background. [ChemClipse#698](https://github.com/eclipse/chemclipse/pull/698)
+* Fixed `Command` modifier not working on macOS. [ChemClipse#709](https://github.com/eclipse/chemclipse/issues/709) [SWTChart#258](https://github.com/eclipse/swtchart/issues/258)
+* Fixed newly opened files being marked as changed. [ChemClipse#703](https://github.com/eclipse/chemclipse/pull/703)
+* Fixed editors spawned from data explorer not getting focus. [ChemClipse#703](https://github.com/eclipse/chemclipse/pull/703)
+* Added a Max (Spectrum) Plot Chromatogram for HPLC-DAD data. [ChemClipse#706](https://github.com/eclipse/chemclipse/pull/706)
+* Fixed HPLC-DAD `.ocb` files not opening. [ChemClipse#708](https://github.com/eclipse/chemclipse/pull/708)
+* Added an option to save the default status of method and references toolbar elements. [ChemClipse#710](https://github.com/eclipse/chemclipse/issues/710)
+* Improved performance of the chromatogram heatmap. [ChemClipse#712](https://github.com/eclipse/chemclipse/pull/712)
+* Added a perspective for HPLC-DAD where the wavelength is selected from a heatmap. [ChemClipse#712](https://github.com/eclipse/chemclipse/pull/712)
+* Fixed dropdown box in the showing irrelevant chromatogram overlay types. [ChemClipse#713](https://github.com/eclipse/chemclipse/pull/713)/
+[ChemClipse#714](https://github.com/eclipse/chemclipse/pull/714)
+* Added support for compound information file (`*.CID`) supplied by NIST databases. [ChemClipse#715](https://github.com/eclipse/chemclipse/issues/715)
+* Added support for reading chemical structure information from `*.MOL` files as supplied by NIST AMDIS.[ChemClipse#716](https://github.com/eclipse/chemclipse/issues/716)
+* Added a `Cancel` button into the process method resume wizard. [ChemClipse#717](https://github.com/eclipse/chemclipse/issues/717)
+* Fixed mass spectrum remaining in the comparision scan window after the editor was closed. [ChemClipse#723](https://github.com/eclipse/chemclipse/issues/723)
+* Fixed lines marked as invisible in charts triggering :ghost: tooltips. [SWTChart#256](https://github.com/eclipse/swtchart/pull/256)
+
 ## 202108040502
 * Added support for `.mzMLb` files [OpenChrom#125](https://github.com/OpenChrom/openchrom/issues/125)
 * Improved performance of the Data Explorer when working with larger `.*mz` files [ChemClipse#689](https://github.com/eclipse/chemclipse/issues/689) [OpenChrom#127](https://github.com/OpenChrom/openchrom/pull/127)
