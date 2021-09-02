@@ -15,7 +15,7 @@
 * Fixed dropdown box in the showing irrelevant chromatogram overlay types. [ChemClipse#713](https://github.com/eclipse/chemclipse/pull/713)/
 [ChemClipse#714](https://github.com/eclipse/chemclipse/pull/714)
 * Added support for compound information file (`*.CID`) supplied by NIST databases. [ChemClipse#715](https://github.com/eclipse/chemclipse/issues/715)
-* Added support for reading chemical structure information from `*.MOL` files as supplied by NIST AMDIS.[ChemClipse#716](https://github.com/eclipse/chemclipse/issues/716)
+* Added support for reading chemical structure information from `*.MOL` files as supplied by NIST AMDIS. [ChemClipse#716](https://github.com/eclipse/chemclipse/issues/716)
 * Added a `Cancel` button into the process method resume wizard. [ChemClipse#717](https://github.com/eclipse/chemclipse/issues/717)
 * Fixed mass spectrum remaining in the comparision scan window after the editor was closed. [ChemClipse#723](https://github.com/eclipse/chemclipse/issues/723)
 * Fixed lines marked as invisible in charts triggering :ghost: tooltips. [SWTChart#256](https://github.com/eclipse/swtchart/pull/256)
