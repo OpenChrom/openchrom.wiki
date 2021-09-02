@@ -1,1 +1,1 @@
-[Overview](https://lablicate.com/platform/openchrom) - [Marketplace](https://lablicate.com/marketplace/categories)
+[Overview](https://lablicate.com/platform/openchrom) - [Marketplace](https://lablicate.com/marketplace/categories) - [Merchandise](https://shop.spreadshirt.de/openchrom/)
