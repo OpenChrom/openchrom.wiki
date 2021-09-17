@@ -1,4 +1,20 @@
 # 1.4.0
+
+## 202109161221
+* Added read/write support for `.animl` :lion: FID chromatograms. [OpenChrom#134](https://github.com/OpenChrom/openchrom/pull/134)
+* Added a tabular UI for the Template Report [OpenChrom#137](https://github.com/OpenChrom/openchrom/issues/137)/[ChemClipse#735](https://github.com/eclipse/chemclipse/issues/735)
+* Added column selection to the :clipboard: Template Report [OpenChrom#139](https://github.com/OpenChrom/openchrom/issues/139)
+* Fixed chromatograms not being marked as dirty after changes to it. [ChemClipse#730](https://github.com/eclipse/chemclipse/pull/730)
+* Fixed chart label descriptions not updating when data was mapped. [ChemClipse#732](https://github.com/eclipse/chemclipse/pull/732)/[SWTChart#266](https://github.com/eclipse/swtchart/pull/266)
+* Fixed total intensity chromatogram for DAD data. [ChemClipse#719](https://github.com/eclipse/chemclipse/pull/719)
+* Added automatic zoom :mag_right:  out when changing back to TIC. [ChemClipse#719](https://github.com/eclipse/chemclipse/pull/719)
+* Added automatic zoom reset after zero setting. [ChemClipse#719](https://github.com/eclipse/chemclipse/pull/719)
+* Added a sort :abc: button to the batch process. [ChemClipse#738](https://github.com/eclipse/chemclipse/issues/738)/[ChemClipse#739](https://github.com/eclipse/chemclipse/issues/739)
+* Added a `Delete All` :x: button to the process method. [ChemClipse#740](https://github.com/eclipse/chemclipse/issues/740)
+* Added a dialog to import multiple reference chromatograms at once. [ChemClipse#741](https://github.com/eclipse/chemclipse/issues/741)
+* Added an option to rename the chromatogram header when switching to a reference [ChemClipse#742](https://github.com/eclipse/chemclipse/issues/742)
+* Added an icon to the chart legend change visibility button. [SWTChart#267](https://github.com/eclipse/swtchart/pull/267)
+
 ## 202108271134
 * Fixed performance problems with extracted wavelength chromatograms (XWC). [ChemClipse#694](https://github.com/eclipse/chemclipse/issues/694)
 * Fixed an error that delayed application startup. [ChemClipse#696](https://github.com/eclipse/chemclipse/pull/696)
@@ -12,13 +28,12 @@
 * Added an option to save the default status of method and references toolbar elements. [ChemClipse#710](https://github.com/eclipse/chemclipse/issues/710)
 * Improved performance of the chromatogram heatmap. [ChemClipse#712](https://github.com/eclipse/chemclipse/pull/712)
 * Added a perspective for HPLC-DAD where the wavelength is selected from a heatmap. [ChemClipse#712](https://github.com/eclipse/chemclipse/pull/712)
-* Fixed dropdown box in the showing irrelevant chromatogram overlay types. [ChemClipse#713](https://github.com/eclipse/chemclipse/pull/713)/
-[ChemClipse#714](https://github.com/eclipse/chemclipse/pull/714)
+* Fixed dropdown box in the showing irrelevant chromatogram overlay types. [ChemClipse#713](https://github.com/eclipse/chemclipse/pull/713)/[ChemClipse#714](https://github.com/eclipse/chemclipse/pull/714)
 * Added support for compound information file (`*.CID`) supplied by NIST databases. [ChemClipse#715](https://github.com/eclipse/chemclipse/issues/715)
 * Added support for reading chemical structure information from `*.MOL` files as supplied by NIST AMDIS. [ChemClipse#716](https://github.com/eclipse/chemclipse/issues/716)
 * Added a `Cancel` button into the process method resume wizard. [ChemClipse#717](https://github.com/eclipse/chemclipse/issues/717)
-* Fixed mass spectrum remaining in the comparision scan window after the editor was closed. [ChemClipse#723](https://github.com/eclipse/chemclipse/issues/723)
-* Fixed lines marked as invisible in charts triggering :ghost: tooltips. [SWTChart#256](https://github.com/eclipse/swtchart/pull/256)
+* Fixed mass spectrum remaining in the comparison scan window after the editor was closed. [ChemClipse#723](https://github.com/eclipse/chemclipse/issues/723)
+* Fixed lines marked as invisible in charts, triggering :ghost: tooltips. [SWTChart#256](https://github.com/eclipse/swtchart/pull/256)
 
 ## 202108040502
 * Added support for `.mzMLb` files [OpenChrom#125](https://github.com/OpenChrom/openchrom/issues/125)
