@@ -1,5 +1,13 @@
 # 1.4.0
 
+## 202110110510
+
+* Added standard assignment by traces to aid setting deuterated standards. [OpenChrom#154](https://github.com/OpenChrom/openchrom/issues/154)
+* Added labels to the ion rounding system setting. [ChemClipse#760](https://github.com/eclipse/chemclipse/issues/760)
+* Added the number of files to the batch process editor [ChemClipse#763](https://github.com/eclipse/chemclipse/pull/763)
+* Removed `ALL CAPS` settings from the 1st derivative peak detection settings dialog. [ChemClipse#756](https://github.com/eclipse/chemclipse/pull/756)
+* Fixed existing files not being listed in the process method `Save As...` dialog. [ChemClipse#773](https://github.com/eclipse/chemclipse/issues/773)
+
 ## 202110040843
 
 * Replaced window combo boxes with validated integer. [ChemClipse#737](https://github.com/eclipse/chemclipse/pull/737)
