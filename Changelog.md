@@ -17,11 +17,11 @@
 * Fixed referenced chromatogram mapping to the master in the Chromatogram Overlay. [ChemClipse#752](https://github.com/eclipse/chemclipse/pull/752)
 * Added `Save As...` to the process method editor. [ChemClipse#758](https://github.com/eclipse/chemclipse/pull/758)
 * Added labels to the Ion Round process setting. [ChemClipse#760](https://github.com/eclipse/chemclipse/issues/760)
-* Added support for MSD chromatograms in `.animl` :lion: format. [OpenChrom#140](https://github.com/OpenChrom/openchrom/pull/140)
+* Added support for MSD chromatograms in `.animl` :tiger: format. [OpenChrom#140](https://github.com/OpenChrom/openchrom/pull/140)
 * Removed ALL CAPS settings from the 1st derivative peak detection settings dialog. [ChemClipse#756](https://github.com/eclipse/chemclipse/pull/756)
 
 ## 202109161221
-* Added read/write support for `.animl` :lion: FID chromatograms. [OpenChrom#134](https://github.com/OpenChrom/openchrom/pull/134)
+* Added read/write support for `.animl` :tiger: FID chromatograms. [OpenChrom#134](https://github.com/OpenChrom/openchrom/pull/134)
 * Added a tabular UI for the Template Report [OpenChrom#137](https://github.com/OpenChrom/openchrom/issues/137)/[ChemClipse#735](https://github.com/eclipse/chemclipse/issues/735)
 * Added column selection to the :clipboard: Template Report [OpenChrom#139](https://github.com/OpenChrom/openchrom/issues/139)
 * Fixed chromatograms not being marked as dirty after changes to it. [ChemClipse#730](https://github.com/eclipse/chemclipse/pull/730)
