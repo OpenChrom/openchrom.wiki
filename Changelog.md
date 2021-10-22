@@ -1,5 +1,20 @@
 # 1.4.0
 
+## 202110220816
+
+* Peak Template Report - group by name and start/stop retention time [OpenChrom#159](https://github.com/OpenChrom/openchrom/issues/159)
+* JCAMP-DX improvements [ChemClipse#764](https://github.com/eclipse/chemclipse/issues/764)
+* PCR - plate chart improvements [ChemClipse#766](https://github.com/eclipse/chemclipse/issues/766)
+* HPLC-DAD zoom the heatmap [ChemClipse#768](https://github.com/eclipse/chemclipse/issues/768)
+* First derivative detector WSD settings [ChemClipse#770](https://github.com/eclipse/chemclipse/issues/770)
+* Process method editor supports Save As... now [ChemClipse#773](https://github.com/eclipse/chemclipse/issues/773)
+* ZeroSet *.ocb files [ChemClipse#755](https://github.com/eclipse/chemclipse/issues/755)
+* Support charsets for *.msl, *.msp files [ChemClipse#789](https://github.com/eclipse/chemclipse/issues/789)
+* Chromatogram overlay mirror modus has been improved [ChemClipse#790](https://github.com/eclipse/chemclipse/issues/790)
+* Mark method editor dirty when changing header fields [ChemClipse#791](https://github.com/eclipse/chemclipse/issues/791)
+* Bitamp export options [SWTChart#271](https://github.com/eclipse/swtchart/issues/271)
+* Set chart range via the menu [SWTChart#272](https://github.com/eclipse/swtchart/issues/272)
+
 ## 202110110510
 
 * Added standard assignment by traces to aid setting deuterated standards. [OpenChrom#154](https://github.com/OpenChrom/openchrom/issues/154)
