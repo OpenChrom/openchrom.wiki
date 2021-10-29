@@ -1,19 +1,36 @@
 # 1.4.0
 
+## 202110290910
+
+* Fixed peak review crashing when the boundary is too wide. [OpenChrom#143](https://github.com/OpenChrom/openchrom/issues/143)
+* Added a new `Dynamic Offset` option to the peak review UI. [OpenChrom#144](https://github.com/OpenChrom/openchrom/issues/144)
+* Added new hotkey keypad <kbd>+</kbd> and <kbd>-</kbd> to zoom in/out with configurable offset in the settings page to the peak review UI. [OpenChrom#160](https://github.com/OpenChrom/openchrom/issues/160) [OpenChrom#161](https://github.com/OpenChrom/openchrom/pull/161)
+* Added read/write support for `.animl` :tiger: mass spectra. [https://github.com/OpenChrom/openchrom/pull/158](OpenChrom#158)
+* Added title case to the threshold combobox labels. [ChemClipse#793](https://github.com/eclipse/chemclipse/issues/793)
+* Fixed peak traces part not unloading when closing a chromatogram editor. [ChemClipse#794](https://github.com/eclipse/chemclipse/issues/794)
+* Fixed peak traces not being disabled when GC-FID data is loaded. [ChemClipse#794](https://github.com/eclipse/chemclipse/issues/794)
+* Added support for delete visible/hidden series menu entries when loading HPLC-DAD files. [ChemClipse#794](https://github.com/eclipse/chemclipse/issues/794)
+* Fixed peak traces view not updating when the peak has been modified. [ChemClipse#794](https://github.com/eclipse/chemclipse/issues/794)
+* Added copy traces (wavelengths) to the scan chart view. [ChemClipse#795](https://github.com/eclipse/chemclipse/issues/795)
+* Added copy traces (wavelengths) to the scan table view. [ChemClipse#796](https://github.com/eclipse/chemclipse/issues/796)
+* Added support for `MM` (manual, manual) HPLC-DAD peak detection. [ChemClipse#797](https://github.com/eclipse/chemclipse/issues/797)
+* Fixed area % filter failing to load settings and clarified labels. [ChemClipse#802](https://github.com/eclipse/chemclipse/issues/802)
+* Fixed borders when exporting bitmaps on Windows. [SWTChart#271](https://github.com/eclipse/swtchart/issues/271)
+* Added a chart menu entry to set a specific X/Y range. [SWTChart#272](https://github.com/eclipse/swtchart/issues/272)
+
 ## 202110220816
 
-* Peak Template Report - group by name and start/stop retention time [OpenChrom#159](https://github.com/OpenChrom/openchrom/issues/159)
-* JCAMP-DX improvements [ChemClipse#764](https://github.com/eclipse/chemclipse/issues/764)
-* PCR - plate chart improvements [ChemClipse#766](https://github.com/eclipse/chemclipse/issues/766)
-* HPLC-DAD zoom the heatmap [ChemClipse#768](https://github.com/eclipse/chemclipse/issues/768)
-* First derivative detector WSD settings [ChemClipse#770](https://github.com/eclipse/chemclipse/issues/770)
-* Process method editor supports Save As... now [ChemClipse#773](https://github.com/eclipse/chemclipse/issues/773)
-* ZeroSet *.ocb files [ChemClipse#755](https://github.com/eclipse/chemclipse/issues/755)
-* Support charsets for *.msl, *.msp files [ChemClipse#789](https://github.com/eclipse/chemclipse/issues/789)
-* Chromatogram overlay mirror modus has been improved [ChemClipse#790](https://github.com/eclipse/chemclipse/issues/790)
-* Mark method editor dirty when changing header fields [ChemClipse#791](https://github.com/eclipse/chemclipse/issues/791)
-* Bitamp export options [SWTChart#271](https://github.com/eclipse/swtchart/issues/271)
-* Set chart range via the menu [SWTChart#272](https://github.com/eclipse/swtchart/issues/272)
+* Added grouping by start and stop retention in the peak template report. [OpenChrom#159](https://github.com/OpenChrom/openchrom/issues/159)
+* Fixed PCR plate chart conflicting when opening multiple files. [ChemClipse#766](https://github.com/eclipse/chemclipse/issues/766)
+* Added a button to toggle zoom for the heatmap when looking at HPLC-DAD data. [ChemClipse#768](https://github.com/eclipse/chemclipse/issues/768)
+* Added a missing settings page for the first derivative peak detector when applying it to HPLC-DAD data. [ChemClipse#770](https://github.com/eclipse/chemclipse/issues/770)
+* Added `Save As...` to the process method editor. [ChemClipse#773](https://github.com/eclipse/chemclipse/issues/773)
+* Fixed ZeroSet not working for HPLC-DAD `*.ocb` files. [ChemClipse#775](https://github.com/eclipse/chemclipse/issues/775)
+* Added support for charset selection when importing `*.msl`, `*.msp` files. [ChemClipse#789](https://github.com/eclipse/chemclipse/issues/789)
+* Fixed chromatogram overlay mirror setting the wrong item in the combobox if the description was the same for all listed chromatograms.[ChemClipse#790](https://github.com/eclipse/chemclipse/issues/790)
+* Fixed method editor not being marked as changed when editing header fields [ChemClipse#791](https://github.com/eclipse/chemclipse/issues/791)
+* Added an option to the Bitmap export for specific sizes. [SWTChart#271](https://github.com/eclipse/swtchart/issues/271)
+* Added a chart menu entry to set a specific X/Y range. [SWTChart#272](https://github.com/eclipse/swtchart/issues/272)
 
 ## 202110110510
 
