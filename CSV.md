@@ -11,11 +11,12 @@ Loaded into a spreadshirt with separator `;` it results in:
 |------------------|----------------------------------|----|----|----|----|----|----|
 | 5190             | 0.0865           | 0.0 | 170.0 | 735.0 | 1378.0 | 7122.0 | 0.0 | 
 
+
 ## Explanation
+
 The first column `RT(milliseconds)` contains the retention time in milliseconds.
 
 The second column `RT(minutes) - NOT USED BY IMPORT` contains the retention time in minutes. The value will not be used for imports. It's just to support humans, cause who knows without calculation that 5190 ms are 0.0865 minutes.
-  : 0.0865
 
 The third column `RI` contains the retention index.
 
