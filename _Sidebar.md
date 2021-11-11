@@ -1,6 +1,5 @@
 #### [Home](Home)
 + **[Changelog](changelog)**
-  + [historical](historical-changelog)
 
 #### Documentation
 
