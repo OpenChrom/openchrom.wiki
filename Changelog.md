@@ -1,4 +1,8 @@
 # 1.4.0
+## 202111111517
+* Fixed retention index map (from `.cal`) could not be found. [ChemClipse#804](https://github.com/eclipse/chemclipse/pull/804)
+* Added an SRI instruments PeakSimple GC-FID converter.
+* Added an option to filter low intensity scans for Thermo `.raw` files.
 
 ## 202110290910
 
@@ -11,6 +15,7 @@
 * Fixed peak traces not being disabled when GC-FID data is loaded. [ChemClipse#794](https://github.com/eclipse/chemclipse/issues/794)
 * Added support for delete visible/hidden series menu entries when loading HPLC-DAD files. [ChemClipse#794](https://github.com/eclipse/chemclipse/issues/794)
 * Fixed peak traces view not updating when the peak has been modified. [ChemClipse#794](https://github.com/eclipse/chemclipse/issues/794)
+* Fixed Thermo Atlas GC-FID import when runs were stopped manually.
 * Added copy traces (wavelengths) to the scan chart view. [ChemClipse#795](https://github.com/eclipse/chemclipse/issues/795)
 * Added copy traces (wavelengths) to the scan table view. [ChemClipse#796](https://github.com/eclipse/chemclipse/issues/796)
 * Added support for `MM` (manual, manual) HPLC-DAD peak detection. [ChemClipse#797](https://github.com/eclipse/chemclipse/issues/797)
@@ -29,8 +34,11 @@
 * Added support for charset selection when importing `*.msl`, `*.msp` files. [ChemClipse#789](https://github.com/eclipse/chemclipse/issues/789)
 * Fixed chromatogram overlay mirror setting the wrong item in the combobox if the description was the same for all listed chromatograms.[ChemClipse#790](https://github.com/eclipse/chemclipse/issues/790)
 * Fixed method editor not being marked as changed when editing header fields [ChemClipse#791](https://github.com/eclipse/chemclipse/issues/791)
+* Fixed Thermo Atlas FID intensities.
+* Fixed Thermo Atlas file names.
 * Added an option to the Bitmap export for specific sizes. [SWTChart#271](https://github.com/eclipse/swtchart/issues/271)
 * Added a chart menu entry to set a specific X/Y range. [SWTChart#272](https://github.com/eclipse/swtchart/issues/272)
+* Fixed antlr/TokenStream error when parsing directories for JCAMP-DX NMR files.
 
 ## 202110110510
 
@@ -50,6 +58,7 @@
 * Added `Save As...` to the process method editor. [ChemClipse#758](https://github.com/eclipse/chemclipse/pull/758)
 * Added labels to the Ion Round process setting. [ChemClipse#760](https://github.com/eclipse/chemclipse/issues/760)
 * Added support for MSD chromatograms in `.animl` :tiger: format. [OpenChrom#140](https://github.com/OpenChrom/openchrom/pull/140)
+* Added support for Thermo Atlas GC-FID files.
 * Removed ALL CAPS settings from the 1st derivative peak detection settings dialog. [ChemClipse#756](https://github.com/eclipse/chemclipse/pull/756)
 
 ## 202109161221
@@ -59,6 +68,7 @@
 * Fixed chromatograms not being marked as dirty after changes to it. [ChemClipse#730](https://github.com/eclipse/chemclipse/pull/730)
 * Fixed chart label descriptions not updating when data was mapped. [ChemClipse#732](https://github.com/eclipse/chemclipse/pull/732)/[SWTChart#266](https://github.com/eclipse/swtchart/pull/266)
 * Fixed total intensity chromatogram for DAD data. [ChemClipse#719](https://github.com/eclipse/chemclipse/pull/719)
+* Fixed Waters file name and index not getting displayed
 * Added automatic zoom :mag_right:  out when changing back to TIC. [ChemClipse#719](https://github.com/eclipse/chemclipse/pull/719)
 * Added automatic zoom reset after zero setting. [ChemClipse#719](https://github.com/eclipse/chemclipse/pull/719)
 * Added a sort :abc: button to the batch process. [ChemClipse#738](https://github.com/eclipse/chemclipse/issues/738)/[ChemClipse#739](https://github.com/eclipse/chemclipse/issues/739)
@@ -66,6 +76,7 @@
 * Added a dialog to import multiple reference chromatograms at once. [ChemClipse#741](https://github.com/eclipse/chemclipse/issues/741)
 * Added an option to rename the chromatogram header when switching to a reference [ChemClipse#742](https://github.com/eclipse/chemclipse/issues/742)
 * Added an icon to the chart legend change visibility button. [SWTChart#267](https://github.com/eclipse/swtchart/pull/267)
+* Added the possibility to select single Waters _func00x files.
 
 ## 202108271134
 * Fixed performance problems with extracted wavelength chromatograms (XWC). [ChemClipse#694](https://github.com/eclipse/chemclipse/issues/694)
@@ -90,6 +101,7 @@
 ## 202108040502
 * Added support for `.mzMLb` files [OpenChrom#125](https://github.com/OpenChrom/openchrom/issues/125)
 * Improved performance of the Data Explorer when working with larger `.*mz` files [ChemClipse#689](https://github.com/eclipse/chemclipse/issues/689) [OpenChrom#127](https://github.com/OpenChrom/openchrom/pull/127)
+* Fixed an application freeze when loading Agilent sequence files.
 
 ## 202107151111
 * Added support for setting peak detection settings in process methods. [OpenChrom#124](https://github.com/OpenChrom/openchrom/pull/124)
@@ -118,6 +130,8 @@
 * Added automatic distinguishing between chromatograms and mass spectra for `.mzXML` files. [ChemClipse#658](https://github.com/eclipse/chemclipse/pull/658)
 * Added an overlay for MALDI-TOF MS spectra. [ChemClipse#657](https://github.com/eclipse/chemclipse/pull/657)
 * Added support for GC-IMS data. [ChemClipse#659](https://github.com/eclipse/chemclipse/issues/659)
+* Added a converter for G.A.S `*.mea` files.
+* Added an option for to enforce DAD data when clicking on Agilent files.
 * Fixed lignin ratio calculation when peaks were identified against a database beforehand. [ChemClipse#656](https://github.com/eclipse/chemclipse/pull/656)
 * Added write support for `.mzML` chromatograms. [ChemClipse#654](https://github.com/eclipse/chemclipse/pull/654)
 * Added performance measurements to the `Data Explorer` into the log files. [ChemClipse#655](https://github.com/eclipse/chemclipse/pull/655)
@@ -131,6 +145,7 @@
 * Fixed minimum limit of `1` being disallowed high/low pass peak/ion filter. [ChemClipse#639](https://github.com/eclipse/chemclipse/issues/639)/[ChemClipse#638](https://github.com/eclipse/chemclipse/issues/638)
 * Added a button to switch visibility of all chart legend entries at once. [SWTChart#251](https://github.com/eclipse/swtchart/pull/251)
 * Added an icon for the sort table button in the chart legend. [SWTChart#248](https://github.com/eclipse/swtchart/issues/248)
+* Added support for the `.hsa` file format, which contains HPLC-DAD data.
 
 ## 202106171904
 * Added support for color compensated real-time PCR data and corrected the X axis label for PCR charts. [ChemClipse#625](https://github.com/eclipse/chemclipse/issues/625)
