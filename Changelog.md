@@ -1,4 +1,14 @@
 # 1.4.0
+## 202111240944
+* Added a switch between transmission and absorbance in FT-IR. [OpenChrom#164](https://github.com/OpenChrom/openchrom/pull/164) [ChemClipse#811](https://github.com/eclipse/chemclipse/issue/811)
+* Added support to filter per wavelength in HPLC-DAD 1st derivative peak detection. [ChemClipse#801](https://github.com/eclipse/chemclipse/pull/801)
+* Added a help text to the molecule view when no target is selected. [ChemClipse#806](https://github.com/eclipse/chemclipse/pull/806)
+* Added a new icon for targets, scan table and peak details. [ChemClipse#815](https://github.com/eclipse/chemclipse/pull/815)
+* Added a system setting to skip validation for edge cases. [ChemClipse#819](https://github.com/eclipse/chemclipse/issues/819)
+* Fixed separation column handling. [ChemClipse#816](https://github.com/eclipse/chemclipse/issues/816)
+* Fixed the Y axis for FT-IR. [ChemClipse#812](https://github.com/eclipse/chemclipse/pull/812)
+* Fixed scans and peaks overlapping in the Peak Scan List. [ChemClipse#817](https://github.com/eclipse/chemclipse/pull/817)/[ChemClipse#818](https://github.com/eclipse/chemclipse/pull/818)
+
 ## 202111111517
 * Fixed retention index map (from `.cal`) could not be found. [ChemClipse#804](https://github.com/eclipse/chemclipse/pull/804)
 * Added an SRI instruments PeakSimple GC-FID converter.
