@@ -5,9 +5,12 @@
 * Added a help text to the molecule view when no target is selected. [ChemClipse#806](https://github.com/eclipse/chemclipse/pull/806)
 * Added a new icon for targets, scan table and peak details. [ChemClipse#815](https://github.com/eclipse/chemclipse/pull/815)
 * Added a system setting to skip validation for edge cases. [ChemClipse#819](https://github.com/eclipse/chemclipse/issues/819)
+* Added an option to make axis lines optional. [SWTChart#274](https://github.com/eclipse/swtchart/issues/274)
+* Fixed legends for inversted axes. [SWTChart#276](https://github.com/eclipse/swtchart/pull/276)
 * Fixed separation column handling. [ChemClipse#816](https://github.com/eclipse/chemclipse/issues/816)
 * Fixed the Y axis for FT-IR. [ChemClipse#812](https://github.com/eclipse/chemclipse/pull/812)
 * Fixed scans and peaks overlapping in the Peak Scan List. [ChemClipse#817](https://github.com/eclipse/chemclipse/pull/817)/[ChemClipse#818](https://github.com/eclipse/chemclipse/pull/818)
+* Fixed the custom size chart exports being blank. [SWTChart#273](https://github.com/eclipse/swtchart/pull/273)
 
 ## 202111111517
 * Fixed retention index map (from `.cal`) could not be found. [ChemClipse#804](https://github.com/eclipse/chemclipse/pull/804)
