@@ -1,4 +1,4 @@
-# OpenChrom Community Edition
+# OpenChrom® Analytics Edition
 
 0. Download the Eclipse Installer:
 
