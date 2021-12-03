@@ -6,9 +6,16 @@
 * Fixed cryptic string validation messages being presented to the end user. [ChemClipse#828](https://github.com/eclipse/chemclipse/pull/828)
 * Fixed the peak scan list not updating on macOS when integrating. [ChemClipse#822](https://github.com/eclipse/chemclipse/issues/822)
 * Fixed FT-IR transmission spectra showing odd values when no absorption was measured. [ChemClipse#821](https://github.com/eclipse/chemclipse/pull/821)
+* Fixed peak detector UI methods freezing when the ion was not found in the chromatogram. [OpenChrom#174](https://github.com/OpenChrom/openchrom/issues/174)
+* Fixed NMR digital filter removal and phase correction. [OpenChrom#171](https://github.com/OpenChrom/openchrom/pull/171)
+* Fixed Roche LightCycler showing duplicated color compensated data in some cases.
+* Fixed Thermo Nicolet `*.spc`, `*.spa` FT-IR converter failing to detect and open data and import original measurement date.
+* Fixed importing the Thermo Atlas files in edge cases.
+* Added support for MassHunter QTOF data.
 * Added a message when a parameter requires not to be left empty. [ChemClipse#835](https://github.com/eclipse/chemclipse/pull/835)
-* Added a tabular log viewer with color coded lines for :warning: warnings and :exclamation: errors as well as :information_source: status lines and :heavy_check_mark: success messages. [ChemClipse#827](https://github.com/eclipse/chemclipse/pull/827)
-* Added a position marker :small_red_triangle: in the chromatogram editor retention time axis. [ChemClipse#825](https://github.com/eclipse/chemclipse/issues/825)
+* Added a tabular log viewer with color coded lines for :warning: warnings and :exclamation: errors, as well as :information_source: status lines and :heavy_check_mark: success messages. [ChemClipse#827](https://github.com/eclipse/chemclipse/pull/827)
+* Added a position marker :small_red_triangle: in the chromatogram editor retention time axis. [ChemClipse#825](https://github.com/eclipse/chemclipse/issues/825) [SWTChart#278](https://github.com/eclipse/swtchart/issues/278)
+* Added an option to make axis lines optional. [SWTChart#274](https://github.com/eclipse/swtchart/issues/274)
 
 ## 202111240944
 * Added a switch between transmission and absorbance in FT-IR. [OpenChrom#164](https://github.com/OpenChrom/openchrom/pull/164) [ChemClipse#811](https://github.com/eclipse/chemclipse/issue/811)
@@ -17,7 +24,8 @@
 * Added a new icon for targets, scan table and peak details. [ChemClipse#815](https://github.com/eclipse/chemclipse/pull/815)
 * Added a system setting to skip validation for edge cases. [ChemClipse#819](https://github.com/eclipse/chemclipse/issues/819)
 * Added an option to make axis lines optional. [SWTChart#274](https://github.com/eclipse/swtchart/issues/274)
-* Fixed legends for inversted axes. [SWTChart#276](https://github.com/eclipse/swtchart/pull/276)
+* Added support for Thermo Galactic Grams `.spc` FT-IR transmission spectra.
+* Fixed legends for inverted axes. [SWTChart#276](https://github.com/eclipse/swtchart/pull/276)
 * Fixed separation column handling. [ChemClipse#816](https://github.com/eclipse/chemclipse/issues/816)
 * Fixed the Y axis for FT-IR. [ChemClipse#812](https://github.com/eclipse/chemclipse/pull/812)
 * Fixed scans and peaks overlapping in the Peak Scan List. [ChemClipse#817](https://github.com/eclipse/chemclipse/pull/817)/[ChemClipse#818](https://github.com/eclipse/chemclipse/pull/818)
