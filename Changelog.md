@@ -1,4 +1,15 @@
 # 1.4.0
+## 202112031323
+* Fixed retention index being exported twice in the CSV mass spectrum identification list. [ChemClipse#836](https://github.com/eclipse/chemclipse/issues/836)
+* Fixed :red_circle: decorations failing for the search case-sensitive button. [ChemClipse#832](https://github.com/eclipse/chemclipse/issues/832)
+* Fixed special chars like `[` or `)` which can be found in complex IUPAC names, disturbing the peak list search. [ChemClipse#831](https://github.com/eclipse/chemclipse/issues/831)
+* Fixed cryptic string validation messages being presented to the end user. [ChemClipse#828](https://github.com/eclipse/chemclipse/pull/828)
+* Fixed the peak scan list not updating on macOS when integrating. [ChemClipse#822](https://github.com/eclipse/chemclipse/issues/822)
+* Fixed FT-IR transmission spectra showing odd values when no absorption was measured. [ChemClipse#821](https://github.com/eclipse/chemclipse/pull/821)
+* Added a message when a parameter requires not to be left empty. [ChemClipse#835](https://github.com/eclipse/chemclipse/pull/835)
+* Added a tabular log viewer with color coded lines for :warning: warnings and :exclamation: errors as well as :information_source: status lines and :heavy_check_mark: success messages. [ChemClipse#827](https://github.com/eclipse/chemclipse/pull/827)
+* Added a position marker :small_red_triangle: in the chromatogram editor retention time axis. [ChemClipse#825](https://github.com/eclipse/chemclipse/issues/825)
+
 ## 202111240944
 * Added a switch between transmission and absorbance in FT-IR. [OpenChrom#164](https://github.com/OpenChrom/openchrom/pull/164) [ChemClipse#811](https://github.com/eclipse/chemclipse/issue/811)
 * Added support to filter per wavelength in HPLC-DAD 1st derivative peak detection. [ChemClipse#801](https://github.com/eclipse/chemclipse/pull/801)
