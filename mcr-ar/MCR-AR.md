@@ -45,4 +45,4 @@ The raw output from the MCR-AR algorithm consists of two data tables with chroma
 
 ---
 
-MCR-AR is a commercial OpenChrom extension. A license and download link can be requested [here](https://lablicate.com/marketplace/extensions/mcr-ar).
+MCR-AR is a commercial OpenChrom extension. A license and download link can be requested at the Lablicate [Marketplace](https://lablicate.com/marketplace/extensions/mcr-ar).
