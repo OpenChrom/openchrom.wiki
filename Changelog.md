@@ -1,4 +1,14 @@
 # 1.4.0
+## 202112100257
+* Fixed `.mzML` standards compliance problems. [ChemClipse#844](https://github.com/eclipse/chemclipse/pull/844), [ChemClipse#845](https://github.com/eclipse/chemclipse/pull/845)
+* Fixed `File` → `Import` → `Chromatogram Import` [ChemClipse#841](https://github.com/eclipse/chemclipse/issues/841)
+* Fixed quantitation results showing a concentration of 0 when no measurement was done. [ChemClipse#840](https://github.com/eclipse/chemclipse/issues/840)
+* Fixed Chromtech (*.dat) files showing the wrong month.
+* Added the CAS number to the peak quantitation list [ChemClipse#840](https://github.com/eclipse/chemclipse/issues/840)
+* Added support for `.dx` FT-IR data. [ChemClipse#843](https://github.com/eclipse/chemclipse/pull/843)
+* Added an option to not sort the extracted traces. [ChemClipse#839](https://github.com/eclipse/chemclipse/issues/839)
+* Added a proprietary vendor file batch convert dialog.
+
 ## 202112031323
 * Fixed retention index being exported twice in the CSV mass spectrum identification list. [ChemClipse#836](https://github.com/eclipse/chemclipse/issues/836)
 * Fixed :red_circle: decorations failing for the search case-sensitive button. [ChemClipse#832](https://github.com/eclipse/chemclipse/issues/832)
