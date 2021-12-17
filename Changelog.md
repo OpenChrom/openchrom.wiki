@@ -1,4 +1,12 @@
 # 1.4.0
+## 202112170300
+* Fixed `.mzML` standards compliance problems. [ChemClipse#852](https://github.com/eclipse/chemclipse/pull/852)
+* Fixed separation column resetting. [ChemClipse#851](https://github.com/eclipse/chemclipse/pull/851)
+* Fixed `.animl` chromatograms not getting detected. [OpenChrom#177](https://github.com/OpenChrom/openchrom/pull/177)
+* Added default icons to the quick access toolbar. [ChemClipse#849](https://github.com/eclipse/chemclipse/pull/849)
+* Added icons to the toolbar visibility switches. [ChemClipse#847](https://github.com/eclipse/chemclipse/pull/847)
+* Added a date hint for the Shimadzu `*.qgd` files as access time.
+
 ## 202112100257
 * Fixed `.mzML` standards compliance problems. [ChemClipse#844](https://github.com/eclipse/chemclipse/pull/844), [ChemClipse#845](https://github.com/eclipse/chemclipse/pull/845)
 * Fixed `File` → `Import` → `Chromatogram Import` [ChemClipse#841](https://github.com/eclipse/chemclipse/issues/841)
