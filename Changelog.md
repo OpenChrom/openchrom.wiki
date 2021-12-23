@@ -1,6 +1,7 @@
 # 1.4.0
 ## 202112230244
 * Added Thermo GC-FID (*.raw) import converter.
+* Fixed `.mzML` standards compliance problems. [ChemClipse#855](https://github.com/eclipse/chemclipse/pull/855)
 
 ## 202112170300
 * Fixed `.mzML` standards compliance problems. [ChemClipse#852](https://github.com/eclipse/chemclipse/pull/852)
