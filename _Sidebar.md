@@ -5,6 +5,7 @@
 
 + [Users](users)
     + [FAQ](faq)
+    + [CLI](cli)
 + [Developers](developers)
 
 #### Commercial Extensions
