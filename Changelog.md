@@ -2,7 +2,7 @@
 ## 202201121633
 * Peak Detector [Template]
   * Added a button to adjust the start/stop retention time of all listed position markers at once. [OpenChrom#181](https://github.com/OpenChrom/openchrom/issues/181)
-  * Removed the necessity to press the "Save" button when changing values. [OpenChrom#180](https://github.com/OpenChrom/openchrom/issues/180)
+  * Removed the necessity to press the "Save" :floppy_disk: button when changing values. [OpenChrom#180](https://github.com/OpenChrom/openchrom/issues/180)
 * Added a proper table representation in the settings to the
   * Peak Identifier [Template] [OpenChrom#182](https://github.com/OpenChrom/openchrom/issues/182)
   * Trace Ratio Classifier [OpenChrom#183](https://github.com/OpenChrom/openchrom/issues/183)
@@ -15,7 +15,7 @@
   * printing empty tables when there are no peaks. [OpenChrom#193](https://github.com/OpenChrom/openchrom/pull/193)
 * Added optional processor settings to the `.pdf` report header. [OpenChrom#194](https://github.com/OpenChrom/openchrom/pull/194)
 * Fixed HPLC-DAD `.ocb` chromatograms not importing peaks. [ChemClipse#858](https://github.com/eclipse/chemclipse/pull/858)
-* Added a rename description button to the process method editor. [ChemClipse#861](https://github.com/eclipse/chemclipse/issues/861)
+* Added a rename :label: description button to the process method editor. [ChemClipse#861](https://github.com/eclipse/chemclipse/issues/861)
 * Added a penalty calculation view to visualize the parameters. [ChemClipse#863](https://github.com/eclipse/chemclipse/issues/863)
 * Fixed batch job not being marked with `*` when modifying entries. [ChemClipse#868](https://github.com/eclipse/chemclipse/issues/868)
 
