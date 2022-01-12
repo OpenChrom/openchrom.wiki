@@ -10,8 +10,9 @@
   * Quant Ratio Classifier [OpenChrom#185](https://github.com/OpenChrom/openchrom/issues/185)
 * Added a peak "Named Traces" export for import in the chromatogram overlay. [OpenChrom#190](https://github.com/OpenChrom/openchrom/issues/190)
 * Added a user configurable `.csv` Report. [OpenChrom#191](https://github.com/OpenChrom/openchrom/pull/191)
-* Fixed `.pdf` report for HPLC-DAD chromatograms with negative intensities. [OpenChrom#193](https://github.com/OpenChrom/openchrom/pull/193)
-* Fixed `.pdf` report printing empty tables when there are no peaks. [OpenChrom#193](https://github.com/OpenChrom/openchrom/pull/193)
+* Fixed `.pdf` report
+  * for HPLC-DAD chromatograms with negative intensities. [OpenChrom#193](https://github.com/OpenChrom/openchrom/pull/193)
+  * printing empty tables when there are no peaks. [OpenChrom#193](https://github.com/OpenChrom/openchrom/pull/193)
 * Added optional processor settings to the `.pdf` report header. [OpenChrom#194](https://github.com/OpenChrom/openchrom/pull/194)
 * Fixed HPLC-DAD `.ocb` chromatograms not importing peaks. [ChemClipse#858](https://github.com/eclipse/chemclipse/pull/858)
 * Added a rename description button to the process method editor. [ChemClipse#861](https://github.com/eclipse/chemclipse/issues/861)
