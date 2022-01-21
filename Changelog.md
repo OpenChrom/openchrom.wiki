@@ -1,4 +1,14 @@
 # 1.4.0
+## 202201211106
+* Added a mass spectral hash (splash) converter. [OpenChrom#107](https://github.com/OpenChrom/openchrom/pull/107)
+* Added full scans to `.animl` MS chromatograms. [OpenChrom#197](https://github.com/OpenChrom/openchrom/pull/197)
+* Added additional fields to the CSV report. [OpenChrom#196](https://github.com/OpenChrom/openchrom/pull/196)
+* Added softer background colors to quantitation and targets list. [ChemClipse#870](https://github.com/eclipse/chemclipse/pull/870)
+* Fixed chromatogram editor not being marked as changed consistently. [ChemClipse#879](https://github.com/eclipse/chemclipse/pull/879), [ChemClipse#875](https://github.com/eclipse/chemclipse/pull/875), [ChemClipse#873](https://github.com/eclipse/chemclipse/pull/873)
+* Fixed database editor not being marked as changed. [ChemClipse#877](https://github.com/eclipse/chemclipse/pull/877)
+* Fixed a crash in the quantitation report. [ChemClipse#878](https://github.com/eclipse/chemclipse/issues/878)
+* Fixed mass spectrum editor being marked as dirty when there are no changes. [ChemClipse#876](https://github.com/eclipse/chemclipse/pull/876)
+
 ## 202201121633
 * Peak Detector [Template]
   * Added a button to adjust the start/stop retention time of all listed position markers at once. [OpenChrom#181](https://github.com/OpenChrom/openchrom/issues/181)
