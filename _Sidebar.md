@@ -7,6 +7,7 @@
     + [FAQ](faq)
     + [CLI](cli)
     + [CSV](csv)
+    + [Folders](folders)
 + [Developers](developers)
 
 #### Commercial Extensions
