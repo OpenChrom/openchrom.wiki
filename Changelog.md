@@ -1,4 +1,23 @@
 # 1.4.0
+## 202202110424
+* Added Peak Review [Template] and [Direct] modus for HPLC-DAD and UV/Vis [OpenChrom#198](https://github.com/OpenChrom/openchrom/issues/198)
+* Added column width/order saving to Peak Review UI [OpenChrom#204](https://github.com/OpenChrom/openchrom/pull/204)
+* Added plotting hints to the `animl` exporters. [OpenChrom#206](https://github.com/OpenChrom/openchrom/pull/206)
+* Added undo/redo for peak/scan deletion. [ChemClipse#886](https://github.com/eclipse/chemclipse/pull/886)
+* Added a user configurable limit for undo actions. [ChemClipse#892](https://github.com/eclipse/chemclipse/pull/892)
+* Added a method to enable the rasterization of HPLC-DAD data. [ChemClipse#899](https://github.com/eclipse/chemclipse/pull/892)
+* Fixed required fields missing in the `.animl` exporters. [OpenChrom#205](https://github.com/OpenChrom/openchrom/pull/205)
+* Fixed an update loop in profile mass spectrum editor. [ChemClipse#881](https://github.com/eclipse/chemclipse/pull/881)
+* Fixed chromatogram not getting set dirty when quantifying peaks. [ChemClipse#882](https://github.com/eclipse/chemclipse/pull/882)
+* Fixed editor extend Y label mentioning the wrong axis. [ChemClipse#883](https://github.com/eclipse/chemclipse/issues/883)
+* Fixed chromatogram chart wizards not inheriting the extend Y option. [ChemClipse#884](https://github.com/eclipse/chemclipse/issues/884)
+* Fixed link peak/scan list with editor using the wrong icon. [ChemClipse#890](https://github.com/eclipse/chemclipse/pull/890) [ChemClipse#900](https://github.com/eclipse/chemclipse/pull/900)
+* Fixed database editor button not toggling their toolbars. [ChemClipse#891](https://github.com/eclipse/chemclipse/pull/891)
+* Fixed retention index to retention time mapping sometimes failing. [ChemClipse#898](https://github.com/eclipse/chemclipse/issues/898)
+* Fixed a performance problem with the Molecule view. [ChemClipse#888](https://github.com/eclipse/chemclipse/pull/888)
+* Fixed `*.cal` editor not being marked as dirty when changes were made. [ChemClipse#897](https://github.com/eclipse/chemclipse/pull/897)
+* Fixed Scan Remover Filter sometimes failing. [ChemClipse#902](https://github.com/eclipse/chemclipse/issues/902)
+
 ## 202201211106
 * Added a mass spectral hash (splash) converter. [OpenChrom#107](https://github.com/OpenChrom/openchrom/pull/107)
 * Added full scans to `.animl` MS chromatograms. [OpenChrom#197](https://github.com/OpenChrom/openchrom/pull/197)
