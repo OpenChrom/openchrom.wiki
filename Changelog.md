@@ -1,4 +1,16 @@
 # 1.4.0
+## 202202181446
+* Added softer background colors to ratio and peak status texts. [OpenChrom#207](https://github.com/OpenChrom/openchrom/pull/207)
+* Added quantification fields to the `.csv` report builder. [OpenChrom#208](https://github.com/OpenChrom/openchrom/pull/208)
+* Added undo/redo support for Denoising [ChemClipse#903](https://github.com/eclipse/chemclipse/pull/903)
+* Added performance improvements to importing MALDI-TOF MS data. [ChemClipse#904](https://github.com/eclipse/chemclipse/pull/904)
+* Added a delimiter option to the [[CSV]] chromatogram import. [ChemClipse#909](https://github.com/eclipse/chemclipse/issues/909)
+* Fixed a compatibility problem in GC-FID `.animl` export. [OpenChrom#209](https://github.com/OpenChrom/openchrom/pull/209)
+* Fixed chromatogram not refreshing when changing label settings. [ChemClipse#905](https://github.com/eclipse/chemclipse/pull/905)
+* Fixed chromatogram reference dropdown box not updating labels. [ChemClipse#906](https://github.com/eclipse/chemclipse/pull/906)
+* Fixed performance problems when `.msl` and `nist.db` identifiers are not configured. [ChemClipse#904](https://github.com/eclipse/chemclipse/pull/904)
+* Removed the peak filter setting from the Bruker flex plugin.
+
 ## 202202110424
 * Added Peak Review [Template] and [Direct] modus for HPLC-DAD and UV/Vis [OpenChrom#198](https://github.com/OpenChrom/openchrom/issues/198)
 * Added column width/order saving to Peak Review UI [OpenChrom#204](https://github.com/OpenChrom/openchrom/pull/204)
