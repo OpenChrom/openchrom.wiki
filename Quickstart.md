@@ -13,7 +13,6 @@
 0. Clone the repositories via the "Git Repositories" view in the Eclipse IDE:
 
     * `git clone git@github.com:OpenChrom/openchrom.git`
-    * `git clone git@github.com:OpenChrom/bundlejre.git`
 
 0. The minimal project set you need to run OpenChrom e.g. on Linux is:
 
