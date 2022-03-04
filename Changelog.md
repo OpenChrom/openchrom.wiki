@@ -1,14 +1,33 @@
 # 1.4.0
+## 202203041443
+* Added support for the [mMass](https://github.com/xxao/mMass) `.msd` MALDI file format. [ChemClipse#911](https://github.com/eclipse/chemclipse/pull/911)
+* Added a filter to enable setting the selected scan via a process method. [ChemClipse#915](https://github.com/eclipse/chemclipse/issues/915)
+* Added sample metadata for MALDI-TOF MS spectra. [ChemClipse#914](https://github.com/eclipse/chemclipse/pull/914)
+* Added external quantitation reference entry to area % report. [ChemClipse#922](https://github.com/eclipse/chemclipse/pull/922)
+* Added alkane calibration standard matching by CAS or IUPAC name. [ChemClipse#923](https://github.com/eclipse/chemclipse/pull/923)
+* Fixed Peak/Scan List not updating after hidden in the background. [ChemClipse#913](https://github.com/eclipse/chemclipse/pull/913), [ChemClipse#920](https://github.com/eclipse/chemclipse/pull/920)
+* Fixed Targets not updating after hidden in the background. [ChemClipse#926](https://github.com/eclipse/chemclipse/pull/926), [ChemClipse#930](https://github.com/eclipse/chemclipse/pull/930), [ChemClipse#932](https://github.com/eclipse/chemclipse/pull/932)
+* Fixed Scan Table not updating after hidden in the background. [ChemClipse#927](https://github.com/eclipse/chemclipse/pull/927), [ChemClipse#930](https://github.com/eclipse/chemclipse/pull/930)
+* Fixed Scan Chart not updating after hidden in the background. [ChemClipse#929](https://github.com/eclipse/chemclipse/pull/929), [ChemClipse#930](https://github.com/eclipse/chemclipse/pull/930)
+* Fixed Scan Comparison not updating after hidden in the background. [ChemClipse#931](https://github.com/eclipse/chemclipse/pull/931)
+* Fixed undoable :leftwards_arrow_with_hook: filters resetting the chart range. [ChemClipse#917](https://github.com/eclipse/chemclipse/pull/917)
+* Fixed Peak Traces not updating after hidden in the background. [ChemClipse#924](https://github.com/eclipse/chemclipse/pull/924)
+* Fixed MALDI ion table performance when loading high-resolution data. [ChemClipse#910](https://github.com/eclipse/chemclipse/pull/910)
+* Fixed bright yellow :yellow_square: background colors. [ChemClipse#928](https://github.com/eclipse/chemclipse/pull/928)
+* Fixed [AnIML](https://github.com/AnIML/) converter reading unrelated files and crashing. [OpenChrom#215](https://github.com/OpenChrom/openchrom/pull/215)
+
 ## 202202181446
 * Added softer background colors to ratio and peak status texts. [OpenChrom#207](https://github.com/OpenChrom/openchrom/pull/207)
 * Added quantification fields to the `.csv` report builder. [OpenChrom#208](https://github.com/OpenChrom/openchrom/pull/208)
 * Added undo/redo support for Denoising [ChemClipse#903](https://github.com/eclipse/chemclipse/pull/903)
-* Added performance improvements to importing MALDI-TOF MS data. [ChemClipse#904](https://github.com/eclipse/chemclipse/pull/904)
+* Added performance improvements to importing MALDI-TOF MS data. [ChemClipse#904](https://github.com/eclipse/chemclipse/pull/907)
+* Added performance improvements when MSD datebases are not available. [ChemClipse#904](https://github.com/eclipse/chemclipse/pull/904)
 * Added a delimiter option to the [[CSV]] chromatogram import. [ChemClipse#909](https://github.com/eclipse/chemclipse/issues/909)
 * Fixed a compatibility problem in GC-FID `.animl` export. [OpenChrom#209](https://github.com/OpenChrom/openchrom/pull/209)
 * Fixed chromatogram not refreshing when changing label settings. [ChemClipse#905](https://github.com/eclipse/chemclipse/pull/905)
 * Fixed chromatogram reference dropdown box not updating labels. [ChemClipse#906](https://github.com/eclipse/chemclipse/pull/906)
 * Fixed performance problems when `.msl` and `nist.db` identifiers are not configured. [ChemClipse#904](https://github.com/eclipse/chemclipse/pull/904)
+* Fixed a resource leak when using Peak Review/Detection wizards. [OpenChrom#211](https://github.com/OpenChrom/openchrom/pull/211)
 * Removed the peak filter setting from the Bruker flex plugin.
 
 ## 202202110424
