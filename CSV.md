@@ -1,4 +1,4 @@
-The CSV (character separated values) file format is structured in the following way:
+The CSV (character separated values) file format for chromatography coupled with mass spectrometric detectors is structured in the following way:
 
 ```csv
 RT(milliseconds);RT(minutes) - NOT USED BY IMPORT;RI;15;16;17;18;19;...
