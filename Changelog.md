@@ -1,3 +1,19 @@
+# 1.5.0
+## 20220325
+* Fixed a crash when `.gaml` files contain peak data but no baseline. [OpenChrom#228](https://github.com/OpenChrom/openchrom/pull/228)
+* Fixed peak table lagging when scrolling with arrow keys :arrow_down: [ChemClipse#973](https://github.com/eclipse/chemclipse/pull/973)
+* Fixed perspective switcher, asking for a change when switching to current perspective. [ChemClipse#970](https://github.com/eclipse/chemclipse/issues/970)
+* Fixed multi selection in Peak/Scan List. [ChemClipse#968](https://github.com/eclipse/chemclipse/pull/968)
+* Fixed wizards force closing when double-clicking a file. [ChemClipse#967](https://github.com/eclipse/chemclipse/pull/967)
+* Fixed a crash in Scan Comparison. [ChemClipse#955](https://github.com/eclipse/chemclipse/pull/955)
+* Fixed a crash in the Scan Table. [ChemClipse#940](https://github.com/eclipse/chemclipse/pull/940)
+* Fixed a crash when system settings are saved in the batch process. [ChemClipse#933](https://github.com/eclipse/chemclipse/pull/933)
+* Fixed Peak/Scan List not updating when setting new Target Scan by quick access button in Scan Chart. [ChemClipse#935](https://github.com/eclipse/chemclipse/pull/935)
+* Added dark mode high DPI compatible icons. [OpenChrom#234](https://github.com/OpenChrom/openchrom/pull/234) [ChemClipse#959](https://github.com/eclipse/chemclipse/pull/959) [ChemClipse#951](https://github.com/eclipse/chemclipse/pull/951) [ChemClipse#946](https://github.com/eclipse/chemclipse/pull/946)
+* Added a check for missing traces in Peak Review Direct. [OpenChrom#221](https://github.com/OpenChrom/openchrom/pull/221)
+* Added a new red :red_square: color scheme for task tiles. [ChemClipse#971](https://github.com/eclipse/chemclipse/pull/971) [ChemClipse#726](https://github.com/eclipse/chemclipse/pull/726)
+* Added bigger fonts on macOS [ChemClipse#958](https://github.com/eclipse/chemclipse/pull/958)
+
 # 1.4.0
 ## 202203041443
 * Added support for the [mMass](https://github.com/xxao/mMass) `.msd` MALDI file format. [ChemClipse#911](https://github.com/eclipse/chemclipse/pull/911)
