@@ -2,9 +2,9 @@
 
 ## Location
 
-* Windows: `%USERPROFILE%\.openchrom\1.4.x`
-* Mac OS X: `$HOME/.openchrom/1.4.x`
-* Linux `$HOME/.openchrom/1.4.x`
+* Windows: `%USERPROFILE%\.openchrom\1.5.x`
+* Mac OS X: `$HOME/.openchrom/1.5.x`
+* Linux `$HOME/.openchrom/1.5.x`
 
 
 ## Contents
@@ -21,8 +21,8 @@
 
 ## Location
 
-* Windows: `%USERPROFILE%\OpenChrom\1.4.x`
-* Mac OS X: `$HOME/OpenChrom/1.4.x`
-* Linux `$HOME/OpenChrom/1.4.x`
+* Windows: `%USERPROFILE%\OpenChrom\1.5.x`
+* Mac OS X: `$HOME/OpenChrom/1.5.x`
+* Linux `$HOME/OpenChrom/1.5.x`
 
 This folder contains the workspace which is available in the project explorer.
