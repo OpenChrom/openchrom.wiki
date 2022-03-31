@@ -9,6 +9,7 @@
 * Fixed a crash in the Scan Table. [ChemClipse#940](https://github.com/eclipse/chemclipse/pull/940)
 * Fixed a crash when system settings are saved in the batch process. [ChemClipse#933](https://github.com/eclipse/chemclipse/pull/933)
 * Fixed Peak/Scan List not updating when setting new Target Scan by quick access button in Scan Chart. [ChemClipse#935](https://github.com/eclipse/chemclipse/pull/935)
+* Fixed welcome screen never disappearing on current macOS. [SWTChart#254](https://github.com/eclipse/swtchart/pull/254) [OpenChrom#128](https://github.com/OpenChrom/openchrom/pull/128) [ChemClipse#688](https://github.com/eclipse/chemclipse/pull/688) [OpenChromThirdparty #13](https://github.com/OpenChrom/openchrom3rdpl/pull/13) [ChemClipse#962](https://github.com/eclipse/chemclipse/pull/962) [ChemClipse#944](https://github.com/eclipse/chemclipse/pull/944) [ChemClipse#941](https://github.com/eclipse/chemclipse/pull/941)
 * Added dark mode high DPI compatible icons. [OpenChrom#234](https://github.com/OpenChrom/openchrom/pull/234) [ChemClipse#959](https://github.com/eclipse/chemclipse/pull/959) [ChemClipse#951](https://github.com/eclipse/chemclipse/pull/951) [ChemClipse#946](https://github.com/eclipse/chemclipse/pull/946)
 * Added a check for missing traces in Peak Review Direct. [OpenChrom#221](https://github.com/OpenChrom/openchrom/pull/221)
 * Added a new red :red_square: color scheme for task tiles. [ChemClipse#971](https://github.com/eclipse/chemclipse/pull/971) [ChemClipse#726](https://github.com/eclipse/chemclipse/pull/726)
