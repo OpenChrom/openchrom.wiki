@@ -1,4 +1,17 @@
 # 1.5.0
+## 20220408
+* Added parser support for `.cdf` peaks [OpenChrom#237](https://github.com/OpenChrom/openchrom/pull/237)
+* Added `.gaml` peaks without baseline as identified scans. [OpenChrom#242](https://github.com/OpenChrom/openchrom/pull/242)
+* Added a streamlined PCR perspective. [ChemClipse#984](https://github.com/eclipse/chemclipse/pull/984)
+* Fixed Peak/Scan List scrolling to top upon multi selection [ChemClipse#987](https://github.com/eclipse/chemclipse/pull/987)
+* Fixed Time Range Selection modifying time ranges out of selection. [ChemClipse#988](https://github.com/eclipse/chemclipse/issues/988)
+* Fixed PCA demo data export and processing [ChemClipse#992](https://github.com/eclipse/chemclipse/issues/992)
+* Fixed Console not being displayed in Data Analysis. [ChemClipse#993](https://github.com/eclipse/chemclipse/issues/993)
+* Added QuantitationEntry support for _n_ signals. [ChemClipse#994](https://github.com/eclipse/chemclipse/issues/994)
+* Added setting pages for scan identifiers in the Scan Chart. [ChemClipse#998](https://github.com/eclipse/chemclipse/issues/998)
+* Added read only cell access to selected values. [ChemClipse#1000](https://github.com/eclipse/chemclipse/pull/1000)
+* Added peak based PCA by retention index. [ChemClipse#1001](https://github.com/eclipse/chemclipse/pull/1001)
+
 ## 20220325
 * Fixed a crash when `.gaml` files contain peak data but no baseline. [OpenChrom#228](https://github.com/OpenChrom/openchrom/pull/228)
 * Fixed peak table lagging when scrolling with arrow keys :arrow_down: [ChemClipse#973](https://github.com/eclipse/chemclipse/pull/973)
