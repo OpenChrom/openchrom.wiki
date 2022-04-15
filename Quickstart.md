@@ -22,4 +22,4 @@
 
 0. All compile errors should be gone.
 
-0. Press the run or debug button to start OpenChrom.
+0. Select the `.product` and press the run button to start OpenChrom.
