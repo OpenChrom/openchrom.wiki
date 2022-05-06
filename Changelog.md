@@ -1,4 +1,13 @@
 # 1.5.0
+## 20220506
+* Added Traces Export Option: Named Traces. [ChemClipse#1003](https://github.com/eclipse/chemclipse/issues/1003)
+* Added quantitation flag to `.ocb` exports. [ChemClipse#1005](https://github.com/eclipse/chemclipse/issues/1005)
+* Added baseline models to `.ocb` exports. [ChemClipse#1006](https://github.com/eclipse/chemclipse/issues/1006)
+* Added a setting to mark peaks with hidden targets [ChemClipse#1008](https://github.com/eclipse/chemclipse/issues/1008)
+* Fixed `.mzXML` with namespaces not being read. [ChemClipse#1009](https://github.com/eclipse/chemclipse/pull/1009)
+* Fixed asking to save chromatograms twice on exit. [ChemClipse#1019](https://github.com/eclipse/chemclipse/pull/1019)
+* Fixed AMDIS setting being initialized with invalid paths. [ChemClipse#1022](https://github.com/eclipse/chemclipse/pull/1022)
+
 ## 20220408
 * Added parser support for `.cdf` peaks [OpenChrom#237](https://github.com/OpenChrom/openchrom/pull/237)
 * Added `.gaml` peaks without baseline as identified scans. [OpenChrom#242](https://github.com/OpenChrom/openchrom/pull/242)
