@@ -1,7 +1,7 @@
 # 1.5.0
 ## 20220506
 * Added Traces Export Option: Named Traces. [ChemClipse#1003](https://github.com/eclipse/chemclipse/issues/1003)
-* Added quantitation flag to `.ocb` exports. [ChemClipse#1005](https://github.com/eclipse/chemclipse/issues/1005)
+* Added quantitations to `.ocb` exports. [ChemClipse#1005](https://github.com/eclipse/chemclipse/issues/1005)
 * Added baseline models to `.ocb` exports. [ChemClipse#1006](https://github.com/eclipse/chemclipse/issues/1006)
 * Added a setting to mark peaks with hidden targets [ChemClipse#1008](https://github.com/eclipse/chemclipse/issues/1008)
 * Fixed `.mzXML` with namespaces not being read. [ChemClipse#1009](https://github.com/eclipse/chemclipse/pull/1009)
