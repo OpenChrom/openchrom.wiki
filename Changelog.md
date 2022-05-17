@@ -1,4 +1,21 @@
 # 1.5.0
+## 20220517
+* CSV Report
+  * Disable the editor when system settings are chosen. [OpenChrom#256](https://github.com/OpenChrom/openchrom/pull/256)
+  * Label the columns to differentiate. [OpenChrom#256](https://github.com/OpenChrom/openchrom/pull/256)
+  * Fixed fields getting skipped when no content is available. [OpenChrom#264](https://github.com/OpenChrom/openchrom/pull/264)
+  * Added peak width fields. [OpenChrom#264](https://github.com/OpenChrom/openchrom/pull/264)
+  * Avoid brackets to create compatible `.csv` [OpenChrom#264](https://github.com/OpenChrom/openchrom/pull/264)
+* Added Retention Index to Template Processors [OpenChrom#253](https://github.com/OpenChrom/openchrom/issues/253), [OpenChrom#254](https://github.com/OpenChrom/openchrom/issues/254)
+* Added position adjustments on current selection [OpenChrom#255](https://github.com/OpenChrom/openchrom/issues/255)
+* Added a chromatogram filter to calculate the RI using information from scans. [OpenChrom#258](https://github.com/OpenChrom/openchrom/issues/258) https://github.com/eclipse/chemclipse/issues/1033
+* Added an option to define the match quality for transferred peaks. [OpenChrom#260](https://github.com/OpenChrom/openchrom/issues/260) 
+* Added tab, comma, semicolon and whitespace delimiter options to `.xy` [ChemClipse#1035](https://github.com/eclipse/chemclipse/issues/1035)
+* Added a limit match factor and quality to the SGH-C Classifier. [ChemClipse#1032](https://github.com/eclipse/chemclipse/issues/1032)
+* Added integration based on HPLC-DAD wavelengths. [ChemClipse#1028](https://github.com/eclipse/chemclipse/issues/1028)
+* Fixed file saving problems on Linux [ChemClipse#1027](https://github.com/eclipse/chemclipse/pull/1027)
+* Fixed molecule resize and scaling. [ChemClipse#1034](https://github.com/eclipse/chemclipse/issues/1034)
+
 ## 20220506
 * Added Traces Export Option: Named Traces. [ChemClipse#1003](https://github.com/eclipse/chemclipse/issues/1003)
 * Added quantitations to `.ocb` exports. [ChemClipse#1005](https://github.com/eclipse/chemclipse/issues/1005)
