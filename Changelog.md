@@ -1,4 +1,6 @@
 # 1.5.0
+## 20220527
+
 ## 20220517
 * CSV Report
   * Disable the editor when system settings are chosen. [OpenChrom#256](https://github.com/OpenChrom/openchrom/pull/256)
