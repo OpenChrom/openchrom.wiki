@@ -2,10 +2,10 @@
 ## 20220527
 * Subtract scan part - enable button for scan and range. [ChemClipse#1052](https://github.com/eclipse/chemclipse/issues/1052)
 * Combined Scan Support
-* Library File (MS) identifier to use combined scan export. [ChemClipse#1053](https://github.com/eclipse/chemclipse/issues/1053)
-* Processor to export the chromatogram selection. [ChemClipse#1051](https://github.com/eclipse/chemclipse/issues/1051)
-* Chromatogram export converter. [ChemClipse#1050](https://github.com/eclipse/chemclipse/issues/1050)
-* Processor for MSD model settings. [ChemClipse#1049](https://github.com/eclipse/chemclipse/issues/1049)
+  * Library File (MS) identifier to use combined scan export. [ChemClipse#1053](https://github.com/eclipse/chemclipse/issues/1053)
+  * Processor to export the chromatogram selection. [ChemClipse#1051](https://github.com/eclipse/chemclipse/issues/1051)
+  * Chromatogram export converter. [ChemClipse#1050](https://github.com/eclipse/chemclipse/issues/1050)
+  * Processor for MSD model settings. [ChemClipse#1049](https://github.com/eclipse/chemclipse/issues/1049)
 * Time ranges chart - handle missing chromatogram selection. [ChemClipse#1043](https://github.com/eclipse/chemclipse/issues/1043)
 * PCR editor improvements. [ChemClipse#1040](https://github.com/eclipse/chemclipse/issues/1040)
 * Handle zero values HPLC-DAD ARW converter. [ChemClipse#1037](https://github.com/eclipse/chemclipse/issues/1037)
