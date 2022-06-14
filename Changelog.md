@@ -1,4 +1,26 @@
 # 1.5.0
+## 20220614
+* Added a filter to delete peaks by a given quantitation limit. [ChemClipse#1062](https://github.com/eclipse/chemclipse/issues/1062)
+* Added support for classifying mass spectra from databases. [ChemClipse#1061](https://github.com/eclipse/chemclipse/issues/1061)
+* Added a tab to switch in the Targets list. [ChemClipse#1060](https://github.com/eclipse/chemclipse/issues/1060)
+* Removed optional plural forms from UI labels. [ChemClipse#1058](https://github.com/eclipse/chemclipse/issues/1058)
+* Changed the Named Traces file extension to `*.ntr` [ChemClipse#1057](https://github.com/eclipse/chemclipse/issues/1057)
+* Changed the Time Ranges file extension to `*.tra`. [ChemClipse#1056](https://github.com/eclipse/chemclipse/issues/1056)
+* Fixed measurement overlays never disappearing. [ChemClipse#1055](https://github.com/eclipse/chemclipse/issues/1055)
+* Added functionality to create a combined spectrum from a list of spectra. [ChemClipse#1054](https://github.com/eclipse/chemclipse/issues/1054)
+* Changed Peak Identifier Template file extension to `*.pit` [OpenChrom#275](https://github.com/OpenChrom/openchrom/issues/275)
+* Added quantitation for the selected peak to Peak Review UI. [OpenChrom#274](https://github.com/OpenChrom/openchrom/issues/274)
+* Added manual targets to the Template Review UI. [OpenChrom#273](https://github.com/OpenChrom/openchrom/issues/273)
+* Changed the Peak Review Template file extension to `*.prt`. [OpenChrom#272](https://github.com/OpenChrom/openchrom/issues/272)
+* Changed the Time Ratio Classifier file extension to `*.tir`. [OpenChrom#271](https://github.com/OpenChrom/openchrom/issues/271)
+* Added support for Time Ratio Classifier via process methods. [OpenChrom#271](https://github.com/OpenChrom/openchrom/issues/271)
+* Added a compiler for peaks and scans in the Time Ratio Classifier. [OpenChrom#271](https://github.com/OpenChrom/openchrom/issues/271)
+* Changed the Trace Ratio Classifier file extension to `*.trr`. [OpenChrom#270](https://github.com/OpenChrom/openchrom/issues/270)
+* Added support for Trace Ratio Classifier via process methods. [OpenChrom#270](https://github.com/OpenChrom/openchrom/issues/270)
+* Added a compiler for peaks and scans in the Trace Ratio Classifier. [OpenChrom#270](https://github.com/OpenChrom/openchrom/issues/270)
+* Changed Named Traces file extension to `*.ntr` [OpenChrom#270](https://github.com/OpenChrom/openchrom/issues/269)
+* Changed Time Ranges file extension to `*.tra` [OpenChrom#270](https://github.com/OpenChrom/openchrom/issues/268)
+
 ## 20220527
 * Subtract scan part - enable button for scan and range. [ChemClipse#1052](https://github.com/eclipse/chemclipse/issues/1052)
 * Combined Scan Support
