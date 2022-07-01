@@ -9,6 +9,7 @@
 * Peak Classifier (Assign) - support CAS and Reference ID [ChemClipse#1065](https://github.com/eclipse/chemclipse/issues/1065)
 * Peak Classifier (Assign) - assignment fails if case sensitive is deselected [ChemClipse#1064](https://github.com/eclipse/chemclipse/issues/1064)
 * Settings Dialog - fixed opaque combo box on Linux [ChemClipse#1063](https://github.com/eclipse/chemclipse/issues/1063)
+* Template Processor - validate text entries on export [OpenChrom#277](https://github.com/OpenChrom/openchrom/issues/277)
 ## 20220614
 * Added a filter to delete peaks by a given quantitation limit. [ChemClipse#1062](https://github.com/eclipse/chemclipse/issues/1062)
 * Added support for classifying mass spectra from databases. [ChemClipse#1061](https://github.com/eclipse/chemclipse/issues/1061)
