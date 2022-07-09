@@ -1,4 +1,8 @@
 # 1.5.0
+## 20220708
+* Ion Rounding - add suggested scheme  [ChemClipse#1081](https://github.com/eclipse/chemclipse/issues/1081)
+* Time Ranges Chromatogram - GTK ComboViewer Background   [ChemClipse#1080](https://github.com/eclipse/chemclipse/issues/1080)
+* Peak Integrator - issue area < 1  [ChemClipse#1079](https://github.com/eclipse/chemclipse/issues/1079)
 ## 20220701
 * Scan Chart - enable fixed x|y range  [ChemClipse#1076](https://github.com/eclipse/chemclipse/issues/1076)
 * Traces Export - add sort option [ChemClipse#1075](https://github.com/eclipse/chemclipse/issues/1075)
