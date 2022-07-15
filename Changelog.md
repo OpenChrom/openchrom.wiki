@@ -1,19 +1,25 @@
 # 1.5.0
+## 20220714
+* Added configurable tabular PCR reports for `*.csv` and `*.xlsx`. [ChemClipse#1086](https://github.com/eclipse/chemclipse/pull/1086)
+* Added a gray scale color scheme to Chromatogram Overlay. [ChemClipse#1082](https://github.com/eclipse/chemclipse/issues/1082)
+* Changed the Peak Detector Template file extension to `*.pdt` [OpenChrom#280](https://github.com/OpenChrom/openchrom/issues/280)
+
 ## 20220708
-* Ion Rounding - add suggested scheme  [ChemClipse#1081](https://github.com/eclipse/chemclipse/issues/1081)
-* Time Ranges Chromatogram - GTK ComboViewer Background   [ChemClipse#1080](https://github.com/eclipse/chemclipse/issues/1080)
-* Peak Integrator - issue area < 1  [ChemClipse#1079](https://github.com/eclipse/chemclipse/issues/1079)
+* Added an optimal low-resolution MS ion rounding scheme. [ChemClipse#1081](https://github.com/eclipse/chemclipse/issues/1081)
+* Added undo/redo to Savitzky-Golay smoothing on MSD chromatograms [ChemClipse#1079](https://github.com/eclipse/chemclipse/issues/1079)
+* Added an option to the Peak Integrator to disallow negative areas. [ChemClipse#1078](https://github.com/eclipse/chemclipse/issues/1078)
+* Fixed combo box background being transparent on Ubuntu's default Yaru theme. [ChemClipse#1080](https://github.com/eclipse/chemclipse/issues/1080)
+
 ## 20220701
-* Scan Chart - enable fixed x|y range  [ChemClipse#1076](https://github.com/eclipse/chemclipse/issues/1076)
-* Traces Export - add sort option [ChemClipse#1075](https://github.com/eclipse/chemclipse/issues/1075)
-* GTK ComboViewer Background [ChemClipse#1070](https://github.com/eclipse/chemclipse/issues/1070)
-* Improve Active for Analysis peak filter [ChemClipse#1069](https://github.com/eclipse/chemclipse/issues/1069)
-* Peak Filter - enable activate/deactivate the "Active for Analysis" flag [ChemClipse#1067](https://github.com/eclipse/chemclipse/issues/1067)
-* Combined Scan Export - the file extension is specified now [ChemClipse#1066](https://github.com/eclipse/chemclipse/issues/1066)
-* Peak Classifier (Assign) - support CAS and Reference ID [ChemClipse#1065](https://github.com/eclipse/chemclipse/issues/1065)
-* Peak Classifier (Assign) - assignment fails if case sensitive is deselected [ChemClipse#1064](https://github.com/eclipse/chemclipse/issues/1064)
-* Settings Dialog - fixed opaque combo box on Linux [ChemClipse#1063](https://github.com/eclipse/chemclipse/issues/1063)
-* Template Processor - validate text entries on export [OpenChrom#277](https://github.com/OpenChrom/openchrom/issues/277)
+* Added options to enable a fixed range for the axis in Scan Chart. [ChemClipse#1076](https://github.com/eclipse/chemclipse/issues/1076)
+* Added an option to sort the trace export from Scan Chart.[ChemClipse#1075](https://github.com/eclipse/chemclipse/issues/1075)
+* Fixed combo box background being transparent on Ubuntu's default Yaru theme. [ChemClipse#1063](https://github.com/eclipse/chemclipse/issues/1063), [ChemClipse#1070](https://github.com/eclipse/chemclipse/issues/1070)
+* Added Peak Filter - Activate/Deactivate by Classification [ChemClipse#1069](https://github.com/eclipse/chemclipse/issues/1069),  [ChemClipse#1067](https://github.com/eclipse/chemclipse/issues/1067)
+* Added default `.msl` file extension for Combined Scan Export [ChemClipse#1066](https://github.com/eclipse/chemclipse/issues/1066)
+* Added support for CAS and Reference ID in Peak Classifier (Assign) [ChemClipse#1065](https://github.com/eclipse/chemclipse/issues/1065)
+* Fixed Peak Classifier (Assign) failing when case-sensitive is deselected [ChemClipse#1064](https://github.com/eclipse/chemclipse/issues/1064)
+* Fixed special chars like `;` or `|` breaking the Template Processor. [OpenChrom#277](https://github.com/OpenChrom/openchrom/issues/277)
+
 ## 20220614
 * Added a filter to delete peaks by a given quantitation limit. [ChemClipse#1062](https://github.com/eclipse/chemclipse/issues/1062)
 * Added support for classifying mass spectra from databases. [ChemClipse#1061](https://github.com/eclipse/chemclipse/issues/1061)
