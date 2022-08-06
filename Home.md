@@ -2,7 +2,7 @@
 
 Please refer to the sidebar on the right to find any topics that might be interesting for you.
 
-### [⬇ Download OpenChrom® for Linux/Mac/Windows](https://lablicate.com/platform/openchrom/download)
+### [⬇ Download OpenChrom® for Linux/Mac/Windows](https://openchrom.net/download)
 
 If you use the Open Source version in your thesis, please cite it as
 
