@@ -1,12 +1,13 @@
 # 1.5.0
 ## 20220805
 * Fixed `.animl` saving and filename display. [OpenChrom#286](https://github.com/OpenChrom/openchrom/pull/286)
-* Added icons to the right-click menu. [OpenChrom#287](https://github.com/OpenChrom/openchrom/pull/287). [ChemClipse#1097](https://github.com/eclipse/chemclipse/pull/1097), [ChemClipse#1093](https://github.com/eclipse/chemclipse/pull/1093)
+* Added icons to the right-click menu. [OpenChrom#287](https://github.com/OpenChrom/openchrom/pull/287). [ChemClipse#1097](https://github.com/eclipse/chemclipse/pull/1097), [ChemClipse#1093](https://github.com/eclipse/chemclipse/pull/1093), [SWTChart#299](https://github.com/eclipse/swtchart/pull/299), [SWTChart#296](https://github.com/eclipse/swtchart/pull/296)
 * Added context-sensitive help. [ChemClipse#1099](https://github.com/eclipse/chemclipse/pull/1099)
 * Added a right-click menu to the PCR chart. [ChemClipse#1094](https://github.com/eclipse/chemclipse/pull/1094)
 * Added `*.cal` export for GC-FID. [ChemClipse#1092](https://github.com/eclipse/chemclipse/issues/1092)
 * Added process methods to the <kbd>CTRL</kbd> + <kbd>3</kbd> command menu. [ChemClipse#1089](https://github.com/eclipse/chemclipse/pull/1089)
 * Added undo/redo to all filters that delete peaks. [ChemClipse#1087](https://github.com/eclipse/chemclipse/pull/1087)
+* Added partial German translations. [SWTChart#298](https://github.com/eclipse/swtchart/pull/298)
 
 ## 20220714
 * Added user configurable `.csv` and `.xlsx` PCR reports. [ChemClipse#1086](https://github.com/eclipse/chemclipse/pull/1086)
