@@ -1,4 +1,17 @@
 # 1.5.0
+## 20220819
+* Added a build optimized for Apple M1.
+* Added icons to CSV report and template processors. [OpenChrom#296](https://github.com/OpenChrom/openchrom/pull/296)
+* Added a tabular input to the template integrator. [OpenChrom#295](https://github.com/OpenChrom/openchrom/pull/295)
+* Added support for `.btmsp` databases consisting of multiple main spectra projections. [OpenChrom#294](https://github.com/OpenChrom/openchrom/pull/294)
+* Added a reference identifier column to the Peak Quantitation list. [ChemClipse#1111](https://github.com/eclipse/chemclipse/issues/1111)
+* Added a delete quantitation references Peak Filter [ChemClipse#1110](https://github.com/eclipse/chemclipse/issues/1110)
+* Added a title based on user input in the PCA editor [ChemClipse#1107](https://github.com/eclipse/chemclipse/issues/1107)
+* Added a Scan Duplicator filter to artificially increase the scan density [ChemClipse#1104](https://github.com/eclipse/chemclipse/issues/1104)
+* Fixed signal value in Scan Chart and Scan Table maxing out at a fixed value [ChemClipse#1100](https://github.com/eclipse/chemclipse/issues/1100)
+* Fixed diagram reset always selecting the first peak [ChemClipse#1106](https://github.com/eclipse/chemclipse/pull/1106)
+* Fixed hidden editor toolbars not updating with more than one chromatogram [ChemClipse#1105](https://github.com/eclipse/chemclipse/pull/1105)
+
 ## 20220805
 * Fixed `.animl` saving and filename display. [OpenChrom#286](https://github.com/OpenChrom/openchrom/pull/286)
 * Added icons to the right-click menu. [OpenChrom#287](https://github.com/OpenChrom/openchrom/pull/287). [ChemClipse#1097](https://github.com/eclipse/chemclipse/pull/1097), [ChemClipse#1093](https://github.com/eclipse/chemclipse/pull/1093), [SWTChart#299](https://github.com/eclipse/swtchart/pull/299), [SWTChart#296](https://github.com/eclipse/swtchart/pull/296)
