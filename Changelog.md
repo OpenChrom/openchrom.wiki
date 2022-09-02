@@ -1,4 +1,6 @@
 # 1.5.0
+## 20220902
+
 ## 20220819
 * Added a build optimized for Apple M1.
 * Added icons to CSV report and template processors. [OpenChrom#296](https://github.com/OpenChrom/openchrom/pull/296)
