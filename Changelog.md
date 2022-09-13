@@ -1,4 +1,6 @@
 # 1.5.0
+## 20220913
+
 ## 20220902
 * Refactor Time/Trace Ratio List UI [OpenChrom#303](https://github.com/OpenChrom/openchrom/issues/303)
 * Refactor Time/Trace Ratio Editor [OpenChrom#302](https://github.com/OpenChrom/openchrom/issues/302)
