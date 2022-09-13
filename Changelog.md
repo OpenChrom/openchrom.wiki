@@ -1,24 +1,22 @@
 # 1.5.0
 ## 20220913
+* Added a table input to the Peak Compensation Quantifier. [OpenChrom#304](https://github.com/OpenChrom/openchrom/pull/304)
+* Added color handling, sample / feature selection, auto updates, export, label selection to the PCA Editor. [ChemClipse#1125](https://github.com/eclipse/chemclipse/issues/1125), [SWTChart#302](https://github.com/eclipse/swtchart/issues/302)
+* Fixed `.cal` file ending being duplicated [ChemClipse#1124](https://github.com/eclipse/chemclipse/issues/1124)
 
 ## 20220902
-* Refactor Time/Trace Ratio List UI [OpenChrom#303](https://github.com/OpenChrom/openchrom/issues/303)
-* Refactor Time/Trace Ratio Editor [OpenChrom#302](https://github.com/OpenChrom/openchrom/issues/302)
-* Refactor Template Peak Detector [OpenChrom#301](https://github.com/OpenChrom/openchrom/issues/301)
-* Unified the settings table for Standards Referencer and Assigner [OpenChrom#300](https://github.com/OpenChrom/openchrom/pull/300)
+* Fixed saving and filename display of `.animl` chromatograms. [OpenChrom#285](https://github.com/OpenChrom/openchrom/issues/285)
+* Fixed PCA colors not updating when changing settings. [ChemClipse#1113](https://github.com/eclipse/chemclipse/issues/1113)
+* Fixed `.cal` file selection not working with upper/lower case in the Calibration Editor [ChemClipse#1123](https://github.com/eclipse/chemclipse/issues/1123)
+* Fixed Windows and macOS icons at higher resolutions. [OpenChrom#299](https://github.com/OpenChrom/openchrom/pull/299)
+* Fixed file converters getting chosen for directories. [ChemClipse#1112](https://github.com/eclipse/chemclipse/pull/1112)
+* Fixed performance for Mass Spectra handling slightly. [ChemClipse#1109](https://github.com/eclipse/chemclipse/pull/1109)
+* Added settings table for Standards Referencer and Assigner. [OpenChrom#300](https://github.com/OpenChrom/openchrom/pull/300)
 * Added labels to the Template combo boxes [OpenChrom#298](https://github.com/OpenChrom/openchrom/pull/298)
-* Updated OPSIN [OpenChrom#297](https://github.com/OpenChrom/openchrom/pull/297)
-* Improved 'AnIML chromatogram' File Name [OpenChrom#285](https://github.com/OpenChrom/openchrom/issues/285)
-* PCA - synchronize colors from settings [ChemClipse#1113](https://github.com/eclipse/chemclipse/issues/1113)
-* Quantitation Report - add header option and additional fields [ChemClipse#1114](https://github.com/eclipse/chemclipse/issues/1114)
-* Retention Index Calculator - via settings instead of file [ChemClipse#1121](https://github.com/eclipse/chemclipse/issues/1121)
-* Calibration Editor - enable *.cal file selection with upper/lower case [ChemClipse#1123](https://github.com/eclipse/chemclipse/issues/1123)
-* Translated the main menu into German [ChemClipse#1122](https://github.com/eclipse/chemclipse/pull/1122)
-* Optimized the UI for dark mode [ChemClipse#1118](https://github.com/eclipse/chemclipse/pull/1118)
-* Fixed Windows and macOS icons [ChemClipse#1116](https://github.com/eclipse/chemclipse/pull/1116)
-* Fixed file converters getting chosen for directories [ChemClipse#1112](https://github.com/eclipse/chemclipse/pull/1112)
-* Improved Mass Spectra performance [ChemClipse#1109](https://github.com/eclipse/chemclipse/pull/1109)
-* Added support for Dark Mode [SWTChart#300](https://github.com/eclipse/swtchart/pull/300)
+* Added header option and additional fields to the Quantitation Report. [ChemClipse#1114](https://github.com/eclipse/chemclipse/issues/1114)
+* Added a Retention Index Calculator based on saved settings instead of files. [ChemClipse#1121](https://github.com/eclipse/chemclipse/issues/1121)
+* Added a German translation of the main menu. [ChemClipse#1122](https://github.com/eclipse/chemclipse/pull/1122)
+* Added an UI optimized for dark mode. [ChemClipse#1118](https://github.com/eclipse/chemclipse/pull/1118), [SWTChart#300](https://github.com/eclipse/swtchart/pull/300)
 
 ## 20220819
 * Added a build optimized for Apple M1.
