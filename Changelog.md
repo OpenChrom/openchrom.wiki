@@ -1,4 +1,6 @@
 # 1.5.0
+## 20220930
+
 ## 20220913
 * Added a table input to the Peak Compensation Quantifier. [OpenChrom#304](https://github.com/OpenChrom/openchrom/pull/304)
 * Added color handling, sample / feature selection, auto updates, export, label selection to the PCA Editor. [ChemClipse#1125](https://github.com/eclipse/chemclipse/issues/1125), [SWTChart#302](https://github.com/eclipse/swtchart/issues/302)
