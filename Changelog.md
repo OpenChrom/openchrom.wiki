@@ -1,5 +1,21 @@
 # 1.5.0
 ## 20220930
+* Refactor Compensation Quantifier [OpenChrom#307](https://github.com/OpenChrom/openchrom/issues/307)
+* Refactor Quant Ratio Classifier [OpenChrom#306](https://github.com/OpenChrom/openchrom/issues/306)
+* Compensation Quantifier Editor [OpenChrom#305](https://github.com/OpenChrom/openchrom/issues/305)
+* PCA - display the explained variance [ChemClipse#1151](https://github.com/eclipse/chemclipse/issues/1151)
+* Added "Cheatsheets" (interactive Tutorials) [ChemClipse#1150](https://github.com/eclipse/chemclipse/issues/1150)
+* Sequence Support - match file extension [ChemClipse#1149](https://github.com/eclipse/chemclipse/issues/1149)
+* Dynamic Settings Manager - add sort option [ChemClipse#1146](https://github.com/eclipse/chemclipse/issues/1146)
+* Time Ranges UI - add select previous/next button [ChemClipse#1142](https://github.com/eclipse/chemclipse/issues/1142)
+* Fixed the PCA Files tile label [ChemClipse#1140](https://github.com/eclipse/chemclipse/issues/1140)
+* Refactor assets support [ChemClipse#1139](https://github.com/eclipse/chemclipse/issues/1139)
+* Renamed Mass Spectrum List [ChemClipse#1138](https://github.com/eclipse/chemclipse/issues/1138)
+* PCA - create binary file for data exchange [ChemClipse#1135](https://github.com/eclipse/chemclipse/issues/1135)
+* Allow both upper and lower case for MS database file endings [ChemClipse#1134](https://github.com/eclipse/chemclipse/issues/1134)
+* PCA - update labels on selection [ChemClipse#1131](https://github.com/eclipse/chemclipse/issues/1131)
+* Added more dark mode coloring [ChemClipse#1132](https://github.com/eclipse/chemclipse/issues/1132)
+* PCA - enble variable color support [ChemClipse#1128](https://github.com/eclipse/chemclipse/issues/1128)
 
 ## 20220913
 * Added a table input to the Peak Compensation Quantifier. [OpenChrom#304](https://github.com/OpenChrom/openchrom/pull/304)
