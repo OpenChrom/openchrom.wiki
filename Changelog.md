@@ -1,5 +1,9 @@
 # 1.5.0
 ## 20221007
+* Scan Chart - combo box opaque on Linux/GTK  [ChemClipse#1154](https://github.com/eclipse/chemclipse/issues/1154)
+* Extend the file export and report placeholder [ChemClipse#1153](https://github.com/eclipse/chemclipse/issues/1153)
+* Export the cheat sheets [ChemClipse#1152](https://github.com/eclipse/chemclipse/issues/1152)
+* Clipboard - support for image and text data [SWTChart#304](https://github.com/eclipse/swtchart/issues/304)
 
 ## 20220930
 * Refactor Compensation Quantifier [OpenChrom#307](https://github.com/OpenChrom/openchrom/issues/307)
