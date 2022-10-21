@@ -1,4 +1,6 @@
 # 1.5.0
+## 20221021
+
 ## 20221007
 * Scan Chart - combo box opaque on Linux/GTK  [ChemClipse#1154](https://github.com/eclipse/chemclipse/issues/1154)
 * Extend the file export and report placeholder [ChemClipse#1153](https://github.com/eclipse/chemclipse/issues/1153)
