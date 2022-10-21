@@ -1,5 +1,16 @@
 # 1.5.0
 ## 20221021
+* Template Processor - export field editors [OpenChrom#314](https://github.com/OpenChrom/openchrom/issues/314)
+* Process Entry - add an option to skip validation for label display [ChemClipse#1163](https://github.com/eclipse/chemclipse/issues/1163)
+* CalibrationMethod - support human friendly names [ChemClipse#1162](https://github.com/eclipse/chemclipse/issues/1162)
+* Scan Duplicator - avoid retention time shift [ChemClipse#1161](https://github.com/eclipse/chemclipse/issues/1161)
+* PCA Perspective - add feature data matrix export option [ChemClipse#1160](https://github.com/eclipse/chemclipse/issues/1160)
+* PCA Perspective - enable feature selection/deselection [ChemClipse#1159](https://github.com/eclipse/chemclipse/issues/1159)
+* Improve the processor preference page [ChemClipse#1158](https://github.com/eclipse/chemclipse/issues/1158)
+* Report Settings - show placeholder options  [ChemClipse#1157](https://github.com/eclipse/chemclipse/issues/1157)
+* Updated Orbit to 2022-09 [ChemClipse#1156](https://github.com/eclipse/chemclipse/issues/1156)
+* Added (.zip) containers [ChemClipse#1155](https://github.com/eclipse/chemclipse/issues/1155)
+* Buffered Selection - remove label experimental [SWTChart#305](https://github.com/eclipse/swtchart/issues/305)
 
 ## 20221007
 * Scan Chart - combo box opaque on Linux/GTK  [ChemClipse#1154](https://github.com/eclipse/chemclipse/issues/1154)
