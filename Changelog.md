@@ -1,4 +1,6 @@
 # 1.5.0
+## 20221028
+
 ## 20221021
 * Template Processor - export field editors [OpenChrom#314](https://github.com/OpenChrom/openchrom/issues/314)
 * Process Entry - add an option to skip validation for label display [ChemClipse#1163](https://github.com/eclipse/chemclipse/issues/1163)
