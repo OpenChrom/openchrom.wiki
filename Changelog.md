@@ -1,5 +1,6 @@
 # 1.5.0
 ## 20221028
+* Removed separation column enum internal name [ChemClipse#1164](https://github.com/eclipse/chemclipse/issues/1164)
 
 ## 20221021
 * Template Processor - export field editors [OpenChrom#314](https://github.com/OpenChrom/openchrom/issues/314)
