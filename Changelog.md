@@ -1,5 +1,14 @@
 # 1.5.0
 ## 20221118
+* Fixed .pkf stream not closing [OpenChrom#318](https://github.com/OpenChrom/openchrom/issues/318)
+* Crash on Linux [OpenChrom#317](https://github.com/OpenChrom/openchrom/issues/317)
+* Relabeled the PCA perspective [ChemClipse#1189](https://github.com/eclipse/chemclipse/issues/1189)
+* Add a Quick Access button [ChemClipse#1188](https://github.com/eclipse/chemclipse/issues/1188)
+* Fixed no Windows drives but C:\ being shown in the Data Explorer [ChemClipse#1187](https://github.com/eclipse/chemclipse/issues/1187)
+* Changed Toolbar order [ChemClipse#1179](https://github.com/eclipse/chemclipse/issues/1179)
+* Harmonize SeparationColumnType and RetentionIndexType [ChemClipse#1176](https://github.com/eclipse/chemclipse/issues/1176)
+* Fixed broken segment width and window size settings [ChemClipse#1173](https://github.com/eclipse/chemclipse/issues/1173)
+* Use IonRange instead of int array, add accessor [ChemClipse#1170](https://github.com/eclipse/chemclipse/issues/1170)
 
 ## 20221028
 * Removed separation column enum internal name [ChemClipse#1164](https://github.com/eclipse/chemclipse/issues/1164)
