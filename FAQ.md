@@ -11,12 +11,12 @@ Give it a try! We are improving data reading and add support for new file format
 #### Which operating systems are supported?
 
 + Windows
-+ MacOS (Java installation required)
++ macOS
 + Linux
 
 #### I cannot unzip the download, Windows reports `File Path too Long`, what can I do?
 
-Try to extract to a more shallow directory or use another program for unzipping, for example [7-Zip](https://www.7-zip.org/).
+Try to extract to a more shallow directory or use another program for unzipping, for example, [7-Zip](https://www.7-zip.org/).
 
 #### I cannot open OpenChrom, I get the following error: `cannot be opened because the developer cannot be verified`.
 
