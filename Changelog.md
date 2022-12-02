@@ -1,6 +1,31 @@
 # 1.5.0
 ## 20221202
-
+* Template Detector / Identifier - allow negative start / stop coordinates [OpenChrom#328](https://github.com/OpenChrom/openchrom/issues/328)
+* Peak Detector / Review - add a delta retention time to prevent replacing the wrong peak [OpenChrom#326](https://github.com/OpenChrom/openchrom/issues/326)
+* Peak Detector / Review UI - focus on relevant peaks [OpenChrom#325](https://github.com/OpenChrom/openchrom/issues/325)
+* Added an .mzMLb integration test [OpenChrom#324](https://github.com/OpenChrom/openchrom/issues/324)
+* Review isPeakRelevant() method [OpenChrom#323](https://github.com/OpenChrom/openchrom/issues/323)
+* Added a small .mz5 test case [OpenChrom#322](https://github.com/OpenChrom/openchrom/issues/322)
+* Fixed .mzDB [OpenChrom#321](https://github.com/OpenChrom/openchrom/issues/321)
+* Fixed missing execute icon in NMR view [OpenChrom#320](https://github.com/OpenChrom/openchrom/issues/320)
+* Removed the Chromatogram Overview default chart title [ChemClipse#1208](https://github.com/eclipse/chemclipse/issues/1208)
+* Chromatogram Statistics Part - add additional values [ChemClipse#1207](https://github.com/eclipse/chemclipse/issues/1207)
+* Add a chromatogram statistics part [ChemClipse#1206](https://github.com/eclipse/chemclipse/issues/1206)
+* Chromatogram Target Labels - select the n-highest peaks [ChemClipse#1205](https://github.com/eclipse/chemclipse/issues/1205)
+* Peak Quantitation List - sort quantitation results [ChemClipse#1204](https://github.com/eclipse/chemclipse/issues/1204)
+* ChromatogramPeakChart - improve the updatePeaks function [ChemClipse#1202](https://github.com/eclipse/chemclipse/issues/1202)
+* Improve Basic Peak Models [ChemClipse#1201](https://github.com/eclipse/chemclipse/issues/1201)
+* Chromatogram Overlay - lock zoom and focus selection [ChemClipse#1200](https://github.com/eclipse/chemclipse/issues/1200)
+* LibraryField - add options [ChemClipse#1199](https://github.com/eclipse/chemclipse/issues/1199)
+* GTK ComboViewer Background [ChemClipse#1198](https://github.com/eclipse/chemclipse/issues/1198)
+* Fixed Feedback view not getting highlighted on error [ChemClipse#1197](https://github.com/eclipse/chemclipse/issues/1197)
+* Peak/Scan List - delete scan targets is broken [ChemClipse#1196](https://github.com/eclipse/chemclipse/issues/1196)
+* Time Range Input - enable autocomplete [ChemClipse#1195](https://github.com/eclipse/chemclipse/issues/1195)
+* Time Range - support user defined labels and initial values [ChemClipse#1193](https://github.com/eclipse/chemclipse/issues/1193)
+* Chromatogram Filter - select Retention Index by column [ChemClipse#1192](https://github.com/eclipse/chemclipse/issues/1192)
+* Flavor Marker - add manually verified option [ChemClipse#1191](https://github.com/eclipse/chemclipse/issues/1191)
+* ILibraryInformation - add index field [ChemClipse#1190](https://github.com/eclipse/chemclipse/issues/1190)
+* Box Plot [SWTChart#306](https://github.com/eclipse/swtchart/issues/306)
 
 ## 20221118
 * Fixed .pkf stream not closing [OpenChrom#318](https://github.com/OpenChrom/openchrom/issues/318)
