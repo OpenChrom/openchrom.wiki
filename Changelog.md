@@ -1,5 +1,16 @@
 # 1.5.0
 ## 20221216
+* Harmonize SeparationColumnType and RetentionIndexType [OpenChrom#330](https://github.com/OpenChrom/openchrom/issues/330)
+* Added an option to label peaks/scans with numbers [ChemClipse#1216](https://github.com/eclipse/chemclipse/issues/1216)
+* Added back the HTML help viewer [ChemClipse#1215](https://github.com/eclipse/chemclipse/issues/1215)
+* Updated to Eclipse 2022-12 [ChemClipse#1213](https://github.com/eclipse/chemclipse/issues/1213)
+* Renamed hidden home folder directory name [ChemClipse#1211](https://github.com/eclipse/chemclipse/issues/1211)
+* PCA - import sample template [ChemClipse#1210](https://github.com/eclipse/chemclipse/issues/1210)
+* Update to Eclipse 2022-12 [SWTChart#317](https://github.com/eclipse/swtchart/issues/317)
+* Fixed CircularSeries#getPieSliceFromPosition not using the Y axis position [SWTChart#314](https://github.com/eclipse/swtchart/issues/314)
+* Added an application defined data object associated with each slice [SWTChart#313](https://github.com/eclipse/swtchart/issues/313)
+* Chart Options - static final [SWTChart#309](https://github.com/eclipse/swtchart/issues/309)
+* Make getPixelCoordinate(...) a public method [SWTChart#307](https://github.com/eclipse/swtchart/issues/307)
 
 ## 20221202
 * Template Detector / Identifier - allow negative start / stop coordinates [OpenChrom#328](https://github.com/OpenChrom/openchrom/issues/328)
