@@ -1,4 +1,6 @@
 # 1.5.0
+## 20221216
+
 ## 20221202
 * Template Detector / Identifier - allow negative start / stop coordinates [OpenChrom#328](https://github.com/OpenChrom/openchrom/issues/328)
 * Peak Detector / Review - add a delta retention time to prevent replacing the wrong peak [OpenChrom#326](https://github.com/OpenChrom/openchrom/issues/326)
