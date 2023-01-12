@@ -14,8 +14,6 @@
 | Service Configuration | `.cfg`      | `configurations`                 |
 | Process Method        | `.ocm`      | `plugins`                        |
 | Plugin Extension      | `.jar`      | `methods`                        |
-| Log Files             | `.log`      | `org.eclipse.chemclipse.logging` |
-
 
 # User
 
