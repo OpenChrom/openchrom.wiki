@@ -1,6 +1,13 @@
 # 1.5.0
 ## 20230120
-
+* Fixed the calculation of the quadratic equation. [Chemclipse#1236](https://github.com/eclipse/chemclipse/issues/1236)
+* Fixed bad performance of large PCA feature tables. [Chemclipse#1238](https://github.com/eclipse/chemclipse/pull/1238)
+* Fixed a crash in Chromatogram Peak Chart. [Chemclipse#1242](https://github.com/eclipse/chemclipse/issues/1242)
+* Fixed a crash when saving as `.ocb` with invalid peaks. [Chemclipse#1246](https://github.com/eclipse/chemclipse/issues/1246)
+* Fixed a crash when chart labels are empty. [SWTChart#325](https://github.com/eclipse/swtchart/pull/325)
+* Fixed perspective and view switcher showing unlocalized strings [Chemclipse##1250](https://github.com/eclipse/chemclipse/pull/1250)
+* Added specific types to map GC-IMS, GCxGC etc. [OpenChrom#337](https://github.com/OpenChrom/openchrom/issues/337) [Chemclipse#1241](https://github.com/eclipse/chemclipse/issues/1241)
+* Added a workaround for the file dialog on Windows not setting the initial directory. [Chemclipse#1234](https://github.com/eclipse/chemclipse/pull/1234)
 
 ## 20230111
 * Peak Detector / Review UI - show/hide peaks [OpenChrom#336](https://github.com/OpenChrom/openchrom/issues/336)
