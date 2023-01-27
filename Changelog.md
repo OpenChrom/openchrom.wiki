@@ -1,4 +1,18 @@
 # 1.5.0
+## 20230127
+* Refactor Retention Index Selector [ChemClipse#1258](https://github.com/eclipse/chemclipse/pull/1258)
+* Added Drag & Drop to the Chromatogram Batch Editor [ChemClipse#1257](https://github.com/eclipse/chemclipse/pull/1257)
+* Fixed chromatogram help only working when the chart was clicked prior [ChemClipse#1256](https://github.com/eclipse/chemclipse/pull/1256)
+* Colors - add color schemes and refactor [ChemClipse#1255](https://github.com/eclipse/chemclipse/pull/1255)
+* Fixed a resource leak in mass spectrum overlay [ChemClipse#1253](https://github.com/eclipse/chemclipse/pull/1253)
+* Resource leak when quitting with open MALDI mass spectra [ChemClipse#1252](https://github.com/eclipse/chemclipse/pull/1252)
+* Added a Pseudo Gel view [ChemClipse#1251](https://github.com/eclipse/chemclipse/pull/1251)
+* SWT Resource was not properly disposed [SWTChart#329](https://github.com/eclipse/swtchart/pull/329)
+* Series Legend - add an option to keep the original description [SWTChart#328](https://github.com/eclipse/swtchart/pull/328)
+* Series Mapper - add a dynamic option to assign the settings [SWTChart#327](https://github.com/eclipse/swtchart/pull/327)
+* Add Code of Conduct and Notice information [SWTChart#326](https://github.com/eclipse/swtchart/pull/326)
+
+
 ## 20230120
 * Fixed the calculation of the quadratic equation. [ChemClipse#1236](https://github.com/eclipse/chemclipse/issues/1236)
 * Fixed bad performance of large PCA feature tables. [ChemClipse#1238](https://github.com/eclipse/chemclipse/pull/1238)
