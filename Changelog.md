@@ -1,6 +1,18 @@
 # 1.5.0
 ## 20230203
-
+* First Derivative Settings WSD - fix translation [ChemClipse#1273](https://github.com/eclipse/chemclipse/pull/1273)
+* HPLC-DAD - create a wavelength remover filter [ChemClipse#1272](https://github.com/eclipse/chemclipse/pull/1272)
+* Added mzXML metadata and an integration test case [ChemClipse#1271](https://github.com/eclipse/chemclipse/pull/1271)
+* Compound Quant Editor - the editor crashes [ChemClipse#1270](https://github.com/eclipse/chemclipse/pull/1270)
+* Add mzData 1.04 and metadata support with integration tests [ChemClipse#1269](https://github.com/eclipse/chemclipse/pull/1269)
+* Fixed inconsistent language settings [ChemClipse#1268](https://github.com/eclipse/chemclipse/pull/1268)
+* Removed unrelated entries from the import/export file menu  [ChemClipse#1267](https://github.com/eclipse/chemclipse/pull/1267)
+* File Import/Export contain unrelated entries [ChemClipse#1266](https://github.com/eclipse/chemclipse/pull/1266)
+* Added a message that changing language requires a restart [ChemClipse#1264](https://github.com/eclipse/chemclipse/pull/1264)
+* Added read support for mzML metadata [ChemClipse#1263](https://github.com/eclipse/chemclipse/pull/1263)
+* Added read support for legacy mzML 1.0 [ChemClipse#1262](https://github.com/eclipse/chemclipse/pull/1262)
+* Open Chromatography Binary - validate peaks on export [ChemClipse#1260](https://github.com/eclipse/chemclipse/pull/1260)
+* Localized the First Derivative peak detector [ChemClipse#1259](https://github.com/eclipse/chemclipse/pull/1259)
 
 ## 20230127
 * Refactor Retention Index Selector [ChemClipse#1258](https://github.com/eclipse/chemclipse/pull/1258)
