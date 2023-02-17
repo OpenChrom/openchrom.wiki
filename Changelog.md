@@ -1,6 +1,19 @@
 # 1.5.0
 ## 20230217
-
+* Fixed a crash in `.mzML` reading when the sample is not defined. [ChemClipse#1274](https://github.com/eclipse/chemclipse/pull/1274)
+* Fixed a crash in the time range dialog. [ChemClipse#1275](https://github.com/eclipse/chemclipse/issues/1275)
+* Fixed a regression where processor quick access toolbar icons were missing. [ChemClipse#1277](https://github.com/eclipse/chemclipse/issues/1277)
+* Fixed adding header data via UI working. [ChemClipse#1296](https://github.com/eclipse/chemclipse/pull/1296)
+* Added missing German translation to the charting. [SWTChart#339](https://github.com/eclipse/swtchart/pull/339)
+* Added a button to the Targets view to open the corresponding [PubChem](https://pubchem.ncbi.nlm.nih.gov/) entry in a browser. [ChemClipse#1298](https://github.com/eclipse/chemclipse/pull/1298)
+* Sort the separation column index markers. [ChemClipse#1299](https://github.com/eclipse/chemclipse/issues/1299)
+* Automatically update edit history when editing Chromatograms. [ChemClipse#1297](https://github.com/eclipse/chemclipse/pull/1297)
+* Added experimental support for a ChemStation like weighted quadratic regression. [ChemClipse#1293](https://github.com/eclipse/chemclipse/issues/1293)
+* Added molecule image from [Wikidata](https://www.wikidata.org/) and PubChem. [ChemClipse#1286](https://github.com/eclipse/chemclipse/pull/1286) [ChemClipse#1288](https://github.com/eclipse/chemclipse/pull/1288) [ChemClipse#1290](https://github.com/eclipse/chemclipse/pull/1290)
+* Added in-app documentation to the Targets part including hotkeys. [ChemClipse#1291](https://github.com/eclipse/chemclipse/pull/1291)
+* Added German translation to Peak Integrator Trapezoid. [ChemClipse#1281](https://github.com/eclipse/chemclipse/pull/1281)
+* Added an option to label targets in the PCA view by both substance name and CAS registry number. [ChemClipse#1279](https://github.com/eclipse/chemclipse/issues/1279)
+* Added support for sequences of UV-Vis chromatograms in `.AnIML` format and improved compatibility. [OpenChrom#339](https://github.com/OpenChrom/openchrom/pull/339) 
 
 ## 20230203
 * First Derivative Settings WSD - fix translation [ChemClipse#1273](https://github.com/eclipse/chemclipse/pull/1273)
