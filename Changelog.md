@@ -1,4 +1,6 @@
 # 1.5.0
+## 20230224
+
 ## 20230217
 * Fixed a crash in `.mzML` reading when the sample is not defined. [ChemClipse#1274](https://github.com/eclipse/chemclipse/pull/1274)
 * Fixed a crash in the time range dialog. [ChemClipse#1275](https://github.com/eclipse/chemclipse/issues/1275)
