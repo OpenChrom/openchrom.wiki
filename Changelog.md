@@ -1,5 +1,20 @@
 # 1.5.0
 ## 20230224
+* Support for LC-Raman and GC-FTIR models [OpenChrom#346](https://github.com/OpenChrom/openchrom/issues/346)
+* Remove MS constraint from the CDK implementation [OpenChrom#345](https://github.com/OpenChrom/openchrom/issues/345)
+* Quantitation - compensate result [OpenChrom#344](https://github.com/OpenChrom/openchrom/issues/344)
+* Improvements - Chromatogram Report (*.csv) enhancement [OpenChrom#341](https://github.com/OpenChrom/openchrom/issues/341)
+* Small maintenance on CDK / OPSIN integration [OpenChrom#340](https://github.com/OpenChrom/openchrom/issues/340)	
+* Add detector/model support for LC-Raman and GC-FTIR [ChemClipse#1309](https://github.com/eclipse/chemclipse/issues/1309)
+* Classifier (Assign) - add option use best match [ChemClipse#1308](https://github.com/eclipse/chemclipse/issues/1308)
+* Flip English and German translation for CSD Peak Detector [ChemClipse#1307](https://github.com/eclipse/chemclipse/issues/1307)
+* Library Collector *.msl [ChemClipse#1306](https://github.com/eclipse/chemclipse/issues/1306)
+* Add back "Export Table Selection" [ChemClipse#1305](https://github.com/eclipse/chemclipse/issues/1305)
+* Localized org.eclipse.chemclipse.chromatogram.csd.* [ChemClipse#1304](https://github.com/eclipse/chemclipse/issues/1304)
+* Peak Filter - add a peak filter to remove unverified targets [ChemClipse#1303](https://github.com/eclipse/chemclipse/issues/1303)
+* Identification Target - refactor manually verified [ChemClipse#1302](https://github.com/eclipse/chemclipse/issues/1302)
+* Localized Support UI [ChemClipse#1301](https://github.com/eclipse/chemclipse/issues/1301)
+* Added a new interface for detector neutral library identification [ChemClipse#1300](https://github.com/eclipse/chemclipse/issues/1300)
 
 ## 20230217
 * Fixed a crash in `.mzML` reading when the sample is not defined. [ChemClipse#1274](https://github.com/eclipse/chemclipse/pull/1274)
