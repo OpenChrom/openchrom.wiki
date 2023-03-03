@@ -1,4 +1,23 @@
 # 1.5.0
+## 20230303
+* IPreferenceSupplier - get/put [OpenChrom#348](https://github.com/OpenChrom/openchrom/issues/348)
+* Mol Weight Calculator - also calculate the formula [OpenChrom#347](https://github.com/OpenChrom/openchrom/issues/347)
+* Support for Raman scattering signals [ChemClipse#1325](https://github.com/eclipse/chemclipse/issues/1325)
+* Time Ranges Chart - enable previous/next time range via keys [ChemClipse#1324](https://github.com/eclipse/chemclipse/issues/1324)
+* Literature Part - add search bar and DOI link [ChemClipse#1323](https://github.com/eclipse/chemclipse/issues/1323)
+* Processor System Settings (Targets Part) [ChemClipse#1322](https://github.com/eclipse/chemclipse/issues/1322)
+* Time Ranges Chart - add point selection option [ChemClipse#1321](https://github.com/eclipse/chemclipse/issues/1321)
+* Retention Index Settings Support [ChemClipse#1320](https://github.com/eclipse/chemclipse/issues/1320)
+* Open Chromatography Binary - System Settings [ChemClipse#1319](https://github.com/eclipse/chemclipse/issues/1319)
+* IPreferenceSupplier - add default methods to get/put values [ChemClipse#1318](https://github.com/eclipse/chemclipse/issues/1318)
+* Identification Target - enable Drag & Drop support [ChemClipse#1317](https://github.com/eclipse/chemclipse/issues/1317)
+* Peak Filter - delete peaks by trace [ChemClipse#1316](https://github.com/eclipse/chemclipse/issues/1316)
+* Intensity Cut Off Filter for chromatograms [ChemClipse#1314](https://github.com/eclipse/chemclipse/issues/1314)
+* Chromatogram Export *.ocb - improve peak validation [ChemClipse#1313](https://github.com/eclipse/chemclipse/issues/1313)
+* Enabled default Eclipse themes [ChemClipse#1312](https://github.com/eclipse/chemclipse/issues/1312)
+* IChromatogram TSD/ISD - set file via import converter [ChemClipse#1311](https://github.com/eclipse/chemclipse/issues/1311)
+* Localized Chromatogram Filters [ChemClipse#1310](https://github.com/eclipse/chemclipse/issues/1310)
+
 ## 20230224
 * Support for LC-Raman and GC-FTIR models [OpenChrom#346](https://github.com/OpenChrom/openchrom/issues/346)
 * Remove MS constraint from the CDK implementation [OpenChrom#345](https://github.com/OpenChrom/openchrom/issues/345)
