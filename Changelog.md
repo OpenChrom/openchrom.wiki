@@ -1,4 +1,16 @@
 # 1.5.0
+## 20230311
+* Time Ranges Chart - add a point selection position marker [ChemClipse#1337](https://github.com/eclipse/chemclipse/issues/1337)
+* Fixed a null chromatogram crashing the whole batch process [ChemClipse#1336](https://github.com/eclipse/chemclipse/issues/1336)
+* Code cleanup [ChemClipse#1335](https://github.com/eclipse/chemclipse/issues/1335)
+* Downgrade Apache Commons CSV to 1.8 again [ChemClipse#1334](https://github.com/eclipse/chemclipse/issues/1334)
+* Avoid Orbit to speed up target platform resolution [ChemClipse#1333](https://github.com/eclipse/chemclipse/issues/1333)
+* Retention Index Calculator - store index entries in chromatogram [ChemClipse#1332](https://github.com/eclipse/chemclipse/issues/1332)
+* Update Tycho and downgrade Maven [ChemClipse#1331](https://github.com/eclipse/chemclipse/issues/1331)
+* Enable unit tests that used unavailable file format converters [ChemClipse#1330](https://github.com/eclipse/chemclipse/issues/1330)
+* Fixed molecule view not preferring offline services [ChemClipse#1329](https://github.com/eclipse/chemclipse/issues/1329)
+* Added icons for library metadata parts [ChemClipse#1328](https://github.com/eclipse/chemclipse/issues/1328)
+
 ## 20230303
 * IPreferenceSupplier - get/put [OpenChrom#348](https://github.com/OpenChrom/openchrom/issues/348)
 * Mol Weight Calculator - also calculate the formula [OpenChrom#347](https://github.com/OpenChrom/openchrom/issues/347)
