@@ -1,5 +1,17 @@
 # 1.5.0
 ## 20230424
+* Dispose the isotope heatmap [OpenChrom#354](https://github.com/OpenChrom/openchrom/issues/354)
+* Fixed the Console view not displaying anything [ChemClipse#1369](https://github.com/eclipse/chemclipse/issues/1369)
+* Fixed tabs becoming greyish on double tap [ChemClipse#1368](https://github.com/eclipse/chemclipse/issues/1368)
+* Improved Windows dark mode further [ChemClipse#1367](https://github.com/eclipse/chemclipse/issues/1367)
+* Fixed theme problems on Windows [ChemClipse#1366](https://github.com/eclipse/chemclipse/issues/1366)
+* Added per theme CSS styling [ChemClipse#1365](https://github.com/eclipse/chemclipse/issues/1365)
+* Dispose the heatmap widget [ChemClipse#1364](https://github.com/eclipse/chemclipse/issues/1364)
+* IntensityGraphFigure is not properly disposed [ChemClipse#1363](https://github.com/eclipse/chemclipse/issues/1363)
+* Update to Tycho 3.0.4 [ChemClipse#1362](https://github.com/eclipse/chemclipse/issues/1362)
+* Update SLF4J and add Logback to diagnose thirdparty library problems [ChemClipse#1361](https://github.com/eclipse/chemclipse/issues/1361)
+* Removed dependency on SLF4J [ChemClipse#1360](https://github.com/eclipse/chemclipse/issues/1360)
+* Added UI responsive monitoring [ChemClipse#1359](https://github.com/eclipse/chemclipse/issues/1359)
 
 ## 20230317
 * Tables - enable column order and width tracking by default [OpenChrom#353](https://github.com/OpenChrom/openchrom/issues/353)
