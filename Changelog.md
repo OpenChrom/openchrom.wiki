@@ -1,4 +1,6 @@
 # 1.5.0
+## 20230424
+
 ## 20230317
 * Tables - enable column order and width tracking by default [OpenChrom#353](https://github.com/OpenChrom/openchrom/issues/353)
 * Fixed CSV Peak Report exporting the master chromatogram twice when reporting references [OpenChrom#352](https://github.com/OpenChrom/openchrom/issues/352)
