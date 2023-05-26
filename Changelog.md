@@ -7,6 +7,7 @@
 * Template Report - add options Area % and Concentrations [OpenChrom#362](https://github.com/OpenChrom/openchrom/issues/362)
 * Chromatogram CDF Reader - fix NPE [OpenChrom#361](https://github.com/OpenChrom/openchrom/issues/361)
 * Deprecate the command line processor extension point [OpenChrom#360](https://github.com/OpenChrom/openchrom/issues/360)
+* Fixed append image report not combining images [ChemClipse#1404](https://github.com/eclipse/chemclipse/issues/1404)
 * Added a chromatogram image export [ChemClipse#1403](https://github.com/eclipse/chemclipse/issues/1403)
 * Add convenient support for the JFace PreferenceStore [ChemClipse#1402](https://github.com/eclipse/chemclipse/issues/1402)
 * Open Chromatogram Binary - validation save peaks [ChemClipse#1401](https://github.com/eclipse/chemclipse/issues/1401)
