@@ -1,4 +1,26 @@
 # 1.5.0
+## 20230616
+* Fixed .mzMLb converter [OpenChrom#373](https://github.com/OpenChrom/openchrom/issues/373)
+* Chromatogram Template Report - specific extension *.tsv [OpenChrom#372](https://github.com/OpenChrom/openchrom/issues/372)
+* Removed generics from export converters [OpenChrom#371](https://github.com/OpenChrom/openchrom/issues/371)
+* mzML output validation errors [OpenChrom#370](https://github.com/OpenChrom/openchrom/issues/370)
+* Move tests into test subdirectory [OpenChrom#369](https://github.com/OpenChrom/openchrom/issues/369)
+* Chromatogram Filter - adjust generics [OpenChrom#367](https://github.com/OpenChrom/openchrom/issues/367)
+* Added basic drag & drop functionality to Data Analysis [ChemClipse#1420](https://github.com/eclipse/chemclipse/issues/1420)
+* Added mzML file format and software vocabularies [ChemClipse#1419](https://github.com/eclipse/chemclipse/issues/1419)
+* Added more decimal places to exact masses from mzXML [ChemClipse#1418](https://github.com/eclipse/chemclipse/issues/1418)
+* TimeRangesChart - add an option to skip the range/point selection [ChemClipse#1417](https://github.com/eclipse/chemclipse/issues/1417)
+* Increased mzML standards compliance and openMS compatibility [ChemClipse#1416](https://github.com/eclipse/chemclipse/issues/1416)
+* TimeRangesChart - handle accidental clicks [ChemClipse#1415](https://github.com/eclipse/chemclipse/issues/1415)
+* Removed generics from export converters [ChemClipse#1414](https://github.com/eclipse/chemclipse/issues/1414)
+* Reduced suppressed warning rawtypes [ChemClipse#1408](https://github.com/eclipse/chemclipse/issues/1408)
+* Removed generic typing in *ChromatogramFilter [ChemClipse#1407](https://github.com/eclipse/chemclipse/issues/1407)
+* Chromatogram Peak Labels - add combine option for selections [ChemClipse#1406](https://github.com/eclipse/chemclipse/issues/1406)
+* Added abundance ranges to Chromatogram Filter → Chromatogram Selection (Select Range) [ChemClipse#1405](https://github.com/eclipse/chemclipse/issues/1405)
+* Area Selection - set specific cursor [SWTChart#356](https://github.com/eclipse/swtchart/pull/356)
+* Delete series - speed up deleting all series [SWTChart#355](https://github.com/eclipse/swtchart/pull/355)
+* Scrollbar - enable moving forward/backward by mouse double click [SWTChart#354](https://github.com/eclipse/swtchart/pull/354)
+
 ## 20230526
 * Code cleanup in PDF Reporting [OpenChrom#366](https://github.com/OpenChrom/openchrom/issues/366)
 * Added peak resolution to CSV report [OpenChrom#365](https://github.com/OpenChrom/openchrom/issues/365)
