@@ -1,4 +1,21 @@
 # 1.5.0
+## 20230623
+* Reduced memory footprint of HPLC-DAD chromatograms [OpenChrom#378](https://github.com/OpenChrom/openchrom/issues/378)
+* Settings Editor - make editor fit into space of preference page [OpenChrom#377](https://github.com/OpenChrom/openchrom/issues/377)
+* Assigner / Referencer Editor - fill table [OpenChrom#376](https://github.com/OpenChrom/openchrom/issues/376)
+* Standards Assigner - make validator reusable [OpenChrom#375](https://github.com/OpenChrom/openchrom/issues/375)
+* Peak Detector Template - enable to select the peak type [OpenChrom#374](https://github.com/OpenChrom/openchrom/issues/374)
+* org.eclipse.ui.console should be not used in the model bundle [ChemClipse#1430](https://github.com/eclipse/chemclipse/issues/1430)
+* Reduced memory footprint of HPLC-DAD chromatograms [ChemClipse#1429](https://github.com/eclipse/chemclipse/issues/1429)
+* Settings Editor - make editor fit into space of preference page [ChemClipse#1428](https://github.com/eclipse/chemclipse/issues/1428)
+* Retention Index / Time Ranges editors [ChemClipse#1427](https://github.com/eclipse/chemclipse/issues/1427)
+* Process Method - unify method name handling [ChemClipse#1426](https://github.com/eclipse/chemclipse/issues/1426)
+* PeakType Labels - fix closing brackets [ChemClipse#1425](https://github.com/eclipse/chemclipse/issues/1425)
+* Handle error when parsing user settings [ChemClipse#1424](https://github.com/eclipse/chemclipse/issues/1424)
+* Method support - refactor the method dialog options [ChemClipse#1423](https://github.com/eclipse/chemclipse/issues/1423)
+* SWT - Text/StyledText with disabled copy & paste option [ChemClipse#1422](https://github.com/eclipse/chemclipse/issues/1422)
+* Added some generic types and code cleanups [ChemClipse#1421](https://github.com/eclipse/chemclipse/issues/1421)
+
 ## 20230616
 * Fixed .mzMLb converter [OpenChrom#373](https://github.com/OpenChrom/openchrom/issues/373)
 * Chromatogram Template Report - specific extension *.tsv [OpenChrom#372](https://github.com/OpenChrom/openchrom/issues/372)
