@@ -1,4 +1,27 @@
 # 1.5.0
+## 20230714
+* Improve FT-IR and Raman models [OpenChrom#399](https://github.com/OpenChrom/openchrom/issues/399)
+* Internal Standards - adjust response factor field [OpenChrom#397](https://github.com/OpenChrom/openchrom/issues/397)
+* Added links to MassBank [OpenChrom#396](https://github.com/OpenChrom/openchrom/issues/396)
+* Use a shared license for the license agreement [OpenChrom#395](https://github.com/OpenChrom/openchrom/issues/395)
+* QuantRatio Measurement Results - display the name [OpenChrom#394](https://github.com/OpenChrom/openchrom/issues/394)
+* Quant Ratio Export - adjust file extension [OpenChrom#393](https://github.com/OpenChrom/openchrom/issues/393)
+* Quant Ratio Classifier - add column "Response Factor" [OpenChrom#392](https://github.com/OpenChrom/openchrom/issues/392)
+* Added support for the MicrobeNet MALDI XML format [OpenChrom#391](https://github.com/OpenChrom/openchrom/issues/391)
+* Improve FT-IR and Raman models [ChemClipse#1459](https://github.com/eclipse/chemclipse/issues/1459)
+* Get ILibraryInformation from Peak [ChemClipse#1458](https://github.com/eclipse/chemclipse/issues/1458)
+* Main Toolbar Tooltips [ChemClipse#1457](https://github.com/eclipse/chemclipse/issues/1457)
+* Internal Standards - adjust response factor field [ChemClipse#1456](https://github.com/eclipse/chemclipse/issues/1456)
+* Chromatogram Editor - decorate GridLine button [ChemClipse#1455](https://github.com/eclipse/chemclipse/issues/1455)
+* Retention Index Export Derive Option [ChemClipse#1453](https://github.com/eclipse/chemclipse/issues/1453)
+* Retention Index Assigner [ChemClipse#1451](https://github.com/eclipse/chemclipse/issues/1451)
+* Calibration *.cal Export - curate names [ChemClipse#1450](https://github.com/eclipse/chemclipse/issues/1450)
+* Added a web link button to Scan Chart and Scan Table [ChemClipse#1449](https://github.com/eclipse/chemclipse/issues/1449)
+* Chromatogram Editor - replace JFace Actions/Toolbar [ChemClipse#1447](https://github.com/eclipse/chemclipse/issues/1447)
+* Retention Index - Extrapolation [ChemClipse#1446](https://github.com/eclipse/chemclipse/issues/1446)
+* Use a shared license for the license agreement [ChemClipse#1445](https://github.com/eclipse/chemclipse/issues/1445)
+* Update to Java 17 [SWTChart#358](https://github.com/eclipse/swtchart/pull/358)
+
 ## 20230630
 * Updated Tycho to 3.0.5 [OpenChrom#390](https://github.com/OpenChrom/openchrom/issues/390)
 * Avoid SpecificationValidator for *.ab1 files [OpenChrom#389](https://github.com/OpenChrom/openchrom/issues/389)
