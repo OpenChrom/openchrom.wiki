@@ -1,4 +1,12 @@
 # 1.5.0
+## 20230728
+* IIdentificationTarget - unify getting target/library information [OpenChrom#401](https://github.com/OpenChrom/openchrom/issues/401)
+* Removed MSqBAT library  [OpenChrom#400](https://github.com/OpenChrom/openchrom/issues/400)
+* IIdentificationTarget - unify getting target/library information [ChemClipse#1464](https://github.com/eclipse/chemclipse/issues/1464)
+* Open Chromatography Binary - add monitor message [ChemClipse#1463](https://github.com/eclipse/chemclipse/issues/1463)
+* Processor - Retention Index Curator [ChemClipse#1461](https://github.com/eclipse/chemclipse/issues/1461)
+* IExtendedPartUI - SWT.PUSH and SWT.TOGGLE option [ChemClipse#1460](https://github.com/eclipse/chemclipse/issues/1460)
+
 ## 20230714
 * Improve FT-IR and Raman models [OpenChrom#399](https://github.com/OpenChrom/openchrom/issues/399)
 * Internal Standards - adjust response factor field [OpenChrom#397](https://github.com/OpenChrom/openchrom/issues/397)
