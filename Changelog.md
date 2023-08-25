@@ -1,4 +1,12 @@
 # 1.5.0
+## 20230825
+* Open Chromatography Method - file dialog shortcuts [ChemClipse#1495](https://github.com/eclipse/chemclipse/issues/1495)
+* Process Method Dialog - enable ISD checkbox [ChemClipse#1494](https://github.com/eclipse/chemclipse/issues/1494)
+* Fixed empty columns in PCR export breaking Excel auto-sort [ChemClipse#1493](https://github.com/eclipse/chemclipse/issues/1493)
+* Chromatogram ISD - add subtract filter [ChemClipse#1492](https://github.com/eclipse/chemclipse/issues/1492)
+* Update wavenumber overlay shortcut [ChemClipse#1491](https://github.com/eclipse/chemclipse/issues/1491)
+* Chromatogram ISD - add a wavenumber calibration filter [ChemClipse#1490](https://github.com/eclipse/chemclipse/issues/1490)
+
 ## 20230818
 * VectorGraphics - test export options [OpenChrom#412](https://github.com/OpenChrom/openchrom/issues/412)
 * Question about peak identifier [OpenChrom#411](https://github.com/OpenChrom/openchrom/issues/411)
