@@ -1,4 +1,11 @@
 # 1.5.0
+## 20230915
+* Export/Import *.msl - enable to use additional fields [ChemClipse#1515](https://github.com/eclipse/chemclipse/issues/1515)
+* Retention Index File - format retention time [ChemClipse#1513](https://github.com/eclipse/chemclipse/issues/1513)
+* PCA - add value option for peak data [ChemClipse#1512](https://github.com/eclipse/chemclipse/issues/1512)
+* Add the UTF8 two button mouse symbol [SWTChart#369](https://github.com/eclipse/swtchart/pull/369)
+* Added a help dialog for mouse and keyboard combinations [SWTChart#368](https://github.com/eclipse/swtchart/pull/368)
+
 ## 20230908
 * Remove NMR related data type FID [OpenChrom#421](https://github.com/OpenChrom/openchrom/issues/421)
 * Adjust Batch Job NMR [OpenChrom#420](https://github.com/OpenChrom/openchrom/issues/420)
