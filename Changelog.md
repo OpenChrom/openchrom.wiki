@@ -1,4 +1,11 @@
 # 1.5.0
+## 20231110
+* Fixed Template Peak Detector UI using a greyish background color [OpenChrom#433](https://github.com/OpenChrom/openchrom/issues/433)
+* Services - handle NPEs [OpenChrom#432](https://github.com/OpenChrom/openchrom/issues/432)
+* Switch default font name to Verdana [ChemClipse#1546](https://github.com/eclipse/chemclipse/issues/1546)
+* Chromatogram Filter - clip scans by scan number [ChemClipse#1545](https://github.com/eclipse/chemclipse/issues/1545)
+* Switch default font name to Verdana [SWTChart#371](https://github.com/eclipse/swtchart/pull/371)
+
 ## 20231103
 * Converter bundle rename chemclipse -> ocx [OpenChrom#431](https://github.com/OpenChrom/openchrom/issues/431)
 * Hook up reset defaults for list settings [OpenChrom#430](https://github.com/OpenChrom/openchrom/issues/430)
