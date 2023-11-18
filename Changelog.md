@@ -1,4 +1,22 @@
 # 1.5.0
+## 20231117
+* Improve MS/MS support [OpenChrom#434](https://github.com/OpenChrom/openchrom/issues/434)
+* Standardize sample name in measurement API [ChemClipse#1558](https://github.com/eclipse/chemclipse/issues/1558)
+* Remove redundant crossing point per well API [ChemClipse#1557](https://github.com/eclipse/chemclipse/issues/1557)
+* Add read support for MS/MS fields from MassBank .msp files [ChemClipse#1556](https://github.com/eclipse/chemclipse/issues/1556)
+* Display the PCR noiseband [ChemClipse#1555](https://github.com/eclipse/chemclipse/issues/1555)
+* RegularLibraryMassSpectrum - add properties map and MS/MS support [ChemClipse#1554](https://github.com/eclipse/chemclipse/issues/1554)
+* Improve PCR channel and subset selection [ChemClipse#1553](https://github.com/eclipse/chemclipse/issues/1553)
+* Localize PCR perspective [ChemClipse#1552](https://github.com/eclipse/chemclipse/issues/1552)
+* TSD - add converter service adapter for MSD/WSD [ChemClipse#1551](https://github.com/eclipse/chemclipse/issues/1551)
+* Use system fonts everywhere [ChemClipse#1550](https://github.com/eclipse/chemclipse/issues/1550)
+* Some minor updates to the Explorer UI [ChemClipse#1549](https://github.com/eclipse/chemclipse/issues/1549)
+* Add write support for RDES [ChemClipse#1548](https://github.com/eclipse/chemclipse/issues/1548)
+* Format externalized strings consistently [SWTChart#376](https://github.com/eclipse/swtchart/pull/376)
+* Axis tick labels are not properly shown in some cases [SWTChart#375](https://github.com/eclipse/swtchart/pull/375)
+* Polished the title and the example background colors [SWTChart#374](https://github.com/eclipse/swtchart/pull/374)
+* Localize the chart legend [SWTChart#373](https://github.com/eclipse/swtchart/pull/373)
+
 ## 20231110
 * Fixed Template Peak Detector UI using a greyish background color [OpenChrom#433](https://github.com/OpenChrom/openchrom/issues/433)
 * Services - handle NPEs [OpenChrom#432](https://github.com/OpenChrom/openchrom/issues/432)
