@@ -1,4 +1,24 @@
 # 1.5.0
+## 20231201
+* Handle empty MOL struct [OpenChrom#438](https://github.com/OpenChrom/openchrom/issues/438)
+* Add a code signing profile [OpenChrom#436](https://github.com/OpenChrom/openchrom/issues/436)
+* Add WavelengthTableEditor [ChemClipse#1574](https://github.com/eclipse/chemclipse/issues/1574)
+* Additional constructor for Marked WaveWavelengths [ChemClipse#1573](https://github.com/eclipse/chemclipse/issues/1573)
+* Feature WSD Spectrum based on marked wavelengths [ChemClipse#1572](https://github.com/eclipse/chemclipse/issues/1572)
+* Add more fields from MassBank [ChemClipse#1571](https://github.com/eclipse/chemclipse/issues/1571)
+* Method Editor - enable multipe selection [ChemClipse#1569](https://github.com/eclipse/chemclipse/issues/1569)
+* Propose new API for instrument type and ionization mode [ChemClipse#1568](https://github.com/eclipse/chemclipse/issues/1568)
+* Changed polarity from String to Enum [ChemClipse#1567](https://github.com/eclipse/chemclipse/issues/1567)
+* Unknown Target - add retention index marker option [ChemClipse#1566](https://github.com/eclipse/chemclipse/issues/1566)
+* Peak/Scan List - show all peak profiles (CTRL + A) [ChemClipse#1565](https://github.com/eclipse/chemclipse/issues/1565)
+* Data Explorer - prevent that files are loaded twice [ChemClipse#1564](https://github.com/eclipse/chemclipse/issues/1564)
+* TSD - add converter service adapter for ISD [ChemClipse#1563](https://github.com/eclipse/chemclipse/issues/1563)
+* Add an ISD data type rasterizer [ChemClipse#1562](https://github.com/eclipse/chemclipse/issues/1562)
+* Move RasterizeCalculator to the core bundle [ChemClipse#1561](https://github.com/eclipse/chemclipse/issues/1561)
+* Update Tycho to version 4.0.4 [ChemClipse#1560](https://github.com/eclipse/chemclipse/issues/1560)
+* Add sample name field to UI [ChemClipse#1559](https://github.com/eclipse/chemclipse/issues/1559)
+* Custom method to get/set status of "Buffered Selection" [SWTChart#377](https://github.com/eclipse/swtchart/pull/377)
+
 ## 20231117
 * Improve MS/MS support [OpenChrom#434](https://github.com/OpenChrom/openchrom/issues/434)
 * Standardize sample name in measurement API [ChemClipse#1558](https://github.com/eclipse/chemclipse/issues/1558)
