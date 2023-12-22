@@ -1,4 +1,20 @@
 # 1.5.0
+## 20231222
+* Add a JMol based image renderer [OpenChrom#443](https://github.com/OpenChrom/openchrom/issues/443)
+* Add unit tests to mzDB and use Sample Name API [OpenChrom#442](https://github.com/OpenChrom/openchrom/issues/442)
+* Code cleanup [OpenChrom#441](https://github.com/OpenChrom/openchrom/issues/441)
+* Code cleanup [OpenChrom#440](https://github.com/OpenChrom/openchrom/issues/440)
+* Add DeconvolutionBatchService [OpenChrom#439](https://github.com/OpenChrom/openchrom/issues/439)
+* Preserve "User Location" [ChemClipse#1592](https://github.com/eclipse/chemclipse/pull/1592)
+* Fix errror "Please select a quantitation table." always appearing when entering the second external standard [ChemClipse#1591](https://github.com/eclipse/chemclipse/pull/1591)
+* Code Cleanup [ChemClipse#1590](https://github.com/eclipse/chemclipse/pull/1590)
+* Cleanup [ChemClipse#1589](https://github.com/eclipse/chemclipse/pull/1589)
+* Fix some unchecked casts [ChemClipse#1588](https://github.com/eclipse/chemclipse/pull/1588)
+* Parameterize generic peak types [ChemClipse#1587](https://github.com/eclipse/chemclipse/pull/1587)
+* Parameterize generic type in ProcessingInfo [ChemClipse#1586](https://github.com/eclipse/chemclipse/pull/1586)
+* Added undo/redo for targets [ChemClipse#1585](https://github.com/eclipse/chemclipse/pull/1585)
+* Enable expanding to last directory again [ChemClipse#1584](https://github.com/eclipse/chemclipse/pull/1584)
+
 ## 20231215
 * Fixed a crash when deleting targets. [ChemClipse#1582](https://github.com/eclipse/chemclipse/pull/1582)
 * Fixed a crash upon first start when switching to Data Explorer. [ChemClipse#1575](https://github.com/eclipse/chemclipse/pull/1575)
