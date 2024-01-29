@@ -1,4 +1,15 @@
 # 1.5.0
+## 20240129
+* Remove PDFJet Export Converter [OpenChrom#448](https://github.com/OpenChrom/openchrom/issues/448)
+* Template Report - add option to format concentrations [OpenChrom#447](https://github.com/OpenChrom/openchrom/issues/447)
+* Try to fix a native crash in SWT TreeViewer icon setting on Linux [ChemClipse#1617](https://github.com/eclipse/chemclipse/pull/1617)
+* Add a multi-page PDF chromatogram report [ChemClipse#1616](https://github.com/eclipse/chemclipse/pull/1616)
+* Retention index export - sort the entries by Retention Time [ChemClipse#1615](https://github.com/eclipse/chemclipse/pull/1615)
+* Fix wrong folder [ChemClipse#1614](https://github.com/eclipse/chemclipse/pull/1614)
+* Chromatogram Retention Indices - Export Option [ChemClipse#1613](https://github.com/eclipse/chemclipse/pull/1613)
+* TimeRangeDialog / Enable Resizable Option [ChemClipse#1612](https://github.com/eclipse/chemclipse/pull/1612)
+* Translate SVG export menu in German [SWTChart#378](https://github.com/eclipse/swtchart/pull/378)
+
 ## 20240119
 * PreferenceInitializer - default initialization part III [OpenChrom#447](https://github.com/OpenChrom/openchrom/issues/447)
 * PreferenceInitializer - default initialization part II [OpenChrom#446](https://github.com/OpenChrom/openchrom/issues/446)
