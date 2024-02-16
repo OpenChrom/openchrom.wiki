@@ -1,4 +1,20 @@
 # 1.5.0
+## 20240216
+* Improve AnIML HPLC-DAD standard conformity [OpenChrom#454](https://github.com/OpenChrom/openchrom/issues/454)
+* Workaround a native crash in Data Explorer icon setting on Linux [ChemClipse#1653](https://github.com/eclipse/chemclipse/pull/1653)
+* NotDefinedException Scan Filter [ChemClipse#1651](https://github.com/eclipse/chemclipse/pull/1651)
+* Persist the process method UUID properly [ChemClipse#1650](https://github.com/eclipse/chemclipse/pull/1650)
+* Add new Chromatogram and Peak sub menus to the main menu [ChemClipse#1649](https://github.com/eclipse/chemclipse/pull/1649)
+* Reorder the file menu [ChemClipse#1647](https://github.com/eclipse/chemclipse/pull/1647)
+* Remove external programs menu [ChemClipse#1646](https://github.com/eclipse/chemclipse/pull/1646)
+* Refactor Target Label Marker (Constructor) [ChemClipse#1645](https://github.com/eclipse/chemclipse/pull/1645)
+* Fixed MissingResourceException in org.eclipse.chemclipse.processing [ChemClipse#1644](https://github.com/eclipse/chemclipse/pull/1644)
+* MissingResourceException: Can't find bundle for base name org.eclipse.chemclipse.processing.l10n.messages [ChemClipse#1643](https://github.com/eclipse/chemclipse/pull/1643)
+* Better error messages for processing [ChemClipse#1642](https://github.com/eclipse/chemclipse/pull/1642)
+* Use MethodConverter shortcuts [ChemClipse#1641](https://github.com/eclipse/chemclipse/pull/1641)
+* Adjust Chromatogram Filter ID [ChemClipse#1640](https://github.com/eclipse/chemclipse/pull/1640)
+* Move some chromatogram filters into range selection sub menu [ChemClipse#1639](https://github.com/eclipse/chemclipse/pull/1639)
+
 ## 20240209
 * Adjust SVG export [OpenChrom#453](https://github.com/OpenChrom/openchrom/issues/453)
 * Prefer a Docker solution to unverified Actions. [OpenChrom#451](https://github.com/OpenChrom/openchrom/issues/451)
