@@ -1,4 +1,19 @@
 # 1.5.0
+## 20240223
+* Peak Detector / Review UI - replace gray/inactive background by default [OpenChrom#460](https://github.com/OpenChrom/openchrom/issues/460)
+* Generate more compliant AnIML MS chromatography documents [OpenChrom#459](https://github.com/OpenChrom/openchrom/issues/459)
+* Read the AnIML audit trail [OpenChrom#458](https://github.com/OpenChrom/openchrom/issues/458)
+* Fixed problems exporting the wavelength in HPLC-DAD AnIML files [OpenChrom#457](https://github.com/OpenChrom/openchrom/issues/457)
+* Update to OPSIN 3.8 [OpenChrom#456](https://github.com/OpenChrom/openchrom/issues/456)
+* Use our own ATDD mirror server [OpenChrom#455](https://github.com/OpenChrom/openchrom/issues/455)
+* Fix a crash when writing HPLC-DAD referenced chromatograms [ChemClipse#1660](https://github.com/eclipse/chemclipse/pull/1660)
+* BackgroundMode - replace INHERIT_FORCE by DEFAULT [ChemClipse#1659](https://github.com/eclipse/chemclipse/pull/1659)
+* Export JDX Readers [ChemClipse#1658](https://github.com/eclipse/chemclipse/pull/1658)
+* Chromatogram Export CSV - export references [ChemClipse#1657](https://github.com/eclipse/chemclipse/pull/1657)
+* Saving referenced HPLC-DAD .ocb chromatogram fails [ChemClipse#1656](https://github.com/eclipse/chemclipse/pull/1656)
+* Molecule View - remember the user selection [ChemClipse#1655](https://github.com/eclipse/chemclipse/pull/1655)
+* TreeViewer Linux - option to display icons [ChemClipse#1654](https://github.com/eclipse/chemclipse/pull/1654)
+
 ## 20240216
 * Improve AnIML HPLC-DAD standard conformity [OpenChrom#454](https://github.com/OpenChrom/openchrom/issues/454)
 * Workaround a native crash in Data Explorer icon setting on Linux [ChemClipse#1653](https://github.com/eclipse/chemclipse/pull/1653)
