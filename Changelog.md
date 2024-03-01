@@ -1,4 +1,21 @@
 # 1.5.0
+## 20240301
+* Add formula, SMILES, InChI(Key) to CSV peak report [OpenChrom#462](https://github.com/OpenChrom/openchrom/issues/462)
+* Cleanup unnecessary references [OpenChrom#461](https://github.com/OpenChrom/openchrom/issues/461)
+* Chromatogram Filter - reshape chromatogram section references [ChemClipse#1674](https://github.com/eclipse/chemclipse/pull/1674)
+* Chromatogram Filter - split chromatogram into HighRes references [ChemClipse#1673](https://github.com/eclipse/chemclipse/pull/1673)
+* Add read/write support for Chemical Markup Language mass spectra [ChemClipse#1672](https://github.com/eclipse/chemclipse/pull/1672)
+* Chromatogram Filter - split chromatogram into MS/MS references [ChemClipse#1671](https://github.com/eclipse/chemclipse/pull/1671)
+* Chromatogram Info Part - show contained IonTransitions [ChemClipse#1670](https://github.com/eclipse/chemclipse/pull/1670)
+* Open Chromatography Binary - export references in separate files [ChemClipse#1669](https://github.com/eclipse/chemclipse/pull/1669)
+* Add read support for Chemical Markup Language IR spectra. [ChemClipse#1668](https://github.com/eclipse/chemclipse/pull/1668)
+* Header Data - add findings support [ChemClipse#1666](https://github.com/eclipse/chemclipse/pull/1666)
+* Clipboard Table Content - Value Delimiter [ChemClipse#1665](https://github.com/eclipse/chemclipse/pull/1665)
+* Wavenumber Subtractor - table option for subtract values [ChemClipse#1664](https://github.com/eclipse/chemclipse/pull/1664)
+* MethodProcessSupport - validate DataType correctly [ChemClipse#1663](https://github.com/eclipse/chemclipse/pull/1663)
+* IChromatogram - option to store temporary reference data [ChemClipse#1662](https://github.com/eclipse/chemclipse/pull/1662)
+* Part Stack Position - defaults [ChemClipse#1661](https://github.com/eclipse/chemclipse/pull/1661)
+
 ## 20240223
 * Peak Detector / Review UI - replace gray/inactive background by default [OpenChrom#460](https://github.com/OpenChrom/openchrom/issues/460)
 * Generate more compliant AnIML MS chromatography documents [OpenChrom#459](https://github.com/OpenChrom/openchrom/issues/459)
