@@ -1,4 +1,18 @@
 # 1.5.0
+## 20240308
+* Rename HPLC DAD Scan Signal API to Absorbance [OpenChrom#465](https://github.com/OpenChrom/openchrom/issues/465)
+* Rename ISD, XIR to VSD (vibrational spectroscopy) [OpenChrom#464](https://github.com/OpenChrom/openchrom/issues/464)
+* Clean up the data model around vibrational spectroscopy [OpenChrom#463](https://github.com/OpenChrom/openchrom/issues/463)
+* Chromatogram Filter: Header Transfer [ChemClipse#1683](https://github.com/eclipse/chemclipse/pull/1683)
+* Add initial support for UV/Vis spectroscopy data [ChemClipse#1682](https://github.com/eclipse/chemclipse/pull/1682)
+* Rename XIR to VSD in more occasions [ChemClipse#1681](https://github.com/eclipse/chemclipse/pull/1681)
+* Rename HPLC DAD Scan Signal API to Absorbance [ChemClipse#1680](https://github.com/eclipse/chemclipse/pull/1680)
+* Fixed #1678 - Rename ISD, XIR to VSD (vibrational spectroscopy) [ChemClipse#1679](https://github.com/eclipse/chemclipse/pull/1679)
+* Rename ISD, XIR to VSD (vibrational spectroscopy) [ChemClipse#1678](https://github.com/eclipse/chemclipse/pull/1678)
+* PCA - use default background in formula view [ChemClipse#1677](https://github.com/eclipse/chemclipse/pull/1677)
+* Remove German words in English translation [ChemClipse#1676](https://github.com/eclipse/chemclipse/pull/1676)
+* Clean up the data model around vibrational spectroscopy [ChemClipse#1675](https://github.com/eclipse/chemclipse/pull/1675)
+
 ## 20240301
 * Add formula, SMILES, InChI(Key) to CSV peak report [OpenChrom#462](https://github.com/OpenChrom/openchrom/issues/462)
 * Cleanup unnecessary references [OpenChrom#461](https://github.com/OpenChrom/openchrom/issues/461)
