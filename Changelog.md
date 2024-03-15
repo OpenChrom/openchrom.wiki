@@ -1,4 +1,22 @@
 # 1.5.0
+## 20240315
+* Add an installer frontend for proprietary file format converters [OpenChrom#481](https://github.com/OpenChrom/openchrom/issues/481)
+* Migrate the AMDIS Peak Detector here [OpenChrom#466](https://github.com/OpenChrom/openchrom/issues/466)
+* Scan Chart UI - add update listener [ChemClipse#1697](https://github.com/eclipse/chemclipse/pull/1697)
+* Enable Peak Quantifier for WSD [ChemClipse#1696](https://github.com/eclipse/chemclipse/pull/1696)
+* Rename XIR to VSD everywhere [ChemClipse#1695](https://github.com/eclipse/chemclipse/pull/1695)
+* Add Eclipse platform as dependency [ChemClipse#1694](https://github.com/eclipse/chemclipse/pull/1694)
+* Fix NLS unused/missing message [ChemClipse#1693](https://github.com/eclipse/chemclipse/pull/1693)
+* Update to Eclipse RCP 2024-03 [ChemClipse#1692](https://github.com/eclipse/chemclipse/pull/1692)
+* Implement chromatogram batch job save as [ChemClipse#1691](https://github.com/eclipse/chemclipse/pull/1691)
+* Add UV/Vis JCAMP-DX support [ChemClipse#1690](https://github.com/eclipse/chemclipse/pull/1690)
+* Improved JCAMP-DX Infrared Spectroscopy compatibility [ChemClipse#1689](https://github.com/eclipse/chemclipse/pull/1689)
+* org.eclipse.chemclipse.chromatogram.msd.classifier → org.eclipse.chemclipse.chromatogram.xxd.classifier [ChemClipse#1688](https://github.com/eclipse/chemclipse/pull/1688)
+* Remove AMDIS peak detector [ChemClipse#1687](https://github.com/eclipse/chemclipse/pull/1687)
+* Organise techniques in the README file [ChemClipse#1686](https://github.com/eclipse/chemclipse/pull/1686)
+* Remove OpenChrom trademark [ChemClipse#1685](https://github.com/eclipse/chemclipse/pull/1685)
+* Implement NIST's SpectroML [ChemClipse#1684](https://github.com/eclipse/chemclipse/pull/1684)
+
 ## 20240308
 * Rename HPLC DAD Scan Signal API to Absorbance [OpenChrom#465](https://github.com/OpenChrom/openchrom/issues/465)
 * Rename ISD, XIR to VSD (vibrational spectroscopy) [OpenChrom#464](https://github.com/OpenChrom/openchrom/issues/464)
