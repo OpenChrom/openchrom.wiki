@@ -1,4 +1,27 @@
 # 1.5.0
+## 20240323
+* IIdentificationTarget - don't translate the identifier [OpenChrom#488](https://github.com/OpenChrom/openchrom/issues/488)
+* Chart Export - set file name [OpenChrom#487](https://github.com/OpenChrom/openchrom/issues/487)
+* Adjust return type of service [OpenChrom#486](https://github.com/OpenChrom/openchrom/issues/486)
+* EJML to 0.43.0 [OpenChrom#485](https://github.com/OpenChrom/openchrom/issues/485)
+* Add the N2000 Chromatography Data System converter [OpenChrom#482](https://github.com/OpenChrom/openchrom/issues/482)
+* Resolve the dependencies manually (again) [ChemClipse#1714](https://github.com/eclipse/chemclipse/pull/1714)
+* Update Eclipse CBI to version 1.4.3 [ChemClipse#1713](https://github.com/eclipse/chemclipse/pull/1713)
+* Add the CBI repository [ChemClipse#1711](https://github.com/eclipse/chemclipse/pull/1711)
+* Update Tycho to version 4.0.6 [ChemClipse#1710](https://github.com/eclipse/chemclipse/pull/1710)
+* Enable code signing [ChemClipse#1709](https://github.com/eclipse/chemclipse/pull/1709)
+* IIdentificationTarget - don't translate the identifier [ChemClipse#1707](https://github.com/eclipse/chemclipse/pull/1707)
+* RDML multi channel support and export [ChemClipse#1706](https://github.com/eclipse/chemclipse/pull/1706)
+* Simplify the workaround for Tree.setImage crashes on Linux [ChemClipse#1705](https://github.com/eclipse/chemclipse/pull/1705)
+* Molecule Part - add copy to clipboard support [ChemClipse#1704](https://github.com/eclipse/chemclipse/pull/1704)
+* Chart Export - set file name [ChemClipse#1703](https://github.com/eclipse/chemclipse/pull/1703)
+* Fixed some inconsistencies in XML file format internal naming [ChemClipse#1702](https://github.com/eclipse/chemclipse/pull/1702)
+* Retention Index Importer [ChemClipse#1701](https://github.com/eclipse/chemclipse/pull/1701)
+* Add a simple CSV import converter for FT-IR [ChemClipse#1700](https://github.com/eclipse/chemclipse/pull/1700)
+* Cleanup feature licenses and copyright [ChemClipse#1699](https://github.com/eclipse/chemclipse/pull/1699)
+* Remove old version EJML  [ChemClipse#1698](https://github.com/eclipse/chemclipse/pull/1698)
+* Scrollable Chart - set file name [SWTChart#389](https://github.com/eclipse/swtchart/pull/389)
+
 ## 20240315
 * Add an installer frontend for proprietary file format converters [OpenChrom#481](https://github.com/OpenChrom/openchrom/issues/481)
 * Migrate the AMDIS Peak Detector here [OpenChrom#466](https://github.com/OpenChrom/openchrom/issues/466)
