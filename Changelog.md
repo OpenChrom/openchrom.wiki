@@ -1,5 +1,5 @@
 # 1.5.0
-## 20240323
+## 20240323 / 20240326
 * IIdentificationTarget - don't translate the identifier [OpenChrom#488](https://github.com/OpenChrom/openchrom/issues/488)
 * Chart Export - set file name [OpenChrom#487](https://github.com/OpenChrom/openchrom/issues/487)
 * Adjust return type of service [OpenChrom#486](https://github.com/OpenChrom/openchrom/issues/486)
