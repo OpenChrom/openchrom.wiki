@@ -1,4 +1,18 @@
 # 1.5.0
+## 20240405
+* Refactor m/z and abundance limits [OpenChrom#490](https://github.com/OpenChrom/openchrom/issues/490)
+* Import CDF with RetentionUnit="s" specified [OpenChrom#489](https://github.com/OpenChrom/openchrom/issues/489)
+* Move RetentionIndexMarker to the SWT bundle [ChemClipse#1723](https://github.com/eclipse/chemclipse/pull/1723)
+* Delete targets fails if a scan/peak contains NIST-DB entries [ChemClipse#1722](https://github.com/eclipse/chemclipse/pull/1722)
+* NodeProcessorPreferences - make preferences available [ChemClipse#1721](https://github.com/eclipse/chemclipse/pull/1721)
+* Fixed progress reporting when running process methods [ChemClipse#1720](https://github.com/eclipse/chemclipse/pull/1720)
+* Process Settings - reset button handle changes [ChemClipse#1719](https://github.com/eclipse/chemclipse/pull/1719)
+* ProcessSetting - refactor preference page [ChemClipse#1718](https://github.com/eclipse/chemclipse/pull/1718)
+* Target Label - allow to adjust X and Y value [ChemClipse#1717](https://github.com/eclipse/chemclipse/pull/1717)
+* Process Method Recorder [ChemClipse#1716](https://github.com/eclipse/chemclipse/pull/1716)
+* Process Method - select profile interactively [ChemClipse#1715](https://github.com/eclipse/chemclipse/pull/1715)
+* Deprecate ion limit and abundance exceptions [ChemClipse#1713](https://github.com/eclipse/chemclipse/pull/1713)
+
 ## 20240323 / 20240326
 * IIdentificationTarget - don't translate the identifier [OpenChrom#488](https://github.com/OpenChrom/openchrom/issues/488)
 * Chart Export - set file name [OpenChrom#487](https://github.com/OpenChrom/openchrom/issues/487)
