@@ -1,4 +1,16 @@
 # 1.5.0
+## 20240503
+* Bump EclipseLink to version 4.0.2 [OpenChromThirdParty#64](https://github.com/OpenChrom/openchrom3rdpl/issues/64)
+* Group Marker - remove area percent option [OpenChrom#499](https://github.com/OpenChrom/openchrom/issues/499)
+* Get Equinox SDK from mirrored server [OpenChrom#498](https://github.com/OpenChrom/openchrom/issues/498)
+* Trust the converter p2 update site by default [OpenChrom#497](https://github.com/OpenChrom/openchrom/issues/497)
+* Scan Chart - add clear method [ChemClipse#1747](https://github.com/eclipse/chemclipse/pull/1747)
+* Chromatogram References - enable to open VSD chromatogram [ChemClipse#1746](https://github.com/eclipse/chemclipse/pull/1746)
+* Extend openEditor method by a header field map [ChemClipse#1745](https://github.com/eclipse/chemclipse/pull/1745)
+* Add a progress indicator to the bottom right of the status bar [ChemClipse#1744](https://github.com/eclipse/chemclipse/pull/1744)
+* Trim Equinox SDK from update site [ChemClipse#1743](https://github.com/eclipse/chemclipse/pull/1743)
+* Chart - move selection on double click [SWTChart#392](https://github.com/eclipse/swtchart/pull/392)
+
 ## 20240426
 * Add an IdentifierSetting Edit Wizard [OpenChrom#496](https://github.com/OpenChrom/openchrom/issues/496)
 * Classifier - use color for concentration and unit [OpenChrom#495](https://github.com/OpenChrom/openchrom/issues/495)
