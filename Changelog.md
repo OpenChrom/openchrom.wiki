@@ -1,4 +1,11 @@
 # 1.5.0
+## 20240510
+* Reduce superfluous dependencies [OpenChrom#502](https://github.com/OpenChrom/openchrom/issues/502)
+* VectorGraphics2D - export SVG, PDF and EPS scaled [OpenChrom#500](https://github.com/OpenChrom/openchrom/issues/500)
+* Classification Dictionary - use specific file extension [ChemClipse#1751](https://github.com/eclipse/chemclipse/pull/1751)
+* First Derivative Peak Detector - active option CB for GC-FID  [ChemClipse#1749](https://github.com/eclipse/chemclipse/pull/1749)
+* Chromatogram Data Support - add convenient method for IChromatogram [ChemClipse#1748](https://github.com/eclipse/chemclipse/pull/1748)
+
 ## 20240503
 * Bump EclipseLink to version 4.0.2 [OpenChromThirdParty#64](https://github.com/OpenChrom/openchrom3rdpl/issues/64)
 * Group Marker - remove area percent option [OpenChrom#499](https://github.com/OpenChrom/openchrom/issues/499)
