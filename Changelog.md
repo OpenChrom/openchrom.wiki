@@ -1,4 +1,25 @@
 # 1.5.0
+## 20240531
+* SVG Export - x and y axis scales need to be adjusted [OpenChrom#507](https://github.com/OpenChrom/openchrom/issues/507)
+* Add themes plugins [OpenChrom#506](https://github.com/OpenChrom/openchrom/issues/506)
+* Drop dependency from 2022-12 release [OpenChrom#505](https://github.com/OpenChrom/openchrom/issues/505)
+* Chromatogram Peak Report - add Area [%] option [OpenChrom#504](https://github.com/OpenChrom/openchrom/issues/504)
+* Flathub Support [OpenChrom#503](https://github.com/OpenChrom/openchrom/issues/503)
+* Update contributor documentation [ChemClipse#1763](https://github.com/eclipse/chemclipse/pull/1763)
+* Delete Targets Filter - add property option [ChemClipse#1762](https://github.com/eclipse/chemclipse/pull/1762)
+* Update Tycho to 4.0.8 [ChemClipse#1760](https://github.com/eclipse/chemclipse/pull/1760)
+* Reduce superfluous dependencies [ChemClipse#1759](https://github.com/eclipse/chemclipse/pull/1759)
+* Retention Index Selector - retrieve the closest RI [ChemClipse#1758](https://github.com/eclipse/chemclipse/pull/1758)
+* FIN Library File - improve parsing name [ChemClipse#1757](https://github.com/eclipse/chemclipse/pull/1757)
+* DatabaseEditor fails to load a library [ChemClipse#1756](https://github.com/eclipse/chemclipse/pull/1756)
+* Add FT-IR *.csv converter [ChemClipse#1755](https://github.com/eclipse/chemclipse/pull/1755)
+* Reduced the size of the p2 update site [ChemClipse#1754](https://github.com/eclipse/chemclipse/pull/1754)
+* Peak Quantifier Process - supply the peak of the chromatogram selection [ChemClipse#1753](https://github.com/eclipse/chemclipse/pull/1753)
+* Unify PeakQuantifierSupport [ChemClipse#1752](https://github.com/eclipse/chemclipse/pull/1752)
+* Revert back to chart background instead of transparency for title texts [SWTChart#395](https://github.com/eclipse/swtchart/pull/395)
+* Make yRange checks less strict [SWTChart#394](https://github.com/eclipse/swtchart/pull/394)
+* Update to Eclipse 4.30 [SWTChart#393](https://github.com/eclipse/swtchart/pull/393)
+
 ## 20240510
 * Reduce superfluous dependencies [OpenChrom#502](https://github.com/OpenChrom/openchrom/issues/502)
 * VectorGraphics2D - export SVG, PDF and EPS scaled [OpenChrom#500](https://github.com/OpenChrom/openchrom/issues/500)
