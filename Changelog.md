@@ -1,4 +1,9 @@
 # 1.5.0
+## 20240607
+* PeakModel - prepare to use a less strict model [ChemClipse#1765](https://github.com/eclipse/chemclipse/pull/1765)
+* Retention Index Marker - add option to show label at bottom position [ChemClipse#1764](https://github.com/eclipse/chemclipse/pull/1764)
+* Track the chart export X and Y axis selection [SWTChart#397](https://github.com/eclipse/swtchart/pull/397)
+
 ## 20240531
 * SVG Export - x and y axis scales need to be adjusted [OpenChrom#507](https://github.com/OpenChrom/openchrom/issues/507)
 * Add themes plugins [OpenChrom#506](https://github.com/OpenChrom/openchrom/issues/506)
