@@ -1,4 +1,28 @@
 # 1.5.0
+## 20240621
+* Try to speed up the CI build [OpenChrom#510](https://github.com/OpenChrom/openchrom/issues/510)
+* Prepare for save PCA-Matrix Dialog [OpenChrom#509](https://github.com/OpenChrom/openchrom/issues/509)
+* Shift range or chromatogram param [OpenChrom#508](https://github.com/OpenChrom/openchrom/issues/508)
+* Refactor the ChemClipse Test Suite [ChemClipse#1784](https://github.com/eclipse/chemclipse/pull/1784)
+* TimeRangesChart - convenient method to select next|previous range [ChemClipse#1783](https://github.com/eclipse/chemclipse/pull/1783)
+* Peak Filter - delete by peak model strict flag [ChemClipse#1782](https://github.com/eclipse/chemclipse/pull/1782)
+* Clear icon - add 64x64 version [ChemClipse#1781](https://github.com/eclipse/chemclipse/pull/1781)
+* Report issues at Jenkins [ChemClipse#1780](https://github.com/eclipse/chemclipse/pull/1780)
+* TimeRanges marker start|max|stop [ChemClipse#1779](https://github.com/eclipse/chemclipse/pull/1779)
+* Enable peak model - less strict [ChemClipse#1777](https://github.com/eclipse/chemclipse/pull/1777)
+* Save InLib factor in its respective field [ChemClipse#1776](https://github.com/eclipse/chemclipse/pull/1776)
+* Update DemoChromatogram peak targets metadata [ChemClipse#1775](https://github.com/eclipse/chemclipse/pull/1775)
+* Remove unused ChromatogramImportRunnables [ChemClipse#1774](https://github.com/eclipse/chemclipse/pull/1774)
+* Try to speed up the CI build [ChemClipse#1773](https://github.com/eclipse/chemclipse/pull/1773)
+* Display converter processing errors in the Feedback tab [ChemClipse#1772](https://github.com/eclipse/chemclipse/pull/1772)
+* Add Chromatogram Filter: padding empty scans [ChemClipse#1771](https://github.com/eclipse/chemclipse/pull/1771)
+* Retrieve container file size as long [ChemClipse#1770](https://github.com/eclipse/chemclipse/pull/1770)
+* Peak Model - calculate tailing simple model [ChemClipse#1769](https://github.com/eclipse/chemclipse/pull/1769)
+* Peak Model (Strict) - encapsulate tangent linear equation [ChemClipse#1768](https://github.com/eclipse/chemclipse/pull/1768)
+* Add Zero Cut Off Filter [ChemClipse#1767](https://github.com/eclipse/chemclipse/pull/1767)
+* Intensity Cut Off Filter - add intensity constraint [ChemClipse#1766](https://github.com/eclipse/chemclipse/pull/1766)
+* Build process - add Bill of Material bundle [SWTChart#398](https://github.com/eclipse/swtchart/pull/398)
+
 ## 20240607
 * PeakModel - prepare to use a less strict model [ChemClipse#1765](https://github.com/eclipse/chemclipse/pull/1765)
 * Retention Index Marker - add option to show label at bottom position [ChemClipse#1764](https://github.com/eclipse/chemclipse/pull/1764)
