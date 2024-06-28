@@ -1,4 +1,15 @@
 # 1.5.0
+## 20240628
+* Add unit test suites [OpenChrom#511](https://github.com/OpenChrom/openchrom/issues/511)
+* Add zoom out/reset icons [ChemClipse#1792](https://github.com/eclipse/chemclipse/pull/1792)
+* Ship the JavaDoc [ChemClipse#1791](https://github.com/eclipse/chemclipse/pull/1791)
+* Open Chromatogram Binary - reduce number of versions [ChemClipse#1790](https://github.com/eclipse/chemclipse/pull/1790)
+* Notify about converter errors when exporting [ChemClipse#1789](https://github.com/eclipse/chemclipse/pull/1789)
+* Optional code signing [ChemClipse#1788](https://github.com/eclipse/chemclipse/pull/1788)
+* Remove empty plugins [ChemClipse#1787](https://github.com/eclipse/chemclipse/pull/1787)
+* Update to Eclipse RCP 2024-06 [ChemClipse#1786](https://github.com/eclipse/chemclipse/pull/1786)
+* Register more chromatogram file associations [ChemClipse#1785](https://github.com/eclipse/chemclipse/pull/1785)
+
 ## 20240621
 * Try to speed up the CI build [OpenChrom#510](https://github.com/OpenChrom/openchrom/issues/510)
 * Prepare for save PCA-Matrix Dialog [OpenChrom#509](https://github.com/OpenChrom/openchrom/issues/509)
