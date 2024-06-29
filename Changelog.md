@@ -1,5 +1,5 @@
 # 1.5.0
-## 20240628
+## 20240629
 * Add unit test suites [OpenChrom#511](https://github.com/OpenChrom/openchrom/issues/511)
 * Add zoom out/reset icons [ChemClipse#1792](https://github.com/eclipse/chemclipse/pull/1792)
 * Ship the JavaDoc [ChemClipse#1791](https://github.com/eclipse/chemclipse/pull/1791)
