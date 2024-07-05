@@ -1,4 +1,11 @@
 # 1.5.0
+## 20240705
+* Update to Node 20 [OpenChrom#513](https://github.com/OpenChrom/openchrom/issues/513)
+* Header part shows no data and crashes [ChemClipse#1797](https://github.com/eclipse/chemclipse/pull/1797)
+* Sequence Record - add metadata map [ChemClipse#1795](https://github.com/eclipse/chemclipse/pull/1795)
+* Update to Node 20 [ChemClipse#1794](https://github.com/eclipse/chemclipse/pull/1794)
+* Drag and Drop for RI and MS Databases [ChemClipse#1793](https://github.com/eclipse/chemclipse/pull/1793)
+
 ## 20240629
 * Add unit test suites [OpenChrom#511](https://github.com/OpenChrom/openchrom/issues/511)
 * Add zoom out/reset icons [ChemClipse#1792](https://github.com/eclipse/chemclipse/pull/1792)
