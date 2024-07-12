@@ -1,4 +1,23 @@
 # 1.5.0
+## 20240712
+* Avoid interfaces with constants [OpenChrom#521](https://github.com/OpenChrom/openchrom/issues/521)
+* Add ADF/ASM to the converter installation dialog [OpenChrom#520](https://github.com/OpenChrom/openchrom/issues/520)
+* Page Size Option - fix to use mm [OpenChrom#519](https://github.com/OpenChrom/openchrom/issues/519)
+* Data Export - draw polygons [OpenChrom#518](https://github.com/OpenChrom/openchrom/issues/518)
+* Data Export - headless support [OpenChrom#517](https://github.com/OpenChrom/openchrom/issues/517)
+* VectorGraphics Export - add direct export option [OpenChrom#516](https://github.com/OpenChrom/openchrom/issues/516)
+* VectorGraphics Export - scale Y correctly [OpenChrom#515](https://github.com/OpenChrom/openchrom/issues/515)
+* Clear CustomSeries - peak/scan label marker [ChemClipse#1805](https://github.com/eclipse/chemclipse/pull/1805)
+* Chromatogram Filter - shift intensity [ChemClipse#1804](https://github.com/eclipse/chemclipse/pull/1804)
+* Improved Data Explorer file type detection performance [ChemClipse#1803](https://github.com/eclipse/chemclipse/pull/1803)
+* Add missing magic number check [ChemClipse#1802](https://github.com/eclipse/chemclipse/pull/1802)
+* Remove constant definitions on interfaces [ChemClipse#1801](https://github.com/eclipse/chemclipse/pull/1801)
+* Consolidate converter messages [ChemClipse#1800](https://github.com/eclipse/chemclipse/pull/1800)
+* Enable custom series for retention index marker [ChemClipse#1799](https://github.com/eclipse/chemclipse/pull/1799)
+* Enable Target Labels for CustomSeries  [ChemClipse#1798](https://github.com/eclipse/chemclipse/pull/1798)
+* Custom Series - add polygon element [SWTChart#401](https://github.com/eclipse/swtchart/pull/401)
+* Custom Series - add point / rectangle converter [SWTChart#400](https://github.com/eclipse/swtchart/pull/400)
+
 ## 20240705
 * Update to Node 20 [OpenChrom#513](https://github.com/OpenChrom/openchrom/issues/513)
 * Header part shows no data and crashes [ChemClipse#1797](https://github.com/eclipse/chemclipse/pull/1797)
