@@ -1,4 +1,20 @@
 # 1.5.0
+## 20240726
+* CDF - support to map MSD data to TSD [OpenChrom#524](https://github.com/OpenChrom/openchrom/issues/524)
+* Specific Editors - set a width hint [OpenChrom#522](https://github.com/OpenChrom/openchrom/issues/522)
+* Peak Identifier - Targets Transfer  [ChemClipse#1816](https://github.com/eclipse/chemclipse/pull/1816)
+* Display Option - add combination 'Retention Index (Area%)' [ChemClipse#1815](https://github.com/eclipse/chemclipse/pull/1815)
+* Molecule Part - separate simple / extended molecule UI [ChemClipse#1814](https://github.com/eclipse/chemclipse/pull/1814)
+* Specific Editors - set a width hint [ChemClipse#1813](https://github.com/eclipse/chemclipse/pull/1813)
+* Quantitation List - provide list as content [ChemClipse#1812](https://github.com/eclipse/chemclipse/pull/1812)
+* Time Ranges Peak Identifier - add identifier and process support [ChemClipse#1811](https://github.com/eclipse/chemclipse/pull/1811)
+* Library Mass Spectrum Editor is broken [ChemClipse#1810](https://github.com/eclipse/chemclipse/pull/1810)
+* Preference Chromatogram Header Field [ChemClipse#1809](https://github.com/eclipse/chemclipse/pull/1809)
+* FileIdentifier - avoid FileNotFoundException [ChemClipse#1808](https://github.com/eclipse/chemclipse/pull/1808)
+* Library Information Parts - show latest selection & clear [ChemClipse#1807](https://github.com/eclipse/chemclipse/pull/1807)
+* grid on/off effect [ChemClipse#1806](https://github.com/eclipse/chemclipse/pull/1806)
+* chart.properties [SWTChart#402](https://github.com/eclipse/swtchart/pull/402)
+
 ## 20240712
 * Avoid interfaces with constants [OpenChrom#521](https://github.com/OpenChrom/openchrom/issues/521)
 * Add ADF/ASM to the converter installation dialog [OpenChrom#520](https://github.com/OpenChrom/openchrom/issues/520)
