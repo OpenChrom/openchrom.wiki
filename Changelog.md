@@ -1,4 +1,8 @@
 # 1.5.0
+## 20240816
+* Fixed Windows installer ignoring the installation directory parameter.
+* Fixed login dialog not asking for a password again after entering a wrong one.
+
 ## 20240809
 * Plugin Installer - 'Don't ask again.' flag is not tracked [OpenChrom#526](https://github.com/OpenChrom/openchrom/issues/526)
 * Add Chromatotec converter [OpenChrom#525](https://github.com/OpenChrom/openchrom/issues/525)
