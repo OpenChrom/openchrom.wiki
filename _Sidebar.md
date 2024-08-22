@@ -4,7 +4,7 @@
 #### Documentation
 
 + [Users](users)
-    + [FAQ](faq)
+    + **[FAQ](faq)**
     + [CSV](csv)
     + [Folders](folders)
 + [Developers](developers)
