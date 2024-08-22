@@ -23,7 +23,7 @@ Windows Defender significantly slows down OpenChrom startup. The [problem has be
 
 ## Why does the converter download fail?
 ### Proxy
-If you are behind a proxy, you may not to configure it in OpenChrom:
+If you are behind a proxy, you may need to configure it in OpenChrom:
 
 1. In OpenChrom select `Window → Preferences`
 1. Choose `Network Connections`
