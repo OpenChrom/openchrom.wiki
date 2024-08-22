@@ -25,7 +25,7 @@ Windows Defender significantly slows down OpenChrom startup. The [problem has be
 ### Proxy
 If you are behind a proxy, you may need to configure it in OpenChrom:
 
-1. In OpenChrom select `Window → Preferences`
+1. In OpenChrom select `Window` → `Preferences`
 1. Choose `Network Connections`
 1. Select `Manual` from the `Active Provider` dropdown list.
 1. Select `HTTPS` in the List and click `Edit` button.
