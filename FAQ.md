@@ -21,3 +21,15 @@ Try to extract to a more shallow directory or use another program for unzipping,
 #### Why is the startup slow on Microsoft Windows?
 
 Windows Defender significantly slows down OpenChrom startup. The [problem has been reported to Microsoft](https://github.com/microsoft/java-wdb/issues/9) already. Until it is addressed, [add an exclusion to Windows Security](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26) to the OpenChrom root directory.
+
+#### Converter download fails
+
+If you see an error message like
+> Connection to https://converter.openchrom.net/p2.index failed on PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target.
+
+and you are using a security solution that does SSL inspection either whitelist the domain `converter.openchrom.net` or if the root certificate of the firewall is located on the desktop machine then edit `openchrom.ini` adding
+
+```ini
+-Djavax.net.ssl.trustStoreType=WINDOWS-ROOT
+```
+after `-vmargs` and restart the application.
