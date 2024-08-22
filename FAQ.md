@@ -15,7 +15,7 @@ Give it a try! We are improving data reading and adding support for new file for
 + Linux
 
 ## Why does the ZIP extraction fail on Windows?
-You get the `File Path too Long` error on Microsoft Windows because there is a [maximum file path limitation](https://learn.microsoft.com/windows/win32/fileio/maximum-file-path-limitation). Try to extract to a more shallow directory or use another program for unzipping, for example, [7-Zip](https://www.7-zip.org/). The [OpenChrom Chocolatey package](https://community.chocolatey.org/packages/openchrom) contains a workaround and is not affected.
+You get the `File Path too Long` error on Microsoft Windows because there is a [maximum file path limitation](https://learn.microsoft.com/windows/win32/fileio/maximum-file-path-limitation). Try to extract to a more shallow directory or use another program for unzipping, for example, [7-Zip](https://www.7-zip.org/). The [OpenChrom Chocolatey package](https://community.chocolatey.org/packages/openchrom) contains a workaround and is not affected. The limitation is also removed when using the `.exe` installer.
 
 ## Why is the startup slow on Microsoft Windows?
 
