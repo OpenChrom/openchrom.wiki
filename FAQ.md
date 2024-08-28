@@ -41,4 +41,11 @@ and you are using a security solution that does SSL inspection, either whitelist
 ```ini
 -Djavax.net.ssl.trustStoreType=WINDOWS-ROOT
 ```
-after `-vmargs` and restart the application.
+after `-vmargs` with a new line so it looks like this
+
+```ini
+-vmargs
+-Djavax.net.ssl.trustStoreType=WINDOWS-ROOT
+```
+
+and restart the application.
