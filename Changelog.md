@@ -1,4 +1,11 @@
 # 1.5.0
+## 20240830
+* Removed PCA filter options. [ChemClipse#1844](https://github.com/eclipse/chemclipse/issues/1844)
+* Removed PCA option to filter variables which contains less than two values. [ChemClipse#1842](https://github.com/eclipse/chemclipse/issues/1842)
+* Added a right-click toggle for multiple items at once in PCA feature table. [ChemClipse#1843](https://github.com/eclipse/chemclipse/issues/1843)
+* Added more reusable converter related texts for natural language translation. [ChemClipse#1837](https://github.com/eclipse/chemclipse/pull/1837)
+* Fixed a regression regarding Save As :floppy_disk: in Database Editor when not using drag and drop. [ChemClipse#1841](https://github.com/eclipse/chemclipse/pull/1841)
+
 ## 20240816
 * Fixed Windows installer ignoring the installation directory parameter.
 * Fixed login dialog not asking for a password again after entering a wrong one.
