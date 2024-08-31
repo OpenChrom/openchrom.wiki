@@ -5,6 +5,7 @@
 * Added a right-click toggle for multiple items at once in PCA feature table. [ChemClipse#1843](https://github.com/eclipse/chemclipse/issues/1843)
 * Added more reusable converter related texts for natural language translation. [ChemClipse#1837](https://github.com/eclipse/chemclipse/pull/1837)
 * Fixed a regression regarding Save As :floppy_disk: in Database Editor when not using drag and drop. [ChemClipse#1841](https://github.com/eclipse/chemclipse/pull/1841)
+* Fixed a regression where Agilent `*.L` libraries would not open.
 
 ## 20240816
 * Fixed Windows installer ignoring the installation directory parameter.
