@@ -9,7 +9,7 @@
 * Added a visual indicator for which side of the time range is selected. [ChemClipse#1856](https://github.com/eclipse/chemclipse/issues/1856)
 * Added high-res traces to the chromatogram overlay. [ChemClipse#1855](https://github.com/eclipse/chemclipse/issues/1855)
 * Added PCA chart selection highlighting the entry in the table. [ChemClipse#1853](https://github.com/eclipse/chemclipse/issues/1853)
-* Added MALDI-TOF MS peak annotations imported from @mmass. [ChemClipse#1850](https://github.com/eclipse/chemclipse/pull/1850)
+* Added MALDI-TOF MS peak annotations imported from mMass. [ChemClipse#1850](https://github.com/eclipse/chemclipse/pull/1850)
 * Added support for mMass 2.0 XML files [ChemClipse#1849](https://github.com/eclipse/chemclipse/pull/1849)
 
 ## 20240830
