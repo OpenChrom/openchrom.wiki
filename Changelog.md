@@ -1,4 +1,17 @@
 # 1.5.0
+## 20240906
+* Fixed accidental m/z round in various XML file formats. [ChemClipse#1846](https://github.com/eclipse/chemclipse/pull/1846)
+* Fixed Peak Review replaced peak losing identification record when `Select Target` is not set. [OpenChrom#532](https://github.com/OpenChrom/openchrom/pull/532) [OpenChrom#531](https://github.com/OpenChrom/openchrom/pull/531)
+* Fixed PCA editor not closing properly. [ChemClipse#1852](https://github.com/eclipse/chemclipse/issues/1852) [ChemClipse#1851](https://github.com/eclipse/chemclipse/issues/1851)
+* Fixed Selection of OPLS Y [ChemClipse#1854](https://github.com/eclipse/chemclipse/pull/1854)
+* Added faster :chart_with_upwards_trend: chart zooming on all platforms. [ChemClipse#412](https://github.com/eclipse/swtchart/pull/412)
+* Added `...` placeholders in case an axis label cannot displayed. [ChemClipse#375](https://github.com/eclipse/swtchart/issues/375)
+* Added a visual indicator for which side of the time range is selected. [ChemClipse#1856](https://github.com/eclipse/chemclipse/issues/1856)
+* Added high-res traces to the chromatogram overlay. [ChemClipse#1855](https://github.com/eclipse/chemclipse/issues/1855)
+* Added PCA chart selection highlighting the entry in the table. [ChemClipse#1853](https://github.com/eclipse/chemclipse/issues/1853)
+* Added MALDI-TOF MS peak annotations imported from @mmass. [ChemClipse#1850](https://github.com/eclipse/chemclipse/pull/1850)
+* Added support for mMass 2.0 XML files [ChemClipse#1849](https://github.com/eclipse/chemclipse/pull/1849)
+
 ## 20240830
 * Removed PCA filter options. [ChemClipse#1844](https://github.com/eclipse/chemclipse/issues/1844)
 * Removed PCA option to filter variables which contains less than two values. [ChemClipse#1842](https://github.com/eclipse/chemclipse/issues/1842)
