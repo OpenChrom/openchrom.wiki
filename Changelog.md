@@ -1,4 +1,14 @@
 # 1.5.0
+## 20240913
+* Windows setup installer now requires admin rights.
+* Added new Windows self-extracting archive for portable installation.
+* Time Ranges List is now sorted by start time by default [ChemClipse#1867](https://github.com/eclipse/chemclipse/issues/1867)
+* Added converter error highlighting in the Feedback tab. [ChemClipse#1866](https://github.com/eclipse/chemclipse/pull/1866)
+* Added mzML HPLC-DAD read/write support [ChemClipse#1863](https://github.com/eclipse/chemclipse/pull/1863)
+* Added process method ID when copying and pasting. [ChemClipse#1864](https://github.com/eclipse/chemclipse/issues/1864)
+* Added update of Feature Table Selection from Loading Plot on double-click- [ChemClipse#1862](https://github.com/eclipse/chemclipse/pull/1862)
+* Added [FAQ](https://faq.openchrom.net) to converter error dialog.
+
 ## 20240906
 * Fixed accidental m/z round in various XML file formats. [ChemClipse#1846](https://github.com/eclipse/chemclipse/pull/1846)
 * Fixed Peak Review replaced peak losing identification record when `Select Target` is not set. [OpenChrom#532](https://github.com/OpenChrom/openchrom/pull/532) [OpenChrom#531](https://github.com/OpenChrom/openchrom/pull/531)
