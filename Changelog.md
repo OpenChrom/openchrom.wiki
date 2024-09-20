@@ -1,4 +1,15 @@
 # 1.5.0
+## 20240920
+* Added possibility to change the substance name afterward in Identifier Settings Wizard. [OpenChrom#540](https://github.com/OpenChrom/openchrom/issues/540)
+* Added `.cdf` export for GC-FID data. [OpenChrom#539](https://github.com/OpenChrom/openchrom/pull/539)
+* Added PCA group label wizard. [ChemClipse#1878](https://github.com/eclipse/chemclipse/pull/1878), [ChemClipse#1879](https://github.com/eclipse/chemclipse/issues/1879), [ChemClipse#1881](https://github.com/eclipse/chemclipse/pull/1881)
+* Added chart grid toggle button for multiple charts. [ChemClipse#1877](https://github.com/eclipse/chemclipse/issues/1877)
+* Added a faster default compression for `.ocb` files. [ChemClipse#1874](https://github.com/eclipse/chemclipse/pull/1874)
+* Added a switch target name and synonym switcher button. [ChemClipse#1871](https://github.com/eclipse/chemclipse/pull/1871)
+* Added support for standalone `.cml` mass spectra with peaks. [ChemClipse#1869](https://github.com/eclipse/chemclipse/pull/1869) 
+* Fixed missing ion traces being marked as valid in Trace Ratio Calculator. [OpenChrom#535](https://github.com/OpenChrom/openchrom/issues/535)
+* Fixed Windows self-extracting archive not supporting [long paths](https://learn.microsoft.com/windows/win32/fileio/maximum-file-path-limitation).
+
 ## 20240913
 * Windows setup installer now requires admin rights.
 * Added new Windows self-extracting archive for portable installation.
