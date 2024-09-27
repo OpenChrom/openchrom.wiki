@@ -1,4 +1,9 @@
 # 1.5.0
+## 20240927
+* Added export for `.mzDB` files. [OpenChrom#545](https://github.com/OpenChrom/openchrom/pull/545)
+* Added support to extract high-res m/z values from GCxGC data. [ChemClipse#1882](https://github.com/eclipse/chemclipse/issues/1882)
+* Fixed a crash when export charts to PDF. [SWTChart#416](https://github.com/eclipse/swtchart/pull/416)
+
 ## 20240920
 * Added possibility to change the substance name afterward in Identifier Settings Wizard. [OpenChrom#540](https://github.com/OpenChrom/openchrom/issues/540)
 * Added `.cdf` export for GC-FID data. [OpenChrom#539](https://github.com/OpenChrom/openchrom/pull/539)
