@@ -1,4 +1,18 @@
 # 1.5.0
+## 20241011
+* Fixed a regression where ions would be zero with TIC still intact in Agilent LC-MS data.
+* Fixed a crash in `.mzXML` MALDI-TOF MS data [ChemClipse#1895](https://github.com/eclipse/chemclipse/pull/1895)
+* Fixed a crash in `.mzData` reader when fields are missing [ChemClipse#1894](https://github.com/eclipse/chemclipse/pull/1894)
+* Fixed white spaces at the end of peak labels marked as unknown. [ChemClipse#1888](https://github.com/eclipse/chemclipse/issues/1888)
+* Added a reader for Applied Biosystem / SCIEX MALDI TOF/TOF data.[OpenChrom#550](https://github.com/OpenChrom/openchrom/pull/550)
+* Added a report writer that takes `*.xlst` as template. [OpenChrom#549](https://github.com/OpenChrom/openchrom/pull/549)
+* Added support for full centroided spectrum `.mzDB` not just TIC data. [OpenChrom#546](https://github.com/OpenChrom/openchrom/pull/546)
+* Added peak delete filter to be able to remove inactive or active peaks for analysis. [ChemClipse#1892](https://github.com/eclipse/chemclipse/issues/1892)
+* Added automatic migration of process methods to newer version [ChemClipse#1891](https://github.com/eclipse/chemclipse/issues/1891)
+* Added a retention index assigner dialog. [ChemClipse#1884](https://github.com/eclipse/chemclipse/issues/1884)
+* Added a obfuscator that replaces ions in scans/peaks with a random TIC value. [ChemClipse#1883](https://github.com/eclipse/chemclipse/issues/1883)
+* Added ppm and ± notation for high resolution MS data. [ChemClipse#1886](https://github.com/eclipse/chemclipse/issues/1886)
+
 ## 20240927
 * Added export for `.mzDB` files. [OpenChrom#545](https://github.com/OpenChrom/openchrom/pull/545)
 * Added support to extract high-res m/z values from GCxGC data. [ChemClipse#1882](https://github.com/eclipse/chemclipse/issues/1882)
@@ -18,6 +32,7 @@
 ## 20240913
 * Windows setup installer now requires admin rights.
 * Added new Windows self-extracting archive for portable installation.
+* Fixed Shimadzu chromatograms not being shown when the PDA chromatogram is empty.
 * Time Ranges List is now sorted by start time by default [ChemClipse#1867](https://github.com/eclipse/chemclipse/issues/1867)
 * Added converter error highlighting in the Feedback tab. [ChemClipse#1866](https://github.com/eclipse/chemclipse/pull/1866)
 * Added mzML HPLC-DAD read/write support [ChemClipse#1863](https://github.com/eclipse/chemclipse/pull/1863)
@@ -553,6 +568,7 @@
 * Chromatogram ISD - add a wavenumber calibration filter [ChemClipse#1490](https://github.com/eclipse/chemclipse/issues/1490)
 
 ## 20230818
+* Fixed Agilent FULL.D libraries reader and allow cancellation of imports.
 * VectorGraphics - test export options [OpenChrom#412](https://github.com/OpenChrom/openchrom/issues/412)
 * Question about peak identifier [OpenChrom#411](https://github.com/OpenChrom/openchrom/issues/411)
 * Refactor Classifier [OpenChrom#410](https://github.com/OpenChrom/openchrom/issues/410)
