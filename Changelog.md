@@ -3,6 +3,7 @@
 * Added an Agilent OpenLab HPLC-UV/Vis converter. [OpenChrom#565](https://github.com/OpenChrom/openchrom/pull/565)
 * Added shorter names for Chromatogram Filters. [ChemClipse#1922](https://github.com/eclipse/chemclipse/pull/1922)
 * Added support for a trace `0 - 0` range indicating the whole range. [ChemClipse#1920](https://github.com/eclipse/chemclipse/issues/1920)
+* Added highlights in PCA plot when selected in sample list and vice versa. [ChemClipse#1918](https://github.com/eclipse/chemclipse/pull/1918)
 * Added help button to the PCA perspective. [ChemClipse#1916](https://github.com/eclipse/chemclipse/pull/1916)
 * Added a view to display the noise factor used to calculate the s/n ratio. [ChemClipse#1915](https://github.com/eclipse/chemclipse/issues/1915)
 * Added box selection in PCA score plot. [ChemClipse#1914](https://github.com/eclipse/chemclipse/pull/1914)
