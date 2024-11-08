@@ -1,4 +1,15 @@
 # 1.5.0
+## 20241108
+* Added a help link to message [Lablicate](https://github.com/lablicate/) via e-Mail. :envelope: [OpenChrom#567](https://github.com/OpenChrom/openchrom/pull/567)
+* Added labels to data/detector types. [ChemClipse#1939](https://github.com/eclipse/chemclipse/issues/1939)
+* Added literature references to peak identifiers/detectors [ChemClipse#1929](https://github.com/eclipse/chemclipse/pull/1929)/[ChemClipse#1928](https://github.com/eclipse/chemclipse/pull/1928) 
+* Added literature references to baseline detectors. [ChemClipse#1927](https://github.com/eclipse/chemclipse/pull/1927)
+* Added literature references to chromatogram filters. [ChemClipse#1925](https://github.com/eclipse/chemclipse/pull/1925)
+* Added synchronized highlighting between PCA features and plot. [ChemClipse#1926](https://github.com/eclipse/chemclipse/pull/1926)
+* Fixed PCA box not selecting from lower right to upper left. [ChemClipse#1940](https://github.com/eclipse/chemclipse/pull/1940)
+* Fixed sample/feature highlighting interfering with selection. [ChemClipse#1933](https://github.com/eclipse/chemclipse/pull/1933)
+* Fixed invalid default values for SNIP settings. [ChemClipse#1923](https://github.com/eclipse/chemclipse/pull/1923)
+
 ## 20241030
 * Added an Agilent OpenLab HPLC-UV/Vis converter. [OpenChrom#565](https://github.com/OpenChrom/openchrom/pull/565)
 * Added shorter names for Chromatogram Filters. [ChemClipse#1922](https://github.com/eclipse/chemclipse/pull/1922)
