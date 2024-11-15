@@ -1,4 +1,16 @@
 # 1.5.0
+## 20241115
+* Fixed open report with system editor not behaving correctly. [OpenChrom#568](https://github.com/OpenChrom/openchrom/pull/568), [ChemClipse#1946](https://github.com/eclipse/chemclipse/pull/1946)
+* Fixed zoom resetting while selecting ranges in PCA. [ChemClipse#1957](https://github.com/eclipse/chemclipse/pull/1957)
+* Fixed PCA variable selection via double-click. [ChemClipse#1955](https://github.com/eclipse/chemclipse/pull/1955)
+* Fixed the `.app` name on macOS. [ChemClipse#1954](https://github.com/eclipse/chemclipse/pull/1954)
+* Added missing background color for PCA formulas. [ChemClipse#1958](https://github.com/eclipse/chemclipse/issues/1958)
+* Added the `Peaks/Scans` list by default. [ChemClipse#1932](https://github.com/eclipse/chemclipse/pull/1932)
+* Added a command line setting `-Dapplication.show.eclipse.wizards=true` to not filter Eclipse IDE related import wizards. [ChemClipse#1947](https://github.com/eclipse/chemclipse/issues/1947)
+* Added `.ocb` 1.5.0.2 as the default version. [ChemClipse#1945](https://github.com/eclipse/chemclipse/issues/1945)
+* Added double click to PCA loading plot selecting the entry in the table. [ChemClipse#1944](https://github.com/eclipse/chemclipse/pull/1944)
+* Added PCA sample/variable highlighting with a `+` symbol. [ChemClipse#1943](https://github.com/eclipse/chemclipse/pull/1943)
+
 ## 20241108
 * Added a help link to message [Lablicate](https://github.com/lablicate/) via e-Mail. :envelope: [OpenChrom#567](https://github.com/OpenChrom/openchrom/pull/567)
 * Added labels to data/detector types. [ChemClipse#1939](https://github.com/eclipse/chemclipse/issues/1939)
