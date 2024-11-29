@@ -1,4 +1,27 @@
 # 1.5.0
+## 20241129
+* Added zooming when <kbd>CTRL</kbd> + <kbd>ALT</kbd> is pressed and mouse wheel is used. [SWTChart#425](https://github.com/eclipse/swtchart/issues/425)
+* Added LECO GCxGC TOF import converter. [OpenChrom#569](https://github.com/OpenChrom/openchrom/issues/569)
+* Added GCxGC quantitation plugin. [Marketplace#chrom2quant](https://lablicate.com/marketplace/extensions/chrom2quant)
+* Added user choice for which library service to search RI. [ChemClipse#1983](https://github.com/eclipse/chemclipse/issues/1983)
+* Added MSn read support to `.mzData` import converter. [ChemClipse#1978](https://github.com/eclipse/chemclipse/pull/1978)
+* Added a chromatogram filter to append header info. [ChemClipse#1974](https://github.com/eclipse/chemclipse/issues/1974)
+* Added euclidean distance to sample score plot. [ChemClipse#1967](https://github.com/eclipse/chemclipse/pull/1967)
+* Added a new PCA data type peak number for use with batch MCR-AR. [ChemClipse#1961](https://github.com/eclipse/chemclipse/pull/1961)
+* Fixed not using system font on welcome screen. [ChemClipse#1960](https://github.com/eclipse/chemclipse/pull/1960)
+* Fixed file dialog not verifying input and not resetting. [ChemClipse#1984](https://github.com/eclipse/chemclipse/pull/1984)
+* Fixed PCA feature updating twice. [ChemClipse#1982](https://github.com/eclipse/chemclipse/pull/1982)
+* Fixed PCA closest feature highlighting not being based on selected (but all) features. [ChemClipse#1976](https://github.com/eclipse/chemclipse/pull/1976)
+* Fixed accidental unzoom in PCA feature selection. [ChemClipse#1975](https://github.com/eclipse/chemclipse/pull/1975)
+* Fixed PCA selection not being uniformly presented to user. [ChemClipse#1973](https://github.com/eclipse/chemclipse/pull/1973)
+* Fixed dark theme on macOS when the system automatically switches in the evening. [ChemClipse#1972](https://github.com/eclipse/chemclipse/pull/1972)
+* Fixed a crash when the sample group is not set [ChemClipse#1968](https://github.com/eclipse/chemclipse/issues/1968), [ChemClipse#1969](https://github.com/eclipse/chemclipse/issues/1969)
+* Fixed zoom resetting on double click in PCA editor. [ChemClipse#1965](https://github.com/eclipse/chemclipse/pull/1965)
+* Fixed identical sample names overwriting in PCA editor. [ChemClipse#1963](https://github.com/eclipse/chemclipse/pull/1963)
+* Fixed Data Explorer speed when scanning container formats like `.zip`. [ChemClipse#1964](https://github.com/eclipse/chemclipse/pull/1964)
+* Fixed formula background not being all white. [ChemClipse#1958](https://github.com/eclipse/chemclipse/issues/1958)
+* Fixed project explorer label size when clicked upon. [ChemClipse#1959](https://github.com/eclipse/chemclipse/pull/1959)
+
 ## 20241115
 * Fixed open report with system editor not behaving correctly. [OpenChrom#568](https://github.com/OpenChrom/openchrom/pull/568), [ChemClipse#1946](https://github.com/eclipse/chemclipse/pull/1946)
 * Fixed zoom resetting while selecting ranges in PCA. [ChemClipse#1957](https://github.com/eclipse/chemclipse/pull/1957)
