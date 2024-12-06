@@ -1,4 +1,9 @@
 # 1.5.0
+## 20241206
+* Added dynamic noise segment inspector for s/n calculation. [OpenChrom#1993](https://github.com/eclipse/chemclipse/issues/1993)
+* Added flexible add/remove for loading plot with modifier drag. [ChemClipse#1988](https://github.com/eclipse/chemclipse/pull/1988)
+* Added support for `.scf` chromatograms. [ChemClipse#1990](https://github.com/eclipse/chemclipse/pull/1990)
+
 ## 20241129
 * Added zooming when <kbd>CTRL</kbd> + <kbd>ALT</kbd> is pressed and mouse wheel is used. [SWTChart#425](https://github.com/eclipse/swtchart/issues/425)
 * Added LECO GCxGC TOF import converter. [OpenChrom#569](https://github.com/OpenChrom/openchrom/issues/569)
