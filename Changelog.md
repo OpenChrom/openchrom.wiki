@@ -3,6 +3,7 @@
 * Added dynamic noise segment inspector for s/n calculation. [OpenChrom#1993](https://github.com/eclipse/chemclipse/issues/1993)
 * Added flexible add/remove for loading plot with modifier drag. [ChemClipse#1988](https://github.com/eclipse/chemclipse/pull/1988)
 * Added support for `.scf` chromatograms. [ChemClipse#1990](https://github.com/eclipse/chemclipse/pull/1990)
+* Fixed overfitting when using the Gaussian peak model in Peak Transfer. [OpenChrom#574](https://github.com/OpenChrom/openchrom/pull/574)
 
 ## 20241129
 * Added zooming when <kbd>CTRL</kbd> + <kbd>ALT</kbd> is pressed and mouse wheel is used. [SWTChart#425](https://github.com/eclipse/swtchart/issues/425)
