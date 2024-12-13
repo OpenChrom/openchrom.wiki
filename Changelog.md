@@ -1,4 +1,7 @@
 # 1.5.0
+## 20241213
+* Added modifier hotkeys for score plot and sample list selection. [ChemClipse#1997](https://github.com/eclipse/chemclipse/pull/1997)
+
 ## 20241206
 * Added dynamic noise segment inspector for s/n calculation. [OpenChrom#1993](https://github.com/eclipse/chemclipse/issues/1993)
 * Added flexible add/remove for loading plot with modifier drag. [ChemClipse#1988](https://github.com/eclipse/chemclipse/pull/1988)
