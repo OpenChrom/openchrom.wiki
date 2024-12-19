@@ -1,5 +1,3 @@
-# OpenChrom® Analytics Edition
-
 0. Download the Eclipse Installer:
 
     [Eclipse Installer](https://www.eclipse.org/downloads)
