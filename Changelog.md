@@ -1,4 +1,13 @@
 # 1.5.0
+## 20241220
+* Added a `{noise_factor}` placeholder to the Excel template report. [OpenChrom#580](https://github.com/OpenChrom/openchrom/issues/580)
+* Added an export for an Excel report template with all placeholders. [OpenChrom#582](https://github.com/OpenChrom/openchrom/issues/582)
+* Added more default settings for PCA data pre-processing. [ChemClipse#2001](https://github.com/eclipse-chemclipse/chemclipse/issues/2001)
+* Added circles instead of crosses in PCA loading plot. [ChemClipse#2000](https://github.com/eclipse-chemclipse/chemclipse/issues/2000)
+* Added manual `Noise Segment Setter (Chromatogram)`. [ChemClipse#1999](https://github.com/eclipse-chemclipse/chemclipse/issues/1999)
+* Fixed a crash in Excel template report when there are no peaks. [OpenChrom#581](https://github.com/OpenChrom/openchrom/issues/581)
+* Fixed a random crash in the Data Explorer on modern Linux. [ChemClipse#1998](https://github.com/eclipse-chemclipse/chemclipse/pull/1998)
+
 ## 20241213
 * Added modifier hotkeys for score plot and sample list selection. [ChemClipse#1997](https://github.com/eclipse/chemclipse/pull/1997)
 
