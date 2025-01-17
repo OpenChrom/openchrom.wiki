@@ -1,4 +1,23 @@
 # 1.5.0
+## 20250117
+* Fixed Excel template report append option. [OpenChrom#584](https://github.com/OpenChrom/openchrom/issues/584)
+* Fixed profile selection in process methods. [ChemClipse#2033](https://github.com/eclipse-chemclipse/chemclipse/issues/2033)
+* Fixed wrong label when saving Raman spectra. [ChemClipse#2032](https://github.com/eclipse-chemclipse/chemclipse/pull/2032)
+* Added support for reading Raman spectra in GAML format [OpenChrom#589](https://github.com/OpenChrom/openchrom/pull/589)
+* Added an optional target name dialog to Template Peak Detector UI. [OpenChrom#587](https://github.com/OpenChrom/openchrom/issues/587)
+* Added icons per detector type in chromatogram editor tabs. [ChemClipse#2022](https://github.com/eclipse-chemclipse/chemclipse/pull/2022)
+* Added a trace range edit button. [ChemClipse#2035](https://github.com/eclipse-chemclipse/chemclipse/issues/2035)
+* Added a chromatogram filter for measurements deletion. [ChemClipse#2031](https://github.com/eclipse-chemclipse/chemclipse/issues/2031)
+* Added column polarity to process method editor. [ChemClipse#2021](https://github.com/eclipse-chemclipse/chemclipse/issues/2021)
+* Added a chromatogram classifier that translates the chromatography column text field into column polarity types. [ChemClipse#2008](https://github.com/eclipse-chemclipse/chemclipse/issues/2008)
+* Added chromatography column polarity to editor label if known. [ChemClipse#2007](https://github.com/eclipse-chemclipse/chemclipse/issues/2007) [ChemClipse#2034](https://github.com/eclipse-chemclipse/chemclipse/issues/2034)
+* Added `.mzData` standalone mass spectra write support [ChemClipse#2006](https://github.com/eclipse-chemclipse/chemclipse/pull/2006)
+* Added `.mzXML` standalone mass spectra write support [ChemClipse#2005](https://github.com/eclipse-chemclipse/chemclipse/pull/2005)
+* Added better error message when MS database conversion fails. [ChemClipse#2003](https://github.com/eclipse-chemclipse/chemclipse/pull/2003)
+* Removed `.zip` chromatogram export. [ChemClipse#2004](https://github.com/eclipse-chemclipse/chemclipse/pull/2004)
+* Removed external standards (ESTD) workflow. See [quantitation](https://lablicate.com/marketplace/extensions/quantitation) module as replacement. [ChemClipse#2019](https://github.com/eclipse-chemclipse/chemclipse/pull/2019)
+* Consolidated some of the system preferences [ChemClipse#2023](https://github.com/eclipse-chemclipse/chemclipse/pull/2023)
+
 ## 20241220
 * Added a `{noise_factor}` placeholder to the Excel template report. [OpenChrom#580](https://github.com/OpenChrom/openchrom/issues/580)
 * Added an export for an Excel report template with all placeholders. [OpenChrom#582](https://github.com/OpenChrom/openchrom/issues/582)
