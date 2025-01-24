@@ -1,4 +1,13 @@
 # 1.5.0
+## 20250124
+* Added a 2D fluorescence spectroscopy data model. [ChemClipse#2045](https://github.com/eclipse-chemclipse/chemclipse/pull/2045) [ChemClipse#2047](https://github.com/eclipse-chemclipse/chemclipse/pull/2047)
+* Added a user configurable default directory for RI calibration files. [ChemClipse#2044](https://github.com/eclipse-chemclipse/chemclipse/issues/2044)
+* Added an option to restrict the RI database used for searching. [ChemClipse#2043](https://github.com/eclipse-chemclipse/chemclipse/issues/2043)
+* Added a right-click export menu for MALDI-TOF MS spectra. [ChemClipse#2039](https://github.com/eclipse-chemclipse/chemclipse/pull/2039)
+* Fixed an encoding problem with literature references on Windows. [ChemClipse#2042](https://github.com/eclipse-chemclipse/chemclipse/issues/2042)
+* Added read support for fluorescence spectroscopy GAML data. [OpenChrom#591](https://github.com/OpenChrom/openchrom/pull/591)
+* Added number of entries display in Peak Detector Template. [OpenChrom#590](https://github.com/OpenChrom/openchrom/issues/590)
+
 ## 20250117
 * Fixed Excel template report append option. [OpenChrom#584](https://github.com/OpenChrom/openchrom/issues/584)
 * Fixed profile selection in process methods. [ChemClipse#2033](https://github.com/eclipse-chemclipse/chemclipse/issues/2033)
