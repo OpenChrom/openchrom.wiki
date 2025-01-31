@@ -1,4 +1,14 @@
 # 1.5.0
+## 20250131
+* Added bookmarks for User Location in Data Explorer. [ChemClipse#2059](https://github.com/eclipse-chemclipse/chemclipse/issues/2059)
+* Fixed a crash in _Data Explorer File - Export - Chromatogram Export - PDF_. [ChemClipse#2064](https://github.com/eclipse-chemclipse/chemclipse/pull/2064)
+* Fixed a crash when importing reference chromatograms. [ChemClipse#2054](https://github.com/eclipse-chemclipse/chemclipse/pull/2054)
+* Default to latest version when saving `.ocb` and `.ocm` [ChemClipse#2060](https://github.com/eclipse-chemclipse/chemclipse/issues/2060)
+* Resort the _Peak/Scan List_ with _Area %_ and _Best Target_ up front. [ChemClipse#2049](https://github.com/eclipse-chemclipse/chemclipse/pull/2049) [ChemClipse#2058](https://github.com/eclipse-chemclipse/chemclipse/pull/2058)
+* Added a toolbar to the MALDI-TOF MS editor adding support for multiple mass spectra in one file. [ChemClipse#2053](https://github.com/eclipse-chemclipse/chemclipse/pull/2053) [ChemClipse#2056](https://github.com/eclipse-chemclipse/chemclipse/pull/2056)
+* Moved _Undo Selection_ on top of the right-click menu [SWTChart#436](https://github.com/eclipse/swtchart/issues/436)
+* Added _User Restriction_ to chart right-click to restrict zoom levels. [SWTChart#437](https://github.com/eclipse/swtchart/issues/437)
+
 ## 20250124
 * Added a 2D fluorescence spectroscopy data model. [ChemClipse#2045](https://github.com/eclipse-chemclipse/chemclipse/pull/2045) [ChemClipse#2047](https://github.com/eclipse-chemclipse/chemclipse/pull/2047)
 * Added a user configurable default directory for RI calibration files. [ChemClipse#2044](https://github.com/eclipse-chemclipse/chemclipse/issues/2044)
