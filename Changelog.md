@@ -1,4 +1,11 @@
 # 1.5.0
+## 20250207
+* Fixed NIPALS from crashing by replacing empty values in the input matrix with small random ones. [ChemClipse#2079](https://github.com/eclipse-chemclipse/chemclipse/pull/2079)
+* Fixed retention index marker in chromatogram not updating instantly. [ChemClipse#2078](https://github.com/eclipse-chemclipse/chemclipse/issues/2078)
+* Fixed a regression in centroid vs profile mass spectra display. [ChemClipse#2071](https://github.com/eclipse-chemclipse/chemclipse/pull/2071)
+* Fixed PCR data explorer showing non-PCR data files. [ChemClipse#2069](https://github.com/eclipse-chemclipse/chemclipse/pull/2069)
+* Added right-click in the PCA sample table to toggle 'use' for selected samples. [ChemClipse#2075](https://github.com/eclipse-chemclipse/chemclipse/pull/2075)
+
 ## 20250131
 * Added bookmarks for User Location in Data Explorer. [ChemClipse#2059](https://github.com/eclipse-chemclipse/chemclipse/issues/2059)
 * Fixed a crash in _Data Explorer File - Export - Chromatogram Export - PDF_. [ChemClipse#2064](https://github.com/eclipse-chemclipse/chemclipse/pull/2064)
