@@ -1,4 +1,10 @@
 # 1.5.0
+## 20250214
+* Fixed Target Transfer not choosing the nearest peak and losing matching information. [ChemClipse#2082](https://github.com/eclipse-chemclipse/chemclipse/pull/2082)
+* Fixed Peak Transfer losing matching information. [OpenChrom#602](https://github.com/OpenChrom/openchrom/pull/602)
+* Added perpendicular drop to automated Peak Transfer and added faster and tighter model peak generation. [OpenChrom#599](https://github.com/OpenChrom/openchrom/pull/599)
+* Added experimental support for BLAST search from DNA analyzer files. [ChemClipse#2081](https://github.com/eclipse-chemclipse/chemclipse/pull/2081)
+
 ## 20250207
 * Fixed NIPALS from crashing by replacing empty values in the input matrix with small random ones. [ChemClipse#2079](https://github.com/eclipse-chemclipse/chemclipse/pull/2079)
 * Fixed retention index marker in chromatogram not updating instantly. [ChemClipse#2078](https://github.com/eclipse-chemclipse/chemclipse/issues/2078)
