@@ -4,6 +4,7 @@
 * Added back the OpenChrom PDF report with vector graphics. [OpenChrom#605](https://github.com/OpenChrom/openchrom/pull/605)
 * Added PCA sample prediction. [ChemClipse#2090](https://github.com/eclipse-chemclipse/chemclipse/pull/2090)
 * Added support for different BLAST variants. [ChemClipse#2086](https://github.com/eclipse-chemclipse/chemclipse/pull/2086)
+* Added MALDI-TOF MS overlay to Data Analysis. [ChemClipse#2094](https://github.com/eclipse-chemclipse/chemclipse/pull/2094)
 * Fixed missing default processor icons for Peak/Scan Mass Spectrum and CSV Reports. [ChemClipse#2093](https://github.com/eclipse-chemclipse/chemclipse/pull/2093)
 * Fixed `.ocb` files overwriting the parsed chromatogram header column. [ChemClipse#2092](https://github.com/eclipse-chemclipse/chemclipse/issues/2092)
 * Fixed `.ocb` header column transfer sink and source chromatogram being flipped. [ChemClipse#2091](https://github.com/eclipse-chemclipse/chemclipse/issues/2091)
