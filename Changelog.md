@@ -1,4 +1,13 @@
 # 1.5.0
+## 20250221
+* Removed dynamic peak width and peak overfitting prevention for model peak transfer. [OpenChrom#607](https://github.com/OpenChrom/openchrom/pull/607) 
+* Added back the OpenChrom PDF report with vector graphics. [OpenChrom#605](https://github.com/OpenChrom/openchrom/pull/605)
+* Added PCA sample prediction. [ChemClipse#2090](https://github.com/eclipse-chemclipse/chemclipse/pull/2090)
+* Added support for different BLAST variants. [ChemClipse#2086](https://github.com/eclipse-chemclipse/chemclipse/pull/2086)
+* Fixed missing default processor icons for Peak/Scan Mass Spectrum and CSV Reports. [ChemClipse#2093](https://github.com/eclipse-chemclipse/chemclipse/pull/2093)
+* Fixed `.ocb` files overwriting the parsed chromatogram header column. [ChemClipse#2092](https://github.com/eclipse-chemclipse/chemclipse/issues/2092)
+* Fixed `.ocb` header column transfer sink and source chromatogram being flipped. [ChemClipse#2091](https://github.com/eclipse-chemclipse/chemclipse/issues/2091)
+
 ## 20250214
 * Fixed Target Transfer not choosing the nearest peak and losing matching information. [ChemClipse#2082](https://github.com/eclipse-chemclipse/chemclipse/pull/2082)
 * Fixed Peak Transfer losing matching information. [OpenChrom#602](https://github.com/OpenChrom/openchrom/pull/602)
