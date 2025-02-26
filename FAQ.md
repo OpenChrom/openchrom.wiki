@@ -31,21 +31,3 @@ If you are behind a proxy, you may need to configure it in OpenChrom:
 1. Select `HTTPS` in the List and click `Edit` button.
 
 Fill in the proxy server host and port number, including username and password if the proxy server requires it. Restart the application. If it still does not work, clear all entries except of `HTTPS`.
-
-### SSL Inspection
-If you see an error message like
-> Connection to https://converter.openchrom.net/p2.index failed on PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target.
-
-and you are using a security solution that does SSL inspection, either whitelist the domain `converter.openchrom.net` or if the root certificate of the firewall is located on the Microsoft Windows desktop machine then edit `openchrom.ini` adding
-
-```ini
--Djavax.net.ssl.trustStoreType=WINDOWS-ROOT
-```
-after `-vmargs` with a new line so it looks like this
-
-```ini
--vmargs
--Djavax.net.ssl.trustStoreType=WINDOWS-ROOT
-```
-
-and restart the application.
