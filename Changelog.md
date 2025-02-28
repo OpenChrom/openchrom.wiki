@@ -1,4 +1,15 @@
 # 1.5.0
+## 20250228
+* Added settings dialogs to MALDI-TOF MS filters. [ChemClipse#2111](https://github.com/eclipse-chemclipse/chemclipse/pull/2111)
+* Added support for MALDI-TOF MS plate ID and spot location. [ChemClipse#2108](https://github.com/eclipse-chemclipse/chemclipse/pull/2108)
+* Added a first derivative peak detector for HPLC-Raman. [ChemClipse#2107](https://github.com/eclipse-chemclipse/chemclipse/issues/2107)
+* Added a JCAMP-DX import converter for NMR spectra. [ChemClipse#2099](https://github.com/eclipse-chemclipse/chemclipse/pull/2099)
+* Added an icon for XML-based formats in PCR. [ChemClipse#2095](https://github.com/eclipse-chemclipse/chemclipse/pull/2095)
+* Added icons to the MALDI-TOF MS right-click menu. [ChemClipse#2106](https://github.com/eclipse-chemclipse/chemclipse/pull/2106)
+* Fixed time ranges only being settable by clicking the left edge first. [ChemClipse#2110](https://github.com/eclipse-chemclipse/chemclipse/issues/2110)
+* Fixed duplicate GC-FID and HPLC-DAD peaks not being selectable in Peak/Scan list. [ChemClipse#2104](https://github.com/eclipse-chemclipse/chemclipse/pull/2104)
+* Fixed sorting by signal-to-noise in peak/scan list. [ChemClipse#2098](https://github.com/eclipse-chemclipse/chemclipse/pull/2098)
+
 ## 20250221
 * Removed dynamic peak width and peak overfitting prevention for model peak transfer. [OpenChrom#607](https://github.com/OpenChrom/openchrom/pull/607) 
 * Added back the OpenChrom PDF report with vector graphics. [OpenChrom#605](https://github.com/OpenChrom/openchrom/pull/605)
