@@ -1,3 +1,10 @@
+# 1.5.2
+* Fixed infinite peak transfer producing ghost peaks. [OpenChrom#613](https://github.com/OpenChrom/openchrom/pull/613)
+* Fixed peak detection selection line not vanishing. [OpenChrom#142](https://github.com/OpenChrom/openchrom/issues/142), [ChemClipse#2132](https://github.com/eclipse-chemclipse/chemclipse/issues/2132)
+* Added dynamic memory management. [ChemClipse#2137](https://github.com/eclipse-chemclipse/chemclipse/pull/2137)
+* Added a unified column selection combo box. [ChemClipse#2134](https://github.com/eclipse-chemclipse/chemclipse/issues/2134)
+* Added literature citations to chromatogram identifier. [ChemClipse#2131](https://github.com/eclipse-chemclipse/chemclipse/pull/2131), [OpenChrom#611](https://github.com/OpenChrom/openchrom/pull/611)
+
 # 1.5.1
 * Fixed missing localization labels. [ChemClipse#2123](https://github.com/eclipse-chemclipse/chemclipse/pull/2123)
 * Added a settings dialog to MALDI identifiers. [ChemClipse#2121](https://github.com/eclipse-chemclipse/chemclipse/pull/2121)
