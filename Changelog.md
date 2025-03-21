@@ -1,3 +1,9 @@
+# 1.5.3
+* Added a read-only HPLC-FLD data model. [ChemClipse#2139](https://github.com/eclipse-chemclipse/chemclipse/pull/2139)
+* Added a Water Empower HPLC-FLD converter. [OpenChrom#616](https://github.com/OpenChrom/openchrom/pull/616)
+* Fixed umlaut problems in RTF parsing. [ChemClipse#2140](https://github.com/eclipse-chemclipse/chemclipse/issues/2140)
+* Fixed unsuitable MALDI-TOF MS filters appearing for profile/centroid spectra. [ChemClipse#2125](https://github.com/eclipse-chemclipse/chemclipse/pull/2125) 
+
 # 1.5.2
 * Fixed infinite peak transfer producing ghost peaks. [OpenChrom#613](https://github.com/OpenChrom/openchrom/pull/613)
 * Fixed peak detection selection line not vanishing. [OpenChrom#142](https://github.com/OpenChrom/openchrom/issues/142), [ChemClipse#2132](https://github.com/eclipse-chemclipse/chemclipse/issues/2132)
