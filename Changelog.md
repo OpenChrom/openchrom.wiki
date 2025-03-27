@@ -1,3 +1,10 @@
+# 1.5.4
+* Added an identified scan whenever a peak transfer is not possible. [OpenChrom#619](https://github.com/OpenChrom/openchrom/pull/619)
+* Added an Isotope Distribution Calculator. [OpenChrom#618](https://github.com/OpenChrom/openchrom/pull/618)
+* Added support for samples with two different classifications for OPLS. [ChemClipse#2148](https://github.com/eclipse-chemclipse/chemclipse/pull/2148) [ChemClipse#2147](https://github.com/eclipse-chemclipse/chemclipse/pull/2147)
+* Fixed RI calculator embedded not focussing the table in a hotkey aware manner. [ChemClipse#2143](https://github.com/eclipse-chemclipse/chemclipse/pull/2143)
+* Fixed key :keyboard: bindings not persisting when closing chromatogram editors. [ChemClipse#2142](https://github.com/eclipse-chemclipse/chemclipse/pull/2142)
+
 # 1.5.3
 * Added a read-only HPLC-FLD data model. [ChemClipse#2139](https://github.com/eclipse-chemclipse/chemclipse/pull/2139)
 * Added a Water Empower HPLC-FLD converter. [OpenChrom#616](https://github.com/OpenChrom/openchrom/pull/616)
