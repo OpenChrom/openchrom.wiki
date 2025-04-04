@@ -1,3 +1,8 @@
+# 1.5.5
+* Added custom layouts to chart PDF export. [OpenChrom#620](https://github.com/OpenChrom/openchrom/issues/620), [SWTChart#451](https://github.com/eclipse/swtchart/issues/451)
+* Fixed invisible pages in RI wizard. [ChemClipse#2149](https://github.com/eclipse-chemclipse/chemclipse/issues/2149)
+* Fixed missing circles in PDF export. [SWTChart#449](https://github.com/eclipse/swtchart/issues/449),  [SWTChart#450](https://github.com/eclipse/swtchart/pull/450)
+
 # 1.5.4
 * Added an identified scan whenever a peak transfer is not possible. [OpenChrom#619](https://github.com/OpenChrom/openchrom/pull/619)
 * Added an Isotope Distribution Calculator. [OpenChrom#618](https://github.com/OpenChrom/openchrom/pull/618)
