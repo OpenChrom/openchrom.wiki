@@ -1,4 +1,22 @@
-# 1.5.5
+# 1.5.6
+* Added a report settings to open template report after generation. [OpenChrom#624](https://github.com/OpenChrom/openchrom/issues/624)
+* Added a report setting to open calibration files after generation. [ChemClipse#2159](https://github.com/eclipse-chemclipse/chemclipse/issues/2159)
+* Added a scale in % for PDF/SVG/EPS chart exports. [OpenChrom#621](https://github.com/OpenChrom/openchrom/issues/621)
+* Fixed breakages with empty named traces. [ChemClipse#2162](https://github.com/eclipse-chemclipse/chemclipse/issues/2162)
+* Removed support for the internal MassBank text format. [ChemClipse#2163](https://github.com/eclipse-chemclipse/chemclipse/pull/2163)
+* Added InChI fields to the `.msp` import and display reference IDs from MassBank. [ChemClipse#2160](https://github.com/eclipse-chemclipse/chemclipse/pull/2160)
+* Added a right-click context menu on the Scan Chart copy to clipboard button. [ChemClipse#2161](https://github.com/eclipse-chemclipse/chemclipse/issues/2161)
+* Added a button to subtract library mass spectra selected peaks. [ChemClipse#2157](https://github.com/eclipse-chemclipse/chemclipse/pull/2157)
+* Added support for filtering long PCA formats by other longs formats. [ChemClipse#2158](https://github.com/eclipse-chemclipse/chemclipse/pull/2158)
+* Added support for m/z traces for time ranges. [ChemClipse#2156](https://github.com/eclipse-chemclipse/chemclipse/issues/2156)
+* Fixed already detected peaks not getting sorted by retention time using the retention index wizard. [ChemClipse#2155](https://github.com/eclipse-chemclipse/chemclipse/pull/2155)
+* Added a Scan Density Filter that allows modify chromatogram to a fixed scans per second. [ChemClipse#2154](https://github.com/eclipse-chemclipse/chemclipse/issues/2154)
+* Added a :red_square: duplicate targets highlighter to the Peak/Scan list. [ChemClipse#2153](https://github.com/eclipse-chemclipse/chemclipse/pull/2153)
+* Removed the Sample Quant report wizard. [ChemClipse#2152](https://github.com/eclipse-chemclipse/chemclipse/issues/2152)
+* Fixed settings with file dialog not being appliable via keyboard <kbd>⏎</kbd>. [ChemClipse#2150](https://github.com/eclipse-chemclipse/chemclipse/pull/2150)
+* Fixed empty pages in RI calibration wizard. [ChemClipse#2149](https://github.com/eclipse-chemclipse/chemclipse/issues/2149)
+
+# 1.5.5 :dragon: 
 * Added custom layouts to chart PDF export. [OpenChrom#620](https://github.com/OpenChrom/openchrom/issues/620), [SWTChart#451](https://github.com/eclipse/swtchart/issues/451)
 * Fixed invisible pages in RI wizard. [ChemClipse#2149](https://github.com/eclipse-chemclipse/chemclipse/issues/2149)
 * Fixed missing circles in PDF export. [SWTChart#449](https://github.com/eclipse/swtchart/issues/449),  [SWTChart#450](https://github.com/eclipse/swtchart/pull/450)
