@@ -14,9 +14,6 @@ Give it a try! We are improving data reading and adding support for new file for
 + macOS
 + Linux
 
-## Why does the ZIP extraction fail on Windows?
-You get the `File Path too Long` error on Microsoft Windows because there is a [maximum file path limitation](https://learn.microsoft.com/windows/win32/fileio/maximum-file-path-limitation). Try to extract to a more shallow directory or use another program for unzipping, for example, [7-Zip](https://www.7-zip.org/). The [OpenChrom Chocolatey package](https://community.chocolatey.org/packages/openchrom) contains a workaround and is not affected. The limitation is also avoided when using the `.exe` installer.
-
 ## Why is the startup slow on Microsoft Windows?
 
 Windows Defender significantly slows down OpenChrom startup. The [problem has been reported to Microsoft](https://github.com/microsoft/java-wdb/issues/9) already. Until it is addressed, [add an exclusion to Windows Security](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26) to the OpenChrom root directory.
