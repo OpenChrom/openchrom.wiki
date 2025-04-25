@@ -1,3 +1,7 @@
+# 1.5.7
+* Added multi-core support to `.msl`/`.msp` reader. [ChemClipse#2165](https://github.com/eclipse-chemclipse/chemclipse/pull/2165)
+* Added update site for Agilent OpenLab HPLC-DAD import converters. [OpenChrom#592](https://github.com/OpenChrom/openchrom/issues/592)
+
 # 1.5.6
 * Added a report settings to open template report after generation. [OpenChrom#624](https://github.com/OpenChrom/openchrom/issues/624)
 * Added a report setting to open calibration files after generation. [ChemClipse#2159](https://github.com/eclipse-chemclipse/chemclipse/issues/2159)
