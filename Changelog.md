@@ -1,3 +1,12 @@
+# 1.5.8
+* Update to EPLv2 [ChemClipse#2136](https://github.com/eclipse-chemclipse/chemclipse/pull/2136), [OpenChrom#628](https://github.com/OpenChrom/openchrom/issues/628)
+* Fix Peak/Scan list not clearing when deleting peaks [ChemClipse#2172](https://github.com/eclipse-chemclipse/chemclipse/pull/2172)
+* Handle Rich Text Editor / Text uniquely [ChemClipse#2170](https://github.com/eclipse-chemclipse/chemclipse/pull/2170)
+* Fix inconsistent duplicated target highlighter in Peak/Scan list [ChemClipse#2169](https://github.com/eclipse-chemclipse/chemclipse/pull/2169)
+* Read the mzML spectrum ID [ChemClipse#2168](https://github.com/eclipse-chemclipse/chemclipse/pull/2168)
+* Fix HTML color rgba function [ChemClipse#2167](https://github.com/eclipse-chemclipse/chemclipse/pull/2167)
+* Forward processing infos [ChemClipse#2166](https://github.com/eclipse-chemclipse/chemclipse/pull/2166)
+
 # 1.5.7
 * Added multi-core support to `.msl`/`.msp` reader. [ChemClipse#2165](https://github.com/eclipse-chemclipse/chemclipse/pull/2165)
 * Added update site for Agilent OpenLab HPLC-DAD import converters. [OpenChrom#592](https://github.com/OpenChrom/openchrom/issues/592)
