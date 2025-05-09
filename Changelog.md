@@ -1,11 +1,17 @@
+# 1.5.9
+* Fixed decimal places in Scan Chart for nominal masses. [ChemClipse#2178](https://github.com/eclipse-chemclipse/chemclipse/pull/2178)
+* Fixed switching columns not setting chromatogram as changed. [ChemClipse#2179](https://github.com/eclipse-chemclipse/chemclipse/issues/2179) [ChemClipse#2182](https://github.com/eclipse-chemclipse/chemclipse/pull/2182)
+* Fixed noise getting calculated too often, causing performance problems. [ChemClipse#2177](https://github.com/eclipse-chemclipse/chemclipse/issues/2177) [ChemClipse#2189](https://github.com/eclipse-chemclipse/chemclipse/pull/2189)
+* Fixed a crash when calculating S/N. [ChemClipse#2176](https://github.com/eclipse-chemclipse/chemclipse/issues/2176)
+
 # 1.5.8
-* Update to EPLv2 [ChemClipse#2136](https://github.com/eclipse-chemclipse/chemclipse/pull/2136), [OpenChrom#628](https://github.com/OpenChrom/openchrom/issues/628)
-* Fix Peak/Scan list not clearing when deleting peaks [ChemClipse#2172](https://github.com/eclipse-chemclipse/chemclipse/pull/2172)
+* Updated to EPLv2. [ChemClipse#2136](https://github.com/eclipse-chemclipse/chemclipse/pull/2136), [OpenChrom#628](https://github.com/OpenChrom/openchrom/issues/628)
+* Fixed Peak/Scan list not clearing when deleting peaks. [ChemClipse#2172](https://github.com/eclipse-chemclipse/chemclipse/pull/2172)
 * Handle Rich Text Editor / Text uniquely [ChemClipse#2170](https://github.com/eclipse-chemclipse/chemclipse/pull/2170)
-* Fix inconsistent duplicated target highlighter in Peak/Scan list [ChemClipse#2169](https://github.com/eclipse-chemclipse/chemclipse/pull/2169)
-* Read the mzML spectrum ID [ChemClipse#2168](https://github.com/eclipse-chemclipse/chemclipse/pull/2168)
-* Fix HTML color rgba function [ChemClipse#2167](https://github.com/eclipse-chemclipse/chemclipse/pull/2167)
-* Forward processing infos [ChemClipse#2166](https://github.com/eclipse-chemclipse/chemclipse/pull/2166)
+* Fixed inconsistent duplicated target highlighter in Peak/Scan list. [ChemClipse#2169](https://github.com/eclipse-chemclipse/chemclipse/pull/2169)
+* Read the mzML spectrum ID. [ChemClipse#2168](https://github.com/eclipse-chemclipse/chemclipse/pull/2168)
+* Fixed HTML color rgba function. [ChemClipse#2167](https://github.com/eclipse-chemclipse/chemclipse/pull/2167)
+* Forward processing infos. [ChemClipse#2166](https://github.com/eclipse-chemclipse/chemclipse/pull/2166)
 
 # 1.5.7
 * Added multi-core support to `.msl`/`.msp` reader. [ChemClipse#2165](https://github.com/eclipse-chemclipse/chemclipse/pull/2165)
