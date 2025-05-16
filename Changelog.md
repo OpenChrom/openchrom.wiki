@@ -1,3 +1,13 @@
+# 1.5.10
+* Added experimental support for the RDX3 `.RData` format. [OpenChrom#633](https://github.com/OpenChrom/openchrom/issues/633)
+* Added updated labels to differentiate OPLS from PCA variants [ChemClipse#2203](https://github.com/eclipse-chemclipse/chemclipse/pull/2203)
+* Added a message when the sample exists in database file. [ChemClipse#2202](https://github.com/eclipse-chemclipse/chemclipse/pull/2202)
+* Added a right-click function to PCA apply selection to classification column. [ChemClipse#2201](https://github.com/eclipse-chemclipse/chemclipse/pull/2201)
+* Added cross-validation to PCA data collection. [ChemClipse#2193](https://github.com/eclipse-chemclipse/chemclipse/pull/2193)
+* Fixed PCA score plot from un-zooming on sample highlight. [ChemClipse#2200](https://github.com/eclipse-chemclipse/chemclipse/pull/2200)
+* Fixed sorting in PCA sample table. [ChemClipse#2199](https://github.com/eclipse-chemclipse/chemclipse/pull/2199)
+* Fixed press, ss and q2 not being calculated for OPLS. [ChemClipse#2198](https://github.com/eclipse-chemclipse/chemclipse/pull/2198)
+
 # 1.5.9
 * Fixed decimal places in Scan Chart for nominal masses. [ChemClipse#2178](https://github.com/eclipse-chemclipse/chemclipse/pull/2178)
 * Fixed switching columns not setting chromatogram as changed. [ChemClipse#2179](https://github.com/eclipse-chemclipse/chemclipse/issues/2179) [ChemClipse#2182](https://github.com/eclipse-chemclipse/chemclipse/pull/2182)
