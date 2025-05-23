@@ -1,3 +1,10 @@
+# 1.5.11
+* Added PCA filter distribution. [ChemClipse#2216](https://github.com/eclipse-chemclipse/chemclipse/pull/2216/), [ChemClipse#2220](https://github.com/eclipse-chemclipse/chemclipse/pull/2220/), [ChemClipse#2222](https://github.com/eclipse-chemclipse/chemclipse/pull/2222/)
+* Fixed signal-to-noise (s/m) not be automatically calculated for chromatograms. [ChemClipse#2208](https://github.com/eclipse-chemclipse/chemclipse/issues/2208)
+* Fixed PCA quick start tiles imbalance. [ChemClipse#2219](https://github.com/eclipse-chemclipse/chemclipse/pull/2219)
+* Fixed :camera: screenshot staying all white on Linux with KDE on Wayland. [ChemClipse#1994](https://github.com/eclipse-chemclipse/chemclipse/issues/1994)
+* Fixed settings inside dropdown boxes not getting properly reset. [ChemClipse#2213](https://github.com/eclipse-chemclipse/chemclipse/issues/2213)
+
 # 1.5.10
 * Added experimental support for the RDX3 `.RData` format. [OpenChrom#633](https://github.com/OpenChrom/openchrom/issues/633)
 * Added updated labels to differentiate OPLS from PCA variants [ChemClipse#2203](https://github.com/eclipse-chemclipse/chemclipse/pull/2203)
