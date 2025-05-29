@@ -1,3 +1,15 @@
+# 1.5.12
+* Easier plug-in installation [OpenChrom#645](https://github.com/OpenChrom/openchrom/issues/645)
+* Update NetCDF to version 5.8 [OpenChrom#635](https://github.com/OpenChrom/openchrom/issues/635)
+* Rich Text Editor - handle SWTException [ChemClipse#2233](https://github.com/eclipse-chemclipse/chemclipse/pull/2233)
+* PCA, cross-validation by default off [ChemClipse#2232](https://github.com/eclipse-chemclipse/chemclipse/pull/2232)
+* PCA, separate cross-validation from processor [ChemClipse#2231](https://github.com/eclipse-chemclipse/chemclipse/pull/2231)
+* Fix chromatogram not being marked as dirty* when a reference chromatogram is added [ChemClipse#2230](https://github.com/eclipse-chemclipse/chemclipse/pull/2230)
+* pca, include cv into results [ChemClipse#2229](https://github.com/eclipse-chemclipse/chemclipse/pull/2229)
+* PCA, opls cross validation calc, all components [ChemClipse#2225](https://github.com/eclipse-chemclipse/chemclipse/pull/2225)
+* Add Icons - intensity range / optimize pattern [ChemClipse#2224](https://github.com/eclipse-chemclipse/chemclipse/pull/2224)
+* Migrate to Java 21 [SWTChart#464](https://github.com/eclipse/swtchart/issues/464)
+
 # 1.5.11
 * Added PCA filter distribution. [ChemClipse#2216](https://github.com/eclipse-chemclipse/chemclipse/pull/2216/), [ChemClipse#2220](https://github.com/eclipse-chemclipse/chemclipse/pull/2220/), [ChemClipse#2222](https://github.com/eclipse-chemclipse/chemclipse/pull/2222/)
 * Fixed signal-to-noise (s/n) not be automatically calculated for chromatograms. [ChemClipse#2208](https://github.com/eclipse-chemclipse/chemclipse/issues/2208)
