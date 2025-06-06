@@ -1,3 +1,8 @@
+# 1.5.13
+* Fixed Peak Review behavior with split peaks sharing the same CAS registry number. [OpenChrom#648](https://github.com/OpenChrom/openchrom/pull/648)
+* Fixed TIC color in conjunction with other chromatogram overlays. [ChemClipse#2238](https://github.com/eclipse-chemclipse/chemclipse/pull/2238)
+* Fixed editing for long sample name in PCA perspective. [ChemClipse#2235](https://github.com/eclipse-chemclipse/chemclipse/pull/2235)
+
 # 1.5.12
 * Easier plug-in installation [OpenChrom#645](https://github.com/OpenChrom/openchrom/issues/645)
 * Update NetCDF to version 5.8 [OpenChrom#635](https://github.com/OpenChrom/openchrom/issues/635)
