@@ -1,3 +1,13 @@
+# 1.5.14
+* Fixed a crash in PCA evaluation. [ChemClipse#2270](https://github.com/eclipse-chemclipse/chemclipse/pull/2270)
+* Fixed TIC using the same color when displayed in conjunction with other overlays. [ChemClipse#2238](https://github.com/eclipse-chemclipse/chemclipse/pull/2238)
+* Fixed selection filter in PCA feature list. [ChemClipse#2266](https://github.com/eclipse-chemclipse/chemclipse/pull/2266)
+* Fixed a crash when the targets tab is not initialized. [ChemClipse#2240](https://github.com/eclipse-chemclipse/chemclipse/pull/2240)
+* Fixed startup performance problems. [ChemClipse#2268](https://github.com/eclipse-chemclipse/chemclipse/pull/2268), [ChemClipse#2262](https://github.com/eclipse-chemclipse/chemclipse/pull/2262), [ChemClipse#2264](https://github.com/eclipse-chemclipse/chemclipse/pull/2264)
+* Added PCA cross-validation option. [ChemClipse#2269](https://github.com/eclipse-chemclipse/chemclipse/pull/2269)
+* Added a button to filter selected features in PCA perspective. [ChemClipse#2248](https://github.com/eclipse-chemclipse/chemclipse/pull/2248)
+* Added various small performance improvements. [ChemClipse#2244](https://github.com/eclipse-chemclipse/chemclipse/pull/2244)
+
 # 1.5.13
 * Fixed Peak Review behavior with split peaks sharing the same CAS registry number. [OpenChrom#648](https://github.com/OpenChrom/openchrom/pull/648)
 * Fixed TIC color in conjunction with other chromatogram overlays. [ChemClipse#2238](https://github.com/eclipse-chemclipse/chemclipse/pull/2238)
