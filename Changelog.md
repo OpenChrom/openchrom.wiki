@@ -1,3 +1,6 @@
+# 1.5.15
+* PCA, add cross validation in UI [ChemClipse#2271](https://github.com/eclipse-chemclipse/chemclipse/pull/2271)
+
 # 1.5.14
 * Fixed a crash in PCA evaluation. [ChemClipse#2270](https://github.com/eclipse-chemclipse/chemclipse/pull/2270)
 * Fixed TIC using the same color when displayed in conjunction with other overlays. [ChemClipse#2238](https://github.com/eclipse-chemclipse/chemclipse/pull/2238)
