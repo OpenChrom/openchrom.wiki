@@ -1,3 +1,12 @@
+# 1.5.16
+* Removed support for embedding LibreOffice/OpenOffice. [ChemClipse#2286](https://github.com/eclipse-chemclipse/chemclipse/pull/2286/)
+* Fixed startup performance problems. [ChemClipse#2280](https://github.com/eclipse-chemclipse/chemclipse/pull/2280), [ChemClipse#2284](https://github.com/eclipse-chemclipse/chemclipse/pull/2284)
+* Fixed baseline not disappearing after releasing <kbd>CTRL</kbd> too early in Peak Detector UI. [OpenChrom#653](https://github.com/OpenChrom/openchrom/issues/653)
+* Added support for left-to-right baseline detection in Peak Detector UI. [OpenChrom#654](https://github.com/OpenChrom/openchrom/issues/654)
+* Added a new online molecular formula display option based on CACTUS. [ChemClipse#2279](https://github.com/eclipse-chemclipse/chemclipse/pull/2279)
+* Added an option to delete targets by level as in best hit, second-best hit etc. [ChemClipse#2275](https://github.com/eclipse-chemclipse/chemclipse/pull/2275)
+* Added more decimal places for high-resolution tandem MS in Scan Table. [ChemClipse#2273](https://github.com/eclipse-chemclipse/chemclipse/pull/2273)
+
 # 1.5.15
 * PCA, add cross validation in UI [ChemClipse#2271](https://github.com/eclipse-chemclipse/chemclipse/pull/2271)
 
