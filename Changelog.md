@@ -1,3 +1,14 @@
+# 1.5.17
+* Added an icon to the installer UI search field. [OpenChrom#667](https://github.com/OpenChrom/openchrom/pull/667)
+* Added a switch for peak type in Template Review UI. [OpenChrom#665](https://github.com/OpenChrom/openchrom/issues/665)
+* Added an option to append identification results of an optimized scan to be added to a selected peak. [ChemClipse#2296](https://github.com/eclipse-chemclipse/chemclipse/issues/2296)
+* Fixed graphical glitches in installer UI. [OpenChrom#666](https://github.com/OpenChrom/openchrom/pull/666) [OpenChrom#669](https://github.com/OpenChrom/openchrom/pull/669) [OpenChrom#664](https://github.com/OpenChrom/openchrom/pull/664)
+* Fixed performance problems in the installer UI. [OpenChrom#668](https://github.com/OpenChrom/openchrom/pull/668) [OpenChrom#663](https://github.com/OpenChrom/openchrom/pull/663)
+* Fixed a typo in German localization. [SWTChart#476](https://github.com/eclipse-swtchart/swtchart/issues/476)
+* Fixed `.ocb` scan interval calculation. [ChemClipse#2288](https://github.com/eclipse-chemclipse/chemclipse/issues/2288) [ChemClipse#2289](https://github.com/eclipse-chemclipse/chemclipse/pull/2289) [ChemClipse#2291](https://github.com/eclipse-chemclipse/chemclipse/pull/2291)
+* Fixed scan density filter interpolating incorrectly. [ChemClipse#2290](https://github.com/eclipse-chemclipse/chemclipse/issues/2290)
+* Fixed a crash when exporting into Excel sheets. [ChemClipse#2302](https://github.com/eclipse-chemclipse/chemclipse/pull/2302)
+
 # 1.5.16
 * Removed support for embedding LibreOffice/OpenOffice. [ChemClipse#2286](https://github.com/eclipse-chemclipse/chemclipse/pull/2286/)
 * Fixed startup performance problems. [ChemClipse#2280](https://github.com/eclipse-chemclipse/chemclipse/pull/2280), [ChemClipse#2284](https://github.com/eclipse-chemclipse/chemclipse/pull/2284)
