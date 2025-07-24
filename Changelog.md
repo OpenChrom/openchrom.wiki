@@ -1,3 +1,16 @@
+# 1.5.19
+* Template Peak Detector - add check and auto adjust [OpenChrom#677](https://github.com/OpenChrom/openchrom/pull/677)
+* Remove runtime requirement on org.osgi.service.component.annotations [OpenChrom#676](https://github.com/OpenChrom/openchrom/pull/676)
+* Detector & Review UI - enabled CB peak detector option [OpenChrom#675](https://github.com/OpenChrom/openchrom/pull/675)
+* PCA, allow group names as column labels in feature table [ChemClipse#2327](https://github.com/eclipse-chemclipse/chemclipse/pull/2327)
+* Scan Range Delete Filter [ChemClipse#2326](https://github.com/eclipse-chemclipse/chemclipse/pull/2326)
+* Peak Range Delete Filter [ChemClipse#2325](https://github.com/eclipse-chemclipse/chemclipse/pull/2325)
+* PCA, fix update highlighted features in feature table [ChemClipse#2324](https://github.com/eclipse-chemclipse/chemclipse/pull/2324)
+* PCA, force data reload when switching between multiple PCA Editors [ChemClipse#2323](https://github.com/eclipse-chemclipse/chemclipse/pull/2323)
+* AbstractUpdater, reset initialUpdate on unloadData() [ChemClipse#2322](https://github.com/eclipse-chemclipse/chemclipse/pull/2322)
+* PCA, refactor event handling [ChemClipse#2321](https://github.com/eclipse-chemclipse/chemclipse/pull/2321)
+* PCA, descriptive statistics for features [ChemClipse#2320](https://github.com/eclipse-chemclipse/chemclipse/pull/2320)
+
 # 1.5.18
 * Detector & Review UI - enabled CB peak detector option [OpenChrom#674](https://github.com/OpenChrom/openchrom/pull/674)
 * AMDIS - fix setting 'Adjacent Peak Subtraction' [OpenChrom#672](https://github.com/OpenChrom/openchrom/pull/672)
