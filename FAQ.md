@@ -16,12 +16,9 @@ Give it a try! We are improving data reading and adding support for new file for
 
 ## Why is the startup slow on Microsoft Windows?
 
-Windows Defender, Datto Antivirus or other antivirus software significantly slows down OpenChrom startup. The [problem has been reported to Microsoft](https://github.com/microsoft/java-wdb/issues/9) already. Until it is addressed, [add an exclusion to Windows Security](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26) to the OpenChrom root directory.
+Windows Defender significantly slows down OpenChrom startup. The [problem has been reported to Microsoft](https://github.com/microsoft/java-wdb/issues/9) already. Until it is addressed, [add an exclusion to Windows Security](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26) to the OpenChrom root directory.
 
-Checklist:
-* Windows Defender
-* Datto Antivirus
-* Other Antivirus Software
+Datto Antivirus was also confirmed to dramatically increase loading times. Try add [file exclusions](https://edr.datto.com/help/Content/1-start/av/working-with-exclusions-in-Datto-AV.htm) for OpenChrom.
 
 ## Why does the converter download fail?
 ### Proxy
