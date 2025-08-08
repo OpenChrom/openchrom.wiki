@@ -1,3 +1,9 @@
+# 1.5.20
+* Fixed Asset Installer staying disabled. [ChemClipse#2331](https://github.com/eclipse-chemclipse/chemclipse/pull/2331)
+* Fixed twitchy :question: help buttons. [ChemClipse#2334](https://github.com/eclipse-chemclipse/chemclipse/pull/2334)
+* Fixed settings dialog with file selection not being finishable with <kbd>⏎</kbd>. [ChemClipse#2336](https://github.com/eclipse-chemclipse/chemclipse/pull/2336)
+* Fixed deselected samples showing up in PCA feature table. [ChemClipse#2328](https://github.com/eclipse-chemclipse/chemclipse/pull/2328)
+
 # 1.5.19
 * Template Peak Detector - add check and auto adjust [OpenChrom#677](https://github.com/OpenChrom/openchrom/pull/677)
 * Remove runtime requirement on org.osgi.service.component.annotations [OpenChrom#676](https://github.com/OpenChrom/openchrom/pull/676)
