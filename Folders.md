@@ -23,6 +23,8 @@
 * Mac OS X: `$HOME/OpenChrom/1.5.x`
 * Linux `$HOME/OpenChrom/1.5.x`
 
-This folder contains the workspace which is available in the project explorer.
+This folder contains the workspace, which is available in the project explorer.
 
 Settings are stored in the `OpenChrom/1.5.x/.metadata/.plugins/org.eclipse.core.runtime/.settings/*.prefs` folder.
+
+Error logs can be found in the `OpenChrom/1.5.x/.metadata/.log` file.
