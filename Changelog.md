@@ -1,3 +1,15 @@
+# 1.5.21
+* Updated Retention Time Matcher Filter [ChemClipse#2366](https://github.com/eclipse-chemclipse/chemclipse/pull/2366)
+  * `Match Partly` option for previous behavior.
+  * Added `Separation Column (Fallback)` when there is no match.
+  * Added `Retention Index Option`: Auto (Best Match), Min/Max, Mean/Median.
+  * Added `Delete Unrelated Indices` to clear non-matches from the list.
+* Fixed `Scan Subtraction` showing mass spectra from previous sessions. [ChemClipse#2364](https://github.com/eclipse-chemclipse/chemclipse/pull/2364)
+* Fixed a crash when saving mzML in case the importing converter did not set the input file. [ChemClipse#2362](https://github.com/eclipse-chemclipse/chemclipse/pull/2362)
+* Fixed the same potential crash in AnIML converter. [OpenChrom#683](https://github.com/OpenChrom/openchrom/pull/683)
+* Added database reference ID and RI to `Peaks Identifications Report` [ChemClipse#2335 ](https://github.com/eclipse-chemclipse/chemclipse/pull/2335)
+* Fixed a selection mix-up when highlighting variables in PCA. [ChemClipse#2360](https://github.com/eclipse-chemclipse/chemclipse/pull/2360)
+
 # 1.5.20
 * Fixed Asset Installer staying disabled. [ChemClipse#2331](https://github.com/eclipse-chemclipse/chemclipse/pull/2331)
 * Fixed twitchy :question: help buttons. [ChemClipse#2334](https://github.com/eclipse-chemclipse/chemclipse/pull/2334)
