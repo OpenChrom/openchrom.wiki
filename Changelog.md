@@ -1,3 +1,11 @@
+# 1.5.22
+* Added queued nucleotide BLAST back as a chromatogram identifier. [OpenChrom#685](https://github.com/OpenChrom/openchrom/pull/685) [ChemClipse#685](https://github.com/OpenChrom/openchrom/pull/685)
+* Added retention time markers by default in chromatogram editor. [ChemClipse#2380](https://github.com/eclipse-chemclipse/chemclipse/issues/2380)
+* Added a filter to clear the calculated target penalties based on RI. [ChemClipse#2382](https://github.com/eclipse-chemclipse/chemclipse/issues/2382)
+* Fixed a crash in mzML when the source file is not available. [ChemClipse#2371](https://github.com/eclipse-chemclipse/chemclipse/pull/2371)
+* Fixed chromatogram CSV report ignoring some placeholders. [ChemClipse#2383](https://github.com/eclipse-chemclipse/chemclipse/issues/2383)
+* Fixed chromatogram not be shown as changed when peaks were deleted in the Peak List. [ChemClipse#2385](https://github.com/eclipse-chemclipse/chemclipse/pull/2385)
+
 # 1.5.21
 * Updated Retention Time Matcher Filter [ChemClipse#2366](https://github.com/eclipse-chemclipse/chemclipse/pull/2366)
   * `Match Partly` option for previous behavior.
