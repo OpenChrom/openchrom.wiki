@@ -1,3 +1,17 @@
+# 1.5.23
+This release now matches the open-source code base. All proprietary add-ons are included via in-app downloads.
+* Added Java runtime provided by Eclipse JustJ, replacing our distribution. [OpenChrom#694](https://github.com/OpenChrom/openchrom/pull/694)
+* Added NIST MS SEARCH .db converter as a download. [OpenChrom#693](https://github.com/OpenChrom/openchrom/pull/693)
+  * This is required for `Scan Comparison` when using the legacy `NIST (external)` peak identificator. 
+* Added an experimental fix for Windows certificate store problems. [OpenChrom#692](https://github.com/OpenChrom/openchrom/pull/692)
+* Added target transfer by retention index. [ChemClipse#2402](https://github.com/eclipse-chemclipse/chemclipse/issues/2402)
+* Added an error message when the chromatogram import fails during batch process. [ChemClipse#2390](https://github.com/eclipse-chemclipse/chemclipse/pull/2390)
+* Fixed Wikidata and BLAST web queries not setting user agents. [ChemClipse#2393](https://github.com/eclipse-chemclipse/chemclipse/pull/2393)
+* Fixed startup performance. [ChemClipse#2397](https://github.com/eclipse-chemclipse/chemclipse/pull/2397), [ChemClipse#2398](https://github.com/eclipse-chemclipse/chemclipse/pull/2398), [ChemClipse#2388](https://github.com/eclipse-chemclipse/chemclipse/pull/2388)
+* Fixed a crash when reading mzXML MS/MS chromatograms without collision energy. [ChemClipse#2395](https://github.com/eclipse-chemclipse/chemclipse/pull/2395)
+* Fixed a small resource leak in the PCA perspective. [ChemClipse#2396](https://github.com/eclipse-chemclipse/chemclipse/pull/2396)
+* Fixed a performance regression during startup. [OpenChrom#698](https://github.com/OpenChrom/openchrom/pull/698)
+
 # 1.5.22
 * Added queued nucleotide BLAST back as a chromatogram identifier. [OpenChrom#685](https://github.com/OpenChrom/openchrom/pull/685) [ChemClipse#685](https://github.com/OpenChrom/openchrom/pull/685)
 * Added retention time markers by default in chromatogram editor. [ChemClipse#2380](https://github.com/eclipse-chemclipse/chemclipse/issues/2380)
