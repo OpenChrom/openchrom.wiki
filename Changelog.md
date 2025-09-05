@@ -1,3 +1,15 @@
+# 1.5.24
+* Fixed missing user log-in on commercial plug-in installation.
+* Fixed inconsistent language for users from Germany.
+* Fixed Windows certificate store problems. [OpenChrom#700](https://github.com/OpenChrom/openchrom/pull/700)
+* Fixed missing hydrogens and added an option to disable atom coloring. [OpenChrom#705](https://github.com/OpenChrom/openchrom/pull/705)
+* Fixed a crash on undo selection in charts. [SWTChart#495](https://github.com/eclipse-swtchart/swtchart/issues/495)
+* Added support for high-resolution mass traces. [OpenChrom#703](https://github.com/OpenChrom/openchrom/pull/703) [ChemClipse#2420](https://github.com/eclipse-chemclipse/chemclipse/issues/2420) [ChemClipse#2418](https://github.com/eclipse-chemclipse/chemclipse/pull/2418) [ChemClipse#](https://github.com/eclipse-chemclipse/chemclipse/pull/2412)
+* Added settings to to select the detector type and the review offset left and right. [OpenChrom#706](https://github.com/OpenChrom/openchrom/issues/706)
+* Added `Enforce Full Time Range` and `Separate Traces` to `High Resolution Chromatogram Filter`. [ChemClipse#2421](https://github.com/eclipse-chemclipse/chemclipse/issues/2421)
+* Added support for setting baseline based on MS traces. [ChemClipse#2386](https://github.com/eclipse-chemclipse/chemclipse/issues/2386)
+* Added a :small_red_triangle: symbol for molecular ion and add molecular weight to reference chromatogram details in `Scan Comparison`. [ChemClipse#2414](https://github.com/eclipse-chemclipse/chemclipse/pull/2414)
+
 # 1.5.23
 This release now matches the open-source code base. All proprietary add-ons are included via in-app downloads.
 * Added Java runtime provided by Eclipse JustJ, replacing our distribution. [OpenChrom#694](https://github.com/OpenChrom/openchrom/pull/694)
