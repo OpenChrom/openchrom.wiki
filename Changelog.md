@@ -1,3 +1,8 @@
+# 1.5.25
+* Added PCA fold change plot. [ChemClipse#2434](https://github.com/eclipse-chemclipse/chemclipse/pull/2434) [ChemClipse#2433](https://github.com/eclipse-chemclipse/chemclipse/pull/2433) [ChemClipse#2428](https://github.com/eclipse-chemclipse/chemclipse/pull/2428) [ChemClipse#2425](https://github.com/eclipse-chemclipse/chemclipse/pull/2425)
+* Fixed missing scans for MS/MS for mzXML version 2. [ChemClipse#2431](https://github.com/eclipse-chemclipse/chemclipse/pull/2431)
+* Fixed a crash when loading chromatograms with empty scans in mzXML. [ChemClipse#2427](https://github.com/eclipse-chemclipse/chemclipse/pull/2427)
+
 # 1.5.24
 * Fixed missing user log-in on commercial plug-in installation.
 * Fixed inconsistent language for users from Germany.
