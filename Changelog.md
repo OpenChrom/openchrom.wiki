@@ -1,3 +1,21 @@
+# 1.5.26
+* Fixed old repositories slowing down plug-in downloads in system installations. [OpenChrom#711](https://github.com/OpenChrom/openchrom/pull/711)
+* Fixed PCA filter file not being read in all cases. [ChemClipse#2450](https://github.com/eclipse-chemclipse/chemclipse/pull/2450)
+* Fixed MALDI-TOF MS centroid/profile spectra `.mzData` parsing robustness. [ChemClipse#2446](https://github.com/eclipse-chemclipse/chemclipse/pull/2446/)
+* Fixed PCA long text file extraction filtering. [ChemClipse#2447](https://github.com/eclipse-chemclipse/chemclipse/pull/2447)
+* Fixed a crash when mzData description is missing. [ChemClipse#2441](https://github.com/eclipse-chemclipse/chemclipse/pull/2441)
+* Fixed crashes when mMass `.msd` files don't contain all metadata fields. [ChemClipse#2438](https://github.com/eclipse-chemclipse/chemclipse/pull/2438)
+* Added vector graphics export (PDF/SVG) for mass spectra plots. [OpenChrom#710](https://github.com/OpenChrom/openchrom/pull/710) [ChemClipse#2443](https://github.com/eclipse-chemclipse/chemclipse/pull/2443/)
+* Added more subtle chart grid colors in dark mode. [SWTChart#509](https://github.com/eclipse-swtchart/swtchart/pull/509) [ChemClipse#2460](https://github.com/eclipse-chemclipse/chemclipse/pull/2460) [ChemClipse#2456](https://github.com/eclipse-chemclipse/chemclipse/pull/2456) [ChemClipse#2451](https://github.com/eclipse-chemclipse/chemclipse/pull/2451) [ChemClipse#2444](https://github.com/eclipse-chemclipse/chemclipse/pull/2444)
+* Added connected highlighting in Fold Change plot. [ChemClipse#2459](https://github.com/eclipse-chemclipse/chemclipse/pull/2459)
+* Added feature selection to Fold Change plot. [ChemClipse#2457](https://github.com/eclipse-chemclipse/chemclipse/pull/2457)
+* Added an audit trail for MALDI-TOF MS spectra processing. [ChemClipse#2455](https://github.com/eclipse-chemclipse/chemclipse/pull/2455) [#](https://github.com/eclipse-chemclipse/chemclipse/pull/2449)
+* Added ions from centroided spectra in MALDI-TOF MS peak list. [ChemClipse#2452](https://github.com/eclipse-chemclipse/chemclipse/pull/2452)
+* Added improved dark mode themeing for MALDI-TOF MS gel view. [ChemClipse#2442](https://github.com/eclipse-chemclipse/chemclipse/pull/2442)
+* Added support for multiple MALDI-TOF MS spectra per `.mzML` file. [ChemClipse#2440](https://github.com/eclipse-chemclipse/chemclipse/pull/2440)
+* Added support for reading (compressed) `.mzXML` 3.0+ MALDI-TOF MS mass spectra. [ChemClipse#2439](https://github.com/eclipse-chemclipse/chemclipse/pull/2439)
+* Added plot limits to the Fold Change plot. [ChemClipse#2436](https://github.com/eclipse-chemclipse/chemclipse/pull/2436/)
+
 # 1.5.25
 * Added PCA fold change plot. [ChemClipse#2434](https://github.com/eclipse-chemclipse/chemclipse/pull/2434) [ChemClipse#2433](https://github.com/eclipse-chemclipse/chemclipse/pull/2433) [ChemClipse#2428](https://github.com/eclipse-chemclipse/chemclipse/pull/2428) [ChemClipse#2425](https://github.com/eclipse-chemclipse/chemclipse/pull/2425)
 * Fixed missing scans for MS/MS for mzXML version 2. [ChemClipse#2431](https://github.com/eclipse-chemclipse/chemclipse/pull/2431)
