@@ -1,7 +1,7 @@
 # 1.5.27
 * Fixed Excel export/reports. [OpenChrom#713](https://github.com/OpenChrom/openchrom/pull/713) [OpenChrom#714](https://github.com/OpenChrom/openchrom/pull/714)
 * Fixed Ratio Tables showing deviation with too many digits. [OpenChrom#712](https://github.com/OpenChrom/openchrom/issues/712)
-* Fixed sorting in stat list. [ChemClipse#2478](https://github.com/eclipse-chemclipse/chemclipse/pull/2478)
+* Fixed sorting in Feature Statistics. [ChemClipse#2478](https://github.com/eclipse-chemclipse/chemclipse/pull/2478)
 * Fixed Fold Change plot not updating on highlight or settings change. [ChemClipse#2471](https://github.com/eclipse-chemclipse/chemclipse/pull/2471)
 * Fixed Fold Change, Loadings and Scores not unloading. [ChemClipse#2470](https://github.com/eclipse-chemclipse/chemclipse/pull/2470)
 * Fixed small random value replacer not being reproducible. [ChemClipse#2469](https://github.com/eclipse-chemclipse/chemclipse/pull/2469)
@@ -10,7 +10,7 @@
 * Added `Use All Features` to the feature list right-click menu. [ChemClipse#2468](https://github.com/eclipse-chemclipse/chemclipse/pull/2468)
 * Added Variable Line plot to the PCA perspective. [ChemClipse#2484](https://github.com/eclipse-chemclipse/chemclipse/pull/2484)
 * Added additional retention indices when reading `*.JDX` libraries. [ChemClipse#2483](https://github.com/eclipse-chemclipse/chemclipse/pull/2483)
-* Added stat list highlighting when selecting in other charts/lists. [ChemClipse#2480](https://github.com/eclipse-chemclipse/chemclipse/pull/2480)
+* Added Feature Statistics highlighting when selecting in other charts/lists. [ChemClipse#2480](https://github.com/eclipse-chemclipse/chemclipse/pull/2480)
 * Added a mean/median MALDI-TOF MS normalizer. [ChemClipse#2473](https://github.com/eclipse-chemclipse/chemclipse/pull/2473)
 * Added edit history and feedback tab to MALDI-TOF MS perspective. [ChemClipse#2463](https://github.com/eclipse-chemclipse/chemclipse/pull/2463)
 
