@@ -1,5 +1,5 @@
 # 1.5.28
-* Moved chromatogram chart customisation to `General > Appearance > Colors and Fonts`. [ChemClipse#2504](https://github.com/eclipse-chemclipse/chemclipse/pull/2504)
+* Moved chromatogram chart axis theming to `General > Appearance > Colors and Fonts`. [ChemClipse#2504](https://github.com/eclipse-chemclipse/chemclipse/pull/2504)
 * Fixed retention indices not getting parsed from JCAMP-DX chromatograms. [ChemClipse#2503](https://github.com/eclipse-chemclipse/chemclipse/issues/2503)
 * Fixed Comparison Scan spectra ordering and coloring. [ChemClipse#2502](https://github.com/eclipse-chemclipse/chemclipse/issues/2502)
 * Fixed a crash in Chromatogram Chart. [ChemClipse#2500](https://github.com/eclipse-chemclipse/chemclipse/issues/2500)
