@@ -1,3 +1,17 @@
+# 1.5.28
+* Moved chromatogram chart customisation to `General > Appearance > Colors and Fonts`. [ChemClipse#2504](https://github.com/eclipse-chemclipse/chemclipse/pull/2504)
+* Fixed retention indices not getting parsed from JCAMP-DX chromatograms. [ChemClipse#2503](https://github.com/eclipse-chemclipse/chemclipse/issues/2503)
+* Fixed Comparison Scan spectra ordering and coloring. [ChemClipse#2502](https://github.com/eclipse-chemclipse/chemclipse/issues/2502)
+* Fixed a crash in Chromatogram Chart. [ChemClipse#2500](https://github.com/eclipse-chemclipse/chemclipse/issues/2500)
+* Fixed a crash in the PCR perspective. [ChemClipse#2489](https://github.com/eclipse-chemclipse/chemclipse/issues/2489)
+* Fixed :ghost: ions appearing in `.mzXML` converted with mzStar. [ChemClipse#2481](https://github.com/eclipse-chemclipse/chemclipse/pull/2481)
+* Fixed multiple mass spectra not showing up in overlay. [ChemClipse#2494](https://github.com/eclipse-chemclipse/chemclipse/pull/2494)
+* Fixed a crash in the Targets view. [ChemClipse#2488](https://github.com/eclipse-chemclipse/chemclipse/pull/2488)
+* Added highlighting selections to variable line plot. [ChemClipse#2496](https://github.com/eclipse-chemclipse/chemclipse/pull/2496) [ChemClipse#2498](https://github.com/eclipse-chemclipse/chemclipse/pull/2498/) [ChemClipse#2499](https://github.com/eclipse-chemclipse/chemclipse/pull/2499/)
+* Added user selectable font size and category labels. [ChemClipse#2495](https://github.com/eclipse-chemclipse/chemclipse/pull/2495/) [ChemClipse#2493](https://github.com/eclipse-chemclipse/chemclipse/pull/2493)
+* Added a native text editor for findings. [ChemClipse#2490](https://github.com/eclipse-chemclipse/chemclipse/pull/2490) [ChemClipse#2491](https://github.com/eclipse-chemclipse/chemclipse/pull/2491) [ChemClipse#2492](https://github.com/eclipse-chemclipse/chemclipse/pull/2492)
+* Added a high-pass ions filter for MALDI-TOF MS. [ChemClipse#2486](https://github.com/eclipse-chemclipse/chemclipse/pull/2486)
+
 # 1.5.27
 * Fixed Excel export/reports. [OpenChrom#713](https://github.com/OpenChrom/openchrom/pull/713) [OpenChrom#714](https://github.com/OpenChrom/openchrom/pull/714)
 * Fixed Ratio Tables showing deviation with too many digits. [OpenChrom#712](https://github.com/OpenChrom/openchrom/issues/712)
