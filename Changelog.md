@@ -1,3 +1,11 @@
+# 1.5.29
+* Moved scan chart axis theming to `General > Appearance > Colors and Fonts`. [ChemClipse#2510](https://github.com/eclipse-chemclipse/chemclipse/pull/2510)
+* Moved target themeing to `Colors and Fonts` and improved dark mode. [ChemClipse#2505](https://github.com/eclipse-chemclipse/chemclipse/pull/2505)
+* Removed unrelated views, parts, and preference pages. [ChemClipse#2511](https://github.com/eclipse-chemclipse/chemclipse/pull/2511)
+* Removed mass spectrum centroid vs. profile user settings. [ChemClipse#2508](https://github.com/eclipse-chemclipse/chemclipse/pull/2508)
+* Fixed process method execution not keeping the current selection. [ChemClipse#2509](https://github.com/eclipse-chemclipse/chemclipse/pull/2509)
+* Fixed CSS theming for scrollable charts. [SWTChart#515](https://github.com/eclipse-swtchart/swtchart/pull/515)
+
 # 1.5.28
 * Moved chromatogram chart axis theming to `General > Appearance > Colors and Fonts`. [ChemClipse#2504](https://github.com/eclipse-chemclipse/chemclipse/pull/2504)
 * Fixed retention indices not getting parsed from JCAMP-DX chromatograms. [ChemClipse#2503](https://github.com/eclipse-chemclipse/chemclipse/issues/2503)
