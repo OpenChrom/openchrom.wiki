@@ -1,3 +1,20 @@
+# 1.5.30
+* Enable Chromatogram Baseline option for FID [OpenChrom#719](https://github.com/OpenChrom/openchrom/pull/719)
+* Rename variable to PositionRelativePeakName to avoid confusion using it. [OpenChrom#718](https://github.com/OpenChrom/openchrom/pull/718)
+* Bump NetCDF Java to version 5.9.1 [OpenChrom#717](https://github.com/OpenChrom/openchrom/pull/717)
+* Add dark mode for CDK molecule [OpenChrom#716](https://github.com/OpenChrom/openchrom/pull/716)
+* Chromatogram Splitter - add a filter for nominal MS data [ChemClipse#2526](https://github.com/eclipse-chemclipse/chemclipse/pull/2526)
+* PCA, Variable Line Plot, fix highlighting when samples deactivated [ChemClipse#2525](https://github.com/eclipse-chemclipse/chemclipse/pull/2525)
+* Fix pixelated info icon [ChemClipse#2522](https://github.com/eclipse-chemclipse/chemclipse/pull/2522)
+* PCA, sort Variable Line Plot x axis according group or sample name [ChemClipse#2521](https://github.com/eclipse-chemclipse/chemclipse/pull/2521)
+* PCA, use alphanumeric comparator that handles multi digit numerics [ChemClipse#2520](https://github.com/eclipse-chemclipse/chemclipse/pull/2520)
+* Improve pixelated "search" icon [ChemClipse#2519](https://github.com/eclipse-chemclipse/chemclipse/pull/2519)
+* MassSpectrumComparator - add Spectral Entropy algorithm [ChemClipse#2518](https://github.com/eclipse-chemclipse/chemclipse/pull/2518)
+* TextFieldEditor - adjust width and height settings [ChemClipse#2517](https://github.com/eclipse-chemclipse/chemclipse/pull/2517)
+* Extracted Ion Signal - add vector length normalization [ChemClipse#2516](https://github.com/eclipse-chemclipse/chemclipse/pull/2516)
+* PCA, minor usability improvements [ChemClipse#2514](https://github.com/eclipse-chemclipse/chemclipse/pull/2514)
+* Update PDFBox to 2.0.35 [ChemClipse#2512](https://github.com/eclipse-chemclipse/chemclipse/pull/2512) [SWTChart#519](https://github.com/eclipse-swtchart/swtchart/pull/519)
+
 # 1.5.29
 * Moved scan chart axis theming to `General > Appearance > Colors and Fonts`. [ChemClipse#2510](https://github.com/eclipse-chemclipse/chemclipse/pull/2510)
 * Moved target themeing to `Colors and Fonts` and improved dark mode. [ChemClipse#2505](https://github.com/eclipse-chemclipse/chemclipse/pull/2505)
