@@ -1,3 +1,11 @@
+# 1.5.31
+* Fixed a memory leak when transferring peaks from high resolution chromatograms. [OpenChrom#722](https://github.com/OpenChrom/openchrom/issues/722) [ChemClipse#2530](https://github.com/eclipse-chemclipse/chemclipse/issues/2530)
+* Fixed layout problems in column and targets list settings. [ChemClipse#2535](https://github.com/eclipse-chemclipse/chemclipse/issues/2535)
+* Added support for GC-FID in JCAMP-DX with `(X++(Y..Y))` data tables. [ChemClipse#2541](https://github.com/eclipse-chemclipse/chemclipse/pull/2541)
+* Added a new virtual table checkbox for large library information data sets. [ChemClipse#2540](https://github.com/eclipse-chemclipse/chemclipse/issues/2540)
+* Added new scalable icons for high-DPI displays. [ChemClipse#2538](https://github.com/eclipse-chemclipse/chemclipse/pull/2538)
+* Added support for header information that requires opening the whole chromatogram. [ChemClipse#2531](https://github.com/eclipse-chemclipse/chemclipse/issues/2531)
+
 # 1.5.30
 * Enable Chromatogram Baseline option for FID [OpenChrom#719](https://github.com/OpenChrom/openchrom/pull/719)
 * Rename variable to PositionRelativePeakName to avoid confusion using it. [OpenChrom#718](https://github.com/OpenChrom/openchrom/pull/718)
