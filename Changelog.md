@@ -1,3 +1,8 @@
+# 1.5.32
+* Fixed a crash when deleting identified scans with referenced spectra. [ChemClipse#2553](https://github.com/eclipse-chemclipse/chemclipse/pull/2553)
+* Fixed a crash when opening an HPLC-DAD chromatogram without wavelengths. [ChemClipse#2555](https://github.com/eclipse-chemclipse/chemclipse/pull/2555)
+* Added a minor performance improvement regarding application colors. [ChemClipse#2549](https://github.com/eclipse-chemclipse/chemclipse/pull/2549)
+
 # 1.5.31
 * Fixed a memory leak when transferring peaks from high resolution chromatograms. [OpenChrom#722](https://github.com/OpenChrom/openchrom/issues/722) [ChemClipse#2530](https://github.com/eclipse-chemclipse/chemclipse/issues/2530)
 * Fixed layout problems in column and targets list settings. [ChemClipse#2535](https://github.com/eclipse-chemclipse/chemclipse/issues/2535)
