@@ -1,3 +1,17 @@
+# 1.5.33
+* Added a minor performance improvement regarding application colors. [SWTChart#531](https://github.com/eclipse-swtchart/swtchart/pull/531)
+* Added a small performance improvement for Wikidata queries. [ChemClipse#2563](https://github.com/eclipse-chemclipse/chemclipse/pull/2563)
+* Added a chromatogram filter that can split by scan polarity. [ChemClipse#2562](https://github.com/eclipse-chemclipse/chemclipse/pull/2562)
+* Added support for TIC-only mzXML chromatograms. [ChemClipse#2561](https://github.com/eclipse-chemclipse/chemclipse/pull/2561)
+* Added automatic deletion of transferred scans and transfer closest by default. [ChemClipse#2560](https://github.com/eclipse-chemclipse/chemclipse/pull/2560)
+* Added a buffer for identified scans that can be reapplied. [ChemClipse#2558](https://github.com/eclipse-chemclipse/chemclipse/issues/2558)
+* Fixed slider in scrollable charts not updating while the mouse is moving on Windows. [SWTChart#532](https://github.com/eclipse-swtchart/swtchart/pull/532)
+* Fixed jerky lasso zoom and display problems across operating systems. [SWTChart#534](https://github.com/eclipse-swtchart/swtchart/pull/534)
+* Fixed a crash with drag and drop in the Targets list on Windows. [ChemClipse#2564](https://github.com/eclipse-chemclipse/chemclipse/pull/2564)
+* Fixed a glitch with 🔴 decorators on Windows by replacing them with toggle buttons. [ChemClipse#2556](https://github.com/eclipse-chemclipse/chemclipse/pull/2556)
+* Fixed initial state of case-sensitive search toggle and made it case-insensitive by default. [ChemClipse#2551](https://github.com/eclipse-chemclipse/chemclipse/pull/2551)
+* Fixed out of range showing the wrong message on preference validation. [ChemClipse#2550](https://github.com/eclipse-chemclipse/chemclipse/pull/2550)
+
 # 1.5.32
 * Fixed a crash when deleting identified scans with referenced spectra. [ChemClipse#2553](https://github.com/eclipse-chemclipse/chemclipse/pull/2553)
 * Fixed a crash when opening an HPLC-DAD chromatogram without wavelengths. [ChemClipse#2555](https://github.com/eclipse-chemclipse/chemclipse/pull/2555)
