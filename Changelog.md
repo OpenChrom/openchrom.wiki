@@ -1,3 +1,16 @@
+# 1.5.34
+* Fixed an error on first startup. [OpenChrom#733](https://github.com/OpenChrom/openchrom/pull/733)
+* Fixed missing stylesheets. [OpenChrom#732](https://github.com/OpenChrom/openchrom/issues/732)
+* Fixed mzMLb ion import performance. [OpenChrom#731](https://github.com/OpenChrom/openchrom/pull/731)
+* Fixed HPLC-DAD in GAML format not loading. [OpenChrom#735](https://github.com/OpenChrom/openchrom/issues/735)
+* Fixed polarity not read from mzML. [ChemClipse#2567](https://github.com/eclipse-chemclipse/chemclipse/pull/2567), [ChemClipse#2569](https://github.com/eclipse-chemclipse/chemclipse/pull/2569)
+* Fixed double dots in PCR export format file endings. [ChemClipse#2576](https://github.com/eclipse-chemclipse/chemclipse/pull/2576)
+* Fixed Data Explorer stalling the application on slow drives. [ChemClipse#2570](https://github.com/eclipse-chemclipse/chemclipse/pull/2570)
+* Added support for high-resolution MS in Combined Scan. [ChemClipse#2566](https://github.com/eclipse-chemclipse/chemclipse/pull/2566)
+* Added longer labels for chromatogram header preferences. [ChemClipse#2579](https://github.com/eclipse-chemclipse/chemclipse/issues/2579)
+* Added a progress bar to importing ions from scan proxies. [ChemClipse#2568](https://github.com/eclipse-chemclipse/chemclipse/pull/2568)
+* Removed the check for Windows network drives to improve performance. [ChemClipse#2571](https://github.com/eclipse-chemclipse/chemclipse/pull/2571)
+
 # 1.5.33
 * Added a minor performance improvement regarding application colors. [SWTChart#531](https://github.com/eclipse-swtchart/swtchart/pull/531)
 * Added a small performance improvement for Wikidata queries. [ChemClipse#2563](https://github.com/eclipse-chemclipse/chemclipse/pull/2563)
