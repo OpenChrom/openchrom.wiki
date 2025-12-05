@@ -1,3 +1,16 @@
+# 1.5.35
+* Added an experimental optimize scan range setting in Peak Detector Template. [OpenChrom#739](https://github.com/OpenChrom/openchrom/issues/739)
+* Added accidental zoom prevention check also on mouse wheel zoom handling. [SWTChart#911f79b](https://github.com/eclipse-swtchart/swtchart/commit/911f79b9cbc17903fda663a50fb914092caaa034)
+* Added optional prefixes when searching MS databases. [ChemClipse#2596](https://github.com/eclipse-chemclipse/chemclipse/pull/2596)
+* Added icons to differentiate in Peak/Scan list. [ChemClipse#2593](https://github.com/eclipse-chemclipse/chemclipse/pull/2593)
+* Added checkboxes in the toolbar view controls. [ChemClipse#2584](https://github.com/eclipse-chemclipse/chemclipse/pull/2584)
+* Added scalable icons for high DPI displays. [ChemClipse#2588](https://github.com/eclipse-chemclipse/chemclipse/pull/2588) [ChemClipse#2587](https://github.com/eclipse-chemclipse/chemclipse/pull/2587) [ChemClipse#2586](https://github.com/eclipse-chemclipse/chemclipse/pull/2586)
+* Fixed macro recorder process methods not getting displayed in the toolbar. [ChemClipse#2598](https://github.com/eclipse-chemclipse/chemclipse/pull/2598)
+* Fixed PC axis label of score/loading plot. [ChemClipse#2597](https://github.com/eclipse-chemclipse/chemclipse/pull/2597)
+* Fixed Targets part not updating on <kbd>CTRL</kbd> + <kbd>U</kbd>/<kbd>Q</kbd> in `Peak/Scan` list. [ChemClipse#2591](https://github.com/eclipse-chemclipse/chemclipse/pull/2591)
+* Removed too large layout spacings between parts. [ChemClipse#2594](https://github.com/eclipse-chemclipse/chemclipse/pull/2594)
+
+
 # 1.5.34
 * Fixed an error on first startup. [OpenChrom#733](https://github.com/OpenChrom/openchrom/pull/733)
 * Fixed missing stylesheets. [OpenChrom#732](https://github.com/OpenChrom/openchrom/issues/732)
