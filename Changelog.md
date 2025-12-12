@@ -4,6 +4,7 @@
 * Fixed Peak Review UI chromatogram chart not updating on manually verifying targets. [OpenChrom#741](https://github.com/OpenChrom/openchrom/pull/741)
 * Fixed plug-ins not showing as :ballot_box_with_check: installed and reinstalling generating errors. [OpenChrom#740](https://github.com/OpenChrom/openchrom/pull/740)
 * Fixed buffered selection displaying a black image on Linux with Wayland. [SWTChart#541](https://github.com/eclipse-swtchart/swtchart/pull/541)
+* Fixed :question: help button not showing content in MS database search. [ChemClipse#2596](https://github.com/eclipse-chemclipse/chemclipse/pull/2596)
 
 # 1.5.35
 * Added an experimental optimize scan range setting in Peak Detector Template. [OpenChrom#739](https://github.com/OpenChrom/openchrom/issues/739)
