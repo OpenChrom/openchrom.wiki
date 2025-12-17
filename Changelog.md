@@ -1,3 +1,9 @@
+# 1.5.37
+* Removed automatic Windows Defender exclusion checks as a Windows update broke it. [Platform#3591](https://github.com/eclipse-platform/eclipse.platform.ui/issues/3591) Follow the instructions from the [FAQ](https://github.com/OpenChrom/openchrom/wiki/faq#why-is-the-startup-slow-on-microsoft-windows) instead for extra startup speed.
+* Removed the Windows certificate store refresh [OpenChrom#744](https://github.com/OpenChrom/openchrom/pull/744) for compatibility with Windows update [KB5072033](https://support.microsoft.com/en-us/topic/december-9-2025-kb5072033-os-builds-26200-7462-and-26100-7462-0c1a4334-19ba-406d-bb1e-88fcffc87b79) which otherwise halts application at startup.
+* Fixed CSV report not sorting peaks by retention time. [OpenChrom#745](https://github.com/OpenChrom/openchrom/pull/745)
+* Fixed batch process not displaying profiles from imported process methods. [ChemClipse#2607](https://github.com/eclipse-chemclipse/chemclipse/pull/2607)
+
 # 1.5.36
 * Added certificates from both Java and Windows SSL certificate store. [OpenChrom#743](https://github.com/OpenChrom/openchrom/pull/743)
 * Added target rating symbols to Peak/Scan list. [ChemClipse#2599](https://github.com/eclipse-chemclipse/chemclipse/pull/2599) [ChemClipse#2601](https://github.com/eclipse-chemclipse/chemclipse/issues/2601)
