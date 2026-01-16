@@ -1,4 +1,15 @@
 # 1.6
+## 1.6.1
+* Fixed PCA data unload for labels. [ChemClipse#2636](https://github.com/eclipse-chemclipse/chemclipse/pull/2636)
+* Fixed buffered selection causing black :black_large_square: charts with display zoom on Windows. [SWTChart#546](https://github.com/eclipse-swtchart/swtchart/pull/546)
+* Added CDK as the default molecule image renderer. [OpenChrom#755](https://github.com/OpenChrom/openchrom/pull/755) [ChemClipse#2643](https://github.com/eclipse-chemclipse/chemclipse/pull/2643)
+* Added sample highlights to PCA Score bar plot. [ChemClipse#2644](https://github.com/eclipse-chemclipse/chemclipse/pull/2644)
+* Added bar chart :bar_chart: for PCA long format import wizard. [ChemClipse#2637](https://github.com/eclipse-chemclipse/chemclipse/pull/2637)
+* Added a PCA score bar plot. [ChemClipse#2632](https://github.com/eclipse-chemclipse/chemclipse/pull/2632)
+* Added description and classification for PCA variables. [ChemClipse#2636](https://github.com/eclipse-chemclipse/chemclipse/pull/2636)
+* Added a filter to manually assign the mass spectrometer and spectrum type. [ChemClipse#2635](https://github.com/eclipse-chemclipse/chemclipse/pull/2635)
+* Added a filter to manually assign the precursor ions. [ChemClipse#2634](https://github.com/eclipse-chemclipse/chemclipse/pull/2634)
+
 ## 1.6.0
 * Workspace and Project Explorer folders inside the user directory are not versioned anymore and moved
   * from `OpenChrom/1.5.x` to `OpenChrom`
