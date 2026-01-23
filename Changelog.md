@@ -1,4 +1,13 @@
 # 1.6
+## 1.6.2
+* Fixed a crash on macOS related to axis redrawing. [SWTChart#551](https://github.com/eclipse-swtchart/swtchart/pull/551)
+* Fixed a black :black_large_square: copied image on Linux with Wayland. [SWTChart#550](https://github.com/eclipse-swtchart/swtchart/pull/550)
+* Fixed misclick protection being enabled by default in the chromatogram overlay. [ChemClipse#2651](https://github.com/eclipse-chemclipse/chemclipse/issues/2651)
+* Fixed PCA score table not being sortable. [ChemClipse#2650](https://github.com/eclipse-chemclipse/chemclipse/pull/2650)
+* Fixed an out-of-bounds crash in the PCA score bar chart. [ChemClipse#2649](https://github.com/eclipse-chemclipse/chemclipse/pull/2649)
+* Fixed molecule drawing service selection not updating. [ChemClipse#2646](https://github.com/eclipse-chemclipse/chemclipse/pull/2646)
+* Added mouse selection to PCA score bar plot. [ChemClipse#2648](https://github.com/eclipse-chemclipse/chemclipse/pull/2648)
+
 ## 1.6.1
 * Fixed PCA data unload for labels. [ChemClipse#2636](https://github.com/eclipse-chemclipse/chemclipse/pull/2636)
 * Fixed buffered selection causing black :black_large_square: charts with display zoom on Windows. [SWTChart#546](https://github.com/eclipse-swtchart/swtchart/pull/546)
