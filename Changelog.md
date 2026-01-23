@@ -6,7 +6,10 @@
 * Fixed PCA score table not being sortable. [ChemClipse#2650](https://github.com/eclipse-chemclipse/chemclipse/pull/2650)
 * Fixed an out-of-bounds crash in the PCA score bar chart. [ChemClipse#2649](https://github.com/eclipse-chemclipse/chemclipse/pull/2649)
 * Fixed molecule drawing service selection not updating. [ChemClipse#2646](https://github.com/eclipse-chemclipse/chemclipse/pull/2646)
+* Fixed secondary Y axis not updating. [SWTChart#548](https://github.com/eclipse-swtchart/swtchart/pull/548)
 * Added mouse selection to PCA score bar plot. [ChemClipse#2648](https://github.com/eclipse-chemclipse/chemclipse/pull/2648)
+* Added a :red_square: red background to the :cowboy_hat_face: lasso selection. [SWTChart#549](https://github.com/eclipse-swtchart/swtchart/pull/549)
+* Added full-size range selection. [SWTChart#547](https://github.com/eclipse-swtchart/swtchart/pull/547)
 
 ## 1.6.1
 * Fixed PCA data unload for labels. [ChemClipse#2636](https://github.com/eclipse-chemclipse/chemclipse/pull/2636)
