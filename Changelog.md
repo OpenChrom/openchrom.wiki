@@ -1,4 +1,17 @@
 # 1.6
+## 1.6.3
+* Added more effective default values for MALDI-TOF MS Savitzky-Golay smoothing. [ChemClipse#2667](https://github.com/eclipse-chemclipse/chemclipse/pull/2667)
+* Added a filter to nominalize an MSD chromatogram and its references. [ChemClipse#2662](https://github.com/eclipse-chemclipse/chemclipse/pull/2662)
+* Added possibility to overlay multiple chromatograms in `Chromatogram Peak Chart`. [ChemClipse#2656](https://github.com/eclipse-chemclipse/chemclipse/issues/2656)
+* Added a label for polarity to `Scan Chart`/`Table` and `Targets`. [ChemClipse#2652](https://github.com/eclipse-chemclipse/chemclipse/pull/2652)
+* Fixed highlighting routines for PCA samples. [ChemClipse#2665](https://github.com/eclipse-chemclipse/chemclipse/pull/2665)
+* Fixed PCA variable/feature highlighting. [ChemClipse#2660](https://github.com/eclipse-chemclipse/chemclipse/pull/2660)
+* Fixed PCA views hidden in the background not updating when gaining focus again. [ChemClipse#2653](https://github.com/eclipse-chemclipse/chemclipse/pull/2653)
+* Fixed a crash when analyzing segments from total scan signals. [ChemClipse#2664](https://github.com/eclipse-chemclipse/chemclipse/pull/2664)
+* Fixed `Data Explorer` performance by reducing the number of file format checks again. [#2663](https://github.com/eclipse-chemclipse/chemclipse/pull/2663)
+* Fixed failed peak creation logging too verbose messages. [ChemClipse#2657](https://github.com/eclipse-chemclipse/chemclipse/pull/2657)
+* Fixed reading instruments from mzML files. [ChemClipse#2655](https://github.com/eclipse-chemclipse/chemclipse/pull/2655)
+
 ## 1.6.2
 * Fixed a crash on macOS related to axis redrawing. [SWTChart#551](https://github.com/eclipse-swtchart/swtchart/pull/551)
 * Fixed a black :black_large_square: copied image on Linux with Wayland. [SWTChart#550](https://github.com/eclipse-swtchart/swtchart/pull/550)
