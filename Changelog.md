@@ -8,7 +8,7 @@
 * Fixed PCA variable/feature highlighting. [ChemClipse#2660](https://github.com/eclipse-chemclipse/chemclipse/pull/2660)
 * Fixed PCA views hidden in the background not updating when gaining focus again. [ChemClipse#2653](https://github.com/eclipse-chemclipse/chemclipse/pull/2653)
 * Fixed a crash when analyzing segments from total scan signals. [ChemClipse#2664](https://github.com/eclipse-chemclipse/chemclipse/pull/2664)
-* Fixed `Data Explorer` performance by reducing the number of file format checks again. [#2663](https://github.com/eclipse-chemclipse/chemclipse/pull/2663)
+* Fixed `Data Explorer` performance by reducing the number of file format checks again. [ChemClipse#2663](https://github.com/eclipse-chemclipse/chemclipse/pull/2663)
 * Fixed failed peak creation logging too verbose messages. [ChemClipse#2657](https://github.com/eclipse-chemclipse/chemclipse/pull/2657)
 * Fixed reading instruments from mzML files. [ChemClipse#2655](https://github.com/eclipse-chemclipse/chemclipse/pull/2655)
 
