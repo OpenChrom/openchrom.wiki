@@ -1,4 +1,16 @@
 # 1.6
+## 1.6.4
+* Fixed PCA error residuals chart not updating. [ChemClipse#2677](https://github.com/eclipse-chemclipse/chemclipse/pull/2677)
+* Fixed PCA filter samples in long data format import not being retained. [ChemClipse#2673](https://github.com/eclipse-chemclipse/chemclipse/pull/2673)
+* Added empty values that fall back to system settings in Peak Review UI. [OpenChrom#770](https://github.com/OpenChrom/openchrom/pull/770)
+* Added a reader for MicrobeMS spectra multifile MALDI-TOF data. [OpenChrom#769](https://github.com/OpenChrom/openchrom/pull/769)
+* Added rebindable hotkeys to the Peak/Scan List. [ChemClipse#2671](https://github.com/eclipse-chemclipse/chemclipse/pull/2671)
+* Added highlighting to the PCA Loading/Score Bar Charts. [ChemClipse#2670](https://github.com/eclipse-chemclipse/chemclipse/pull/2670)
+* Added error log to store exceptions in Data Analysis. [ChemClipse#2672](https://github.com/eclipse-chemclipse/chemclipse/pull/2672) [ChemClipse#2676](https://github.com/eclipse-chemclipse/chemclipse/pull/2676)
+* Added clickable entries in the Edit History to display processing parameters. [ChemClipse#2668](https://github.com/eclipse-chemclipse/chemclipse/pull/2668)
+* Added a Loading Bar Chart for PCA. [ChemClipse#2669](https://github.com/eclipse-chemclipse/chemclipse/pull/2669)
+* Removed editing in the scan table. [ChemClipse#2675](https://github.com/eclipse-chemclipse/chemclipse/pull/2675)
+
 ## 1.6.3
 * Added more effective default values for MALDI-TOF MS Savitzky-Golay smoothing. [ChemClipse#2667](https://github.com/eclipse-chemclipse/chemclipse/pull/2667)
 * Added a filter to nominalize an MSD chromatogram and its references. [ChemClipse#2662](https://github.com/eclipse-chemclipse/chemclipse/pull/2662)
