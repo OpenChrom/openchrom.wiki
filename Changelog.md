@@ -1,4 +1,21 @@
 # 1.6
+## 1.6.5
+* Added an optional file path to the CSV report. [OpenChrom#782](https://github.com/OpenChrom/openchrom/pull/782)
+* Added Bruker EVOQ (`*.qqq`) DART import converter.
+* Added MALDI-ToF MS mass spectra centroidization. [ChemClipse#2704](https://github.com/eclipse-chemclipse/chemclipse/pull/2704)
+* Added a sortable `Loadings Table` per principal component. [ChemClipse#2695](https://github.com/eclipse-chemclipse/chemclipse/pull/2695)
+* Added highlights of error residuals in PCA charts. [ChemClipse#2686](https://github.com/eclipse-chemclipse/chemclipse/pull/2686)
+* Fixed scalable vector graphics being rendered too small. [ChemClipse#2705](https://github.com/eclipse-chemclipse/chemclipse/pull/2705)
+* Fixed legacy peak filter IDs not being recognized by process methods. [ChemClipse#2124](https://github.com/eclipse-chemclipse/chemclipse/pull/2124)
+* Fixed process quick access toolbar not showing plug-in contributed icons. [ChemClipse#2701](https://github.com/eclipse-chemclipse/chemclipse/pull/2701)
+* Fixed unrelated tiles being choosable on the welcome screen. [ChemClipse#2690](https://github.com/eclipse-chemclipse/chemclipse/pull/2690)
+* Fixed peaks imported from AMDIS not being marked as deconvoluted. [ChemClipse#2688](https://github.com/eclipse-chemclipse/chemclipse/pull/2688)
+* Fixed unknown marker not mentioning the correct number of peaks. [ChemClipse#2689](https://github.com/eclipse-chemclipse/chemclipse/pull/2689)
+* Fixed error messages about invalid peaks being too verbose. [ChemClipse#2687](https://github.com/eclipse-chemclipse/chemclipse/pull/2687)
+* Fixed crashes in process methods user interface. [ChemClipse#2684](https://github.com/eclipse-chemclipse/chemclipse/pull/2684)
+* Fixed a followup crash in referenced chromatogram selection. [ChemClipse#2682](https://github.com/eclipse-chemclipse/chemclipse/pull/2682)
+* Fixed a crash when `.ocm` process methods were removed. [ChemClipse#2680](https://github.com/eclipse-chemclipse/chemclipse/pull/2680)
+
 ## 1.6.4
 * Fixed PCA error residuals chart not updating. [ChemClipse#2677](https://github.com/eclipse-chemclipse/chemclipse/pull/2677)
 * Fixed PCA filter samples in long data format import not being retained. [ChemClipse#2673](https://github.com/eclipse-chemclipse/chemclipse/pull/2673)
