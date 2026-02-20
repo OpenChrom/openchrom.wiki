@@ -1,5 +1,13 @@
 # 1.6
-## 1.6.5
+## 1.6.6
+* Added back an option to avoid :red_square: red fill of rectangular selection in charts. [SWTChart#562](https://github.com/eclipse-swtchart/swtchart/pull/562)
+* Added dynamic settings to the scan identifier toolbar icons. [ChemClipse#2731](https://github.com/eclipse-chemclipse/chemclipse/pull/2731)
+* Added :ballot_box_with_check: settings to Data Explorer to work around performance problems with network drives. [ChemClipse#2724](https://github.com/eclipse-chemclipse/chemclipse/pull/2724)
+* Added private repositories to the plug-in installer UI. [OpenChrom#789](https://github.com/OpenChrom/openchrom/pull/789)
+* Fixed a crash in MALDI-ToF MS gel view. [ChemClipse#2726](https://github.com/eclipse-chemclipse/chemclipse/pull/2726)
+* Fixed drag and drop related crash on Windows. [ChemClipse#2721](https://github.com/eclipse-chemclipse/chemclipse/pull/2721)
+* Fixed themeing not loading all stylesheets. [OpenChrom#787](https://github.com/OpenChrom/openchrom/pull/787)
+
 ## 1.6.5
 * Added an optional file path to the CSV report. [OpenChrom#782](https://github.com/OpenChrom/openchrom/pull/782)
 * Added Bruker EVOQ (`*.qqq`) DART import converter.
