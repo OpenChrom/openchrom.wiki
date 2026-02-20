@@ -1,5 +1,6 @@
 # 1.6
 ## 1.6.5
+## 1.6.5
 * Added an optional file path to the CSV report. [OpenChrom#782](https://github.com/OpenChrom/openchrom/pull/782)
 * Added Bruker EVOQ (`*.qqq`) DART import converter.
 * Added MALDI-ToF MS mass spectra centroidization. [ChemClipse#2704](https://github.com/eclipse-chemclipse/chemclipse/pull/2704)
