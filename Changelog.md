@@ -1,4 +1,11 @@
 # 1.6
+## 1.6.7
+* Fixed a crash in reports that contain scan ranges. [ChemClipse#2746](https://github.com/eclipse-chemclipse/chemclipse/pull/2746)
+* Fixed Area % not reporting sample name when it said so. [ChemClipse#2743](https://github.com/eclipse-chemclipse/chemclipse/pull/2743)
+* Fixed performance after deleting multiple peaks in Peak/Scan list. [ChemClipse#2741](https://github.com/eclipse-chemclipse/chemclipse/pull/2741)
+* Fixed unknown marker sharing its settings with copy to clipboard. [ChemClipse#2740](https://github.com/eclipse-chemclipse/chemclipse/pull/2740)
+* Fixed file identifier always reporting zero matches in Feedback tab. [ChemClipse#2738](https://github.com/eclipse-chemclipse/chemclipse/pull/2738)
+
 ## 1.6.6
 * Added back an option to avoid :red_square: red fill of rectangular selection in charts. [SWTChart#562](https://github.com/eclipse-swtchart/swtchart/pull/562)
 * Added dynamic settings to the scan identifier toolbar icons. [ChemClipse#2731](https://github.com/eclipse-chemclipse/chemclipse/pull/2731)
