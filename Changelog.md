@@ -1,4 +1,18 @@
 # 1.6
+## 1.6.8
+* Removed the `Project Explorer`. [ChemClipse#2767](https://github.com/eclipse-chemclipse/chemclipse/pull/2767)
+* Removed the need for batch jobs to create projects beforehand. [ChemClipse#2766](https://github.com/eclipse-chemclipse/chemclipse/pull/2766) [ChemClipse#2763](https://github.com/eclipse-chemclipse/chemclipse/pull/2763)
+* Removed the need for calibration to create projects beforehand. [ChemClipse#2754](https://github.com/eclipse-chemclipse/chemclipse/pull/2754)
+* Removed the Peak Identification Batch Editor. [ChemClipse#2764](https://github.com/eclipse-chemclipse/chemclipse/pull/2764)
+* Removed manual peak detector. [ChemClipse#2756](https://github.com/eclipse-chemclipse/chemclipse/pull/2756)
+* Removed duplication in `Area % Report`. [ChemClipse#2748](https://github.com/eclipse-chemclipse/chemclipse/pull/2748)
+* Fixed `Comparison Scan` not showing reference spectrum without target. [ChemClipse#2776](https://github.com/eclipse-chemclipse/chemclipse/pull/2776)
+* Fixed PCA Analysis Editor color schemes. [ChemClipse#2773](https://github.com/eclipse-chemclipse/chemclipse/pull/2773)
+* Fixed a crash in `Chromatogram Filter` - `Subtract (UI)`. [ChemClipse#2770](https://github.com/eclipse-chemclipse/chemclipse/pull/2770)
+* Fixed delete range not including the first scan when retention time was set to 0. [ChemClipse#2758](https://github.com/eclipse-chemclipse/chemclipse/pull/2758)
+* Added initial support for SRM chromatograms from mzML. [ChemClipse#2772](https://github.com/eclipse-chemclipse/chemclipse/pull/2772)
+* Added `Peak Scan List` target creation using clipboard. [ChemClipse#2757](https://github.com/eclipse-chemclipse/chemclipse/pull/2757)
+
 ## 1.6.7
 * Fixed a crash in reports that contain scan ranges. [ChemClipse#2746](https://github.com/eclipse-chemclipse/chemclipse/pull/2746)
 * Fixed Area % not reporting sample name when it said so. [ChemClipse#2743](https://github.com/eclipse-chemclipse/chemclipse/pull/2743)
