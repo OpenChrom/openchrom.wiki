@@ -1,4 +1,20 @@
 # 1.6
+## 1.6.9
+* Export Peak Width at 5% Height as CSV [OpenChrom#799](https://github.com/OpenChrom/openchrom/pull/799)
+* Calculating USP Tailing factor [OpenChrom#797](https://github.com/OpenChrom/openchrom/pull/797)
+* Remove Project Explorer [OpenChrom#794](https://github.com/OpenChrom/openchrom/pull/794)
+* Add an option to automatically calculate the best hybrid search MW. [ChemClipse#2794](https://github.com/eclipse-chemclipse/chemclipse/pull/2794)
+* Add NMR Save as [ChemClipse#2793](https://github.com/eclipse-chemclipse/chemclipse/pull/2793)
+* Fix AMDIS export paths [ChemClipse#2787](https://github.com/eclipse-chemclipse/chemclipse/pull/2787)
+* Simplify DynamicHandler classes [ChemClipse#2783](https://github.com/eclipse-chemclipse/chemclipse/pull/2783)
+* Calibration - add weighting option [ChemClipse#2781](https://github.com/eclipse-chemclipse/chemclipse/pull/2781)
+* Simplify the comparison update methods and display MS without targets. [ChemClipse#2776](https://github.com/eclipse-chemclipse/chemclipse/pull/2776)
+* InjectionException when IChromatogramSelection is null [ChemClipse#2774](https://github.com/eclipse-chemclipse/chemclipse/pull/2774)
+* Fix getting a valid shell to import the color schemes and to process. [ChemClipse#2773](https://github.com/eclipse-chemclipse/chemclipse/pull/2773)
+* Add initial support for SRM chromatograms from mzML [ChemClipse#2772](https://github.com/eclipse-chemclipse/chemclipse/pull/2772)
+* Remove not used PartSupport.get3xEditorPart [ChemClipse#2771](https://github.com/eclipse-chemclipse/chemclipse/pull/2771)
+* Fix Chromatogram Filter Subtract (UI) crashing [ChemClipse#2770](https://github.com/eclipse-chemclipse/chemclipse/pull/2770)
+
 ## 1.6.8
 * Removed the `Project Explorer`. [ChemClipse#2767](https://github.com/eclipse-chemclipse/chemclipse/pull/2767)
 * Removed the need for batch jobs to create projects beforehand. [ChemClipse#2766](https://github.com/eclipse-chemclipse/chemclipse/pull/2766) [ChemClipse#2763](https://github.com/eclipse-chemclipse/chemclipse/pull/2763)
