@@ -1,4 +1,15 @@
 # 1.6
+## 1.6.10 (Analytica Edition)
+* Don't round ions in NetCDF imports [OpenChrom#802](https://github.com/OpenChrom/openchrom/pull/802)
+* Stop the identification process when CANCEL is pressed in wizard. [ChemClipse#2811](https://github.com/eclipse-chemclipse/chemclipse/pull/2811)
+* Add the dynamic settings dialog to retrieve the identifier setting [ChemClipse#2810](https://github.com/eclipse-chemclipse/chemclipse/pull/2810)
+* Remove the no setting option method from the chromatogram identifer. [ChemClipse#2809](https://github.com/eclipse-chemclipse/chemclipse/pull/2809)
+* Don't remove file extension dots from PCR converters [ChemClipse#2808](https://github.com/eclipse-chemclipse/chemclipse/pull/2808)
+* Remove empty preference pages [ChemClipse#2807](https://github.com/eclipse-chemclipse/chemclipse/pull/2807)
+* Simplify ISupplierFileEditorSupport [ChemClipse#2797](https://github.com/eclipse-chemclipse/chemclipse/pull/2797)
+* Use ChromatogramEditorMSD partDescriptor in demo loading [ChemClipse#2796](https://github.com/eclipse-chemclipse/chemclipse/pull/2796)
+* Add reagent gas options for CI and an identifier transfer for MW. [ChemClipse#2795](https://github.com/eclipse-chemclipse/chemclipse/pull/2795)
+
 ## 1.6.9
 * Export Peak Width at 5% Height as CSV [OpenChrom#799](https://github.com/OpenChrom/openchrom/pull/799)
 * Calculating USP Tailing factor [OpenChrom#797](https://github.com/OpenChrom/openchrom/pull/797)
