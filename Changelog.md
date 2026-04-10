@@ -1,4 +1,7 @@
 # 1.6
+## 1.6.12
+* Remove EclipseSupplierFileIdentifier [ChemClipse#2836](https://github.com/eclipse-chemclipse/chemclipse/pull/2836)
+
 ## 1.6.11
 * Remove AMDIS folder process setttings [OpenChrom#805](https://github.com/OpenChrom/openchrom/pull/805)
 * Add a process data key to store and retrieve the combined mass spectrum [ChemClipse#2835](https://github.com/eclipse-chemclipse/chemclipse/pull/2835)
