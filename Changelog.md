@@ -1,4 +1,10 @@
 # 1.6
+## 1.6.13
+* Added rebindable hotkeys for `Targets` list. [ChemClipse#2843](https://github.com/eclipse-chemclipse/chemclipse/pull/2843)
+* Added more descriptive labels for `.ocm`/`.ocb` ZIP compression. [ChemClipse#2840](https://github.com/eclipse-chemclipse/chemclipse/pull/2840)
+* Added ranges to the `Ion Remover` settings syntax. [ChemClipse#2837](https://github.com/eclipse-chemclipse/chemclipse/pull/2837)
+* Disabled `Activate log on new error` in Error Log by default. [OpenChrom#816](https://github.com/OpenChrom/openchrom/pull/816)
+
 ## 1.6.12
 * Remove EclipseSupplierFileIdentifier [ChemClipse#2836](https://github.com/eclipse-chemclipse/chemclipse/pull/2836)
 
