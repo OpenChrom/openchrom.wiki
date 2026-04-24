@@ -1,4 +1,20 @@
 # 1.6
+## 1.6.14
+* Added a Thermo Chromeleon SFD plug-in for HPLC-DAD chromatograms. [OpenChrom#823](https://github.com/OpenChrom/openchrom/pull/823)
+* Added a Shimadzu GCD plug-in for GC-MS chromatograms.
+* Added support for folders with databases in Peak File Identifier. [ChemClipse#2858](https://github.com/eclipse-chemclipse/chemclipse/pull/2858)
+* Added a non-lazy loading Data Explorer option. [ChemClipse#2850](https://github.com/eclipse-chemclipse/chemclipse/pull/2850) [ChemClipse#2855](https://github.com/eclipse-chemclipse/chemclipse/pull/2855)
+* Added pCorr matrix calculation in OPLS (for S-Plot) [ChemClipse#2853](https://github.com/eclipse-chemclipse/chemclipse/pull/2853)
+* Added confirmation button hotkey to manual peak detector and moved documentation to HTML help. [ChemClipse#2844](https://github.com/eclipse-chemclipse/chemclipse/pull/2844)
+* Fixed Delete Peaks not deleting peaks with empty targets when removing unidentified. [ChemClipse#2859](https://github.com/eclipse-chemclipse/chemclipse/pull/2859)
+* Fixed missing HTML help context. [ChemClipse#2848](https://github.com/eclipse-chemclipse/chemclipse/issues/2848)
+* Fixed Peak Traces part not unloading data on chromatogram close. [ChemClipse#2846](https://github.com/eclipse-chemclipse/chemclipse/pull/2846)
+* Fixed :black_circle: black image export from charts. [SWTChart#569](https://github.com/eclipse-swtchart/swtchart/pull/569)
+* Removed chromatogram editor pre-loading all `.ocm` files. [ChemClipse#2845](https://github.com/eclipse-chemclipse/chemclipse/pull/2845) [ChemClipse#2849](https://github.com/eclipse-chemclipse/chemclipse/issues/2849)
+* Removed unused preference pages. [OpenChrom#820](https://github.com/OpenChrom/openchrom/pull/820)
+* Removed preferences with chart titles. Now handled by localization. [ChemClipse#2857](https://github.com/eclipse-chemclipse/chemclipse/pull/2857)
+* Removed AMDIS calibration auto loader by default. [ChemClipse#2847](https://github.com/eclipse-chemclipse/chemclipse/pull/2847) [ChemClipse#2842](https://github.com/eclipse-chemclipse/chemclipse/pull/2842)
+
 ## 1.6.13
 * Added rebindable hotkeys for `Targets` list. [ChemClipse#2843](https://github.com/eclipse-chemclipse/chemclipse/pull/2843)
 * Added more descriptive labels for `.ocm`/`.ocb` ZIP compression. [ChemClipse#2840](https://github.com/eclipse-chemclipse/chemclipse/pull/2840)
