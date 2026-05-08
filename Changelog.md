@@ -1,4 +1,27 @@
 # 1.6
+## 1.6.15
+* Add Axcend *.axr converter [OpenChrom#827](https://github.com/OpenChrom/openchrom/pull/827)
+* Implement in-place update [OpenChrom#826](https://github.com/OpenChrom/openchrom/pull/826)
+* Add reader for TOFWERK ecTOF *.h5 [OpenChrom#825](https://github.com/OpenChrom/openchrom/pull/825)
+* Add update.openchrom.net p2 repo to product file [OpenChrom#824](https://github.com/OpenChrom/openchrom/pull/824)
+* Update target platform to Apache HTTP components 5 [ChemClipse#2878](https://github.com/eclipse-chemclipse/chemclipse/pull/2878)
+* Use perspective localized label in Perspective switcher [ChemClipse#2877](https://github.com/eclipse-chemclipse/chemclipse/pull/2877)
+* Convert PluginStartup IStartup to e4 Addon in Application.e4xmi [ChemClipse#2876](https://github.com/eclipse-chemclipse/chemclipse/pull/2876)
+* Remove DisplayException [ChemClipse#2875](https://github.com/eclipse-chemclipse/chemclipse/pull/2875)
+* Open view using EPartService in ProcessingInfoPartSupport [ChemClipse#2874](https://github.com/eclipse-chemclipse/chemclipse/pull/2874)
+* Remove redundant parent interface [ChemClipse#2873](https://github.com/eclipse-chemclipse/chemclipse/pull/2873)
+* Move code styles and dictionary at top level [ChemClipse#2870](https://github.com/eclipse-chemclipse/chemclipse/pull/2870)
+* Take care that the Shell is not null. [ChemClipse#2869](https://github.com/eclipse-chemclipse/chemclipse/pull/2869)
+* Improve SWTEditor [ChemClipse#2868](https://github.com/eclipse-chemclipse/chemclipse/pull/2868)
+* Fix unused params in swt html editor [ChemClipse#2867](https://github.com/eclipse-chemclipse/chemclipse/pull/2867)
+* Allow cancel for chromatogram import [ChemClipse#2866](https://github.com/eclipse-chemclipse/chemclipse/pull/2866)
+* Don't disable .ocb compression by default in process methods [ChemClipse#2865](https://github.com/eclipse-chemclipse/chemclipse/pull/2865)
+* Allow 0 number of low/high pass to enable skipping the filter optionally [ChemClipse#2864](https://github.com/eclipse-chemclipse/chemclipse/pull/2864)
+* Fix screenshot on Windows [ChemClipse#2863](https://github.com/eclipse-chemclipse/chemclipse/pull/2863)
+* Stop using EnhancedCombo and EnhancedComboViewer [ChemClipse#2860](https://github.com/eclipse-chemclipse/chemclipse/pull/2860)
+* Delete also peaks that have only blank targets, seen as unidentified. [ChemClipse#2859](https://github.com/eclipse-chemclipse/chemclipse/pull/2859)
+* Add a spider and radar chart support and demo [SWTChart#575](https://github.com/eclipse-swtchart/swtchart/pull/575)
+
 ## 1.6.14
 * Added a Thermo Chromeleon SFD plug-in for HPLC-DAD chromatograms. [OpenChrom#823](https://github.com/OpenChrom/openchrom/pull/823)
 * Added a Shimadzu GCD plug-in for GC-MS chromatograms.
