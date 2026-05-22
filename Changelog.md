@@ -1,4 +1,18 @@
 # 1.6
+## 1.6.17
+* Get multiple deconvolution services [OpenChrom#845](https://github.com/OpenChrom/openchrom/pull/845)
+* Switch to a faster CDN for Eclipse downloads [OpenChrom#844](https://github.com/OpenChrom/openchrom/pull/844)
+* PGP sign product repository too [OpenChrom#839](https://github.com/OpenChrom/openchrom/pull/839)
+* Update pdfbox to 3.0.7 [OpenChrom#838](https://github.com/OpenChrom/openchrom/pull/838)
+* Various javadoc fixes [ChemClipse#2907](https://github.com/eclipse-chemclipse/chemclipse/pull/2907)
+* Add a service to resolve database UUIDs [ChemClipse#2905](https://github.com/eclipse-chemclipse/chemclipse/pull/2905)
+* Set the import/export converter to optional in the extension point. [ChemClipse#2904](https://github.com/eclipse-chemclipse/chemclipse/pull/2904)
+* Fix ArrayIndexOutOfBoundsException in peak penalty chart. [ChemClipse#2903](https://github.com/eclipse-chemclipse/chemclipse/pull/2903)
+* Feature, Save and Load PCA Evaluation [ChemClipse#2902](https://github.com/eclipse-chemclipse/chemclipse/pull/2902)
+* Migrate pdfbox to 3.0.7 [ChemClipse#2901](https://github.com/eclipse-chemclipse/chemclipse/pull/2901)
+* Remove macOS dark mode detection workaround [ChemClipse#2900](https://github.com/eclipse-chemclipse/chemclipse/pull/2900)
+* PCA, implement punishment factors for Cosine Similarity Filter [ChemClipse#2899](https://github.com/eclipse-chemclipse/chemclipse/pull/2899)
+
 ## 1.6.16
 * Add template detector support for auto adjust ranges and criteria. [OpenChrom#836](https://github.com/OpenChrom/openchrom/pull/836)
 * Add static method to get all available AnalysisSegmentServices [OpenChrom#835](https://github.com/OpenChrom/openchrom/pull/835)
