@@ -1,4 +1,14 @@
 # 1.6
+## 1.6.18
+* Added AMDIS (embedded) [OpenChrom#849](https://github.com/OpenChrom/openchrom/pull/849)
+* Added cancellation to plugin installer. [OpenChrom#853](https://github.com/OpenChrom/openchrom/pull/853)
+* Added Thermo Chromeleon `*.cmbx` plugin. [OpenChrom#854](https://github.com/OpenChrom/openchrom/pull/854)
+* Added MassLynx HPLC-DAD `*.dat` plugin. [OpenChrom#855](https://github.com/OpenChrom/openchrom/pull/855)
+* Added column default option when running a RI search. [ChemClipse#2915](https://github.com/eclipse-chemclipse/chemclipse/pull/2915)
+* Added Targets table column show/hide options. [ChemClipse#2912](https://github.com/eclipse-chemclipse/chemclipse/pull/2912)
+* Fixed file container in Data Explorer. [ChemClipse#2917](https://github.com/eclipse-chemclipse/chemclipse/pull/2917)
+* Fixed data unloading in Comparison Scan. [ChemClipse#2916](https://github.com/eclipse-chemclipse/chemclipse/pull/2916)
+
 ## 1.6.17
 * Get multiple deconvolution services [OpenChrom#845](https://github.com/OpenChrom/openchrom/pull/845)
 * Switch to a faster CDN for Eclipse downloads [OpenChrom#844](https://github.com/OpenChrom/openchrom/pull/844)
