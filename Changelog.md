@@ -1,4 +1,21 @@
 # 1.6
+## 1.6.20
+* Fix typo in preference page and adjust menu icon package name. [OpenChrom#872](https://github.com/OpenChrom/openchrom/pull/872)
+* Validate new assigner references on internal standard and identifier. [OpenChrom#871](https://github.com/OpenChrom/openchrom/pull/871)
+* Prevent that the dialog is closed if ok is pressed in search text field. [ChemClipse#2949](https://github.com/eclipse-chemclipse/chemclipse/pull/2949)
+* Dynamically edit the ComboSettingsProperty, by default edit=false [ChemClipse#2948](https://github.com/eclipse-chemclipse/chemclipse/pull/2948)
+* Add proposals to the StringSettingsProperty to enable auto complete. [ChemClipse#2947](https://github.com/eclipse-chemclipse/chemclipse/pull/2947)
+* Add support for indexed MzML [ChemClipse#2946](https://github.com/eclipse-chemclipse/chemclipse/pull/2946)
+* Ensure that high/low pass peaks filter option '0' deletes all peaks. [ChemClipse#2945](https://github.com/eclipse-chemclipse/chemclipse/pull/2945)
+* Do not fail on password protected zips [ChemClipse#2944](https://github.com/eclipse-chemclipse/chemclipse/pull/2944)
+* Fix SWT Resource was not properly disposed exception. [ChemClipse#2943](https://github.com/eclipse-chemclipse/chemclipse/pull/2943)
+* Reset perspective on e4 model [ChemClipse#2942](https://github.com/eclipse-chemclipse/chemclipse/pull/2942)
+* Add Sample Name, Operator, Instrument and Tags as file name placeholder. [ChemClipse#2941](https://github.com/eclipse-chemclipse/chemclipse/pull/2941)
+* Document the data explorer icons [ChemClipse#2940](https://github.com/eclipse-chemclipse/chemclipse/pull/2940)
+* Fix delete targets not updating properly [ChemClipse#2939](https://github.com/eclipse-chemclipse/chemclipse/pull/2939)
+* Harmonize compression support and add experimental slicer support. [SWTChart#596](https://github.com/eclipse-swtchart/swtchart/pull/596)
+* Add experimental fast Bresenham line series drawing algorithm option. [SWTChart#595](https://github.com/eclipse-swtchart/swtchart/pull/595)
+
 ## 1.6.19
 * Remove not needed setText("") [OpenChrom#869](https://github.com/OpenChrom/openchrom/pull/869)
 * Prevent assertion problems in EditingSupport instances [OpenChrom#868](https://github.com/OpenChrom/openchrom/pull/868)
