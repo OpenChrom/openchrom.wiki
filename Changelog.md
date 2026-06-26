@@ -1,4 +1,11 @@
 # 1.6
+## 1.6.21
+* Review and fix to parse column information harmonized. [ChemClipse#2954](https://github.com/eclipse-chemclipse/chemclipse/pull/2954)
+* Add total signal min/max information. [ChemClipse#2953](https://github.com/eclipse-chemclipse/chemclipse/pull/2953)
+* Merge mzML PDA and MS chromatogram readers [ChemClipse#2952](https://github.com/eclipse-chemclipse/chemclipse/pull/2952)
+* Fix Data Explorer ignoring the user selected import supplier [ChemClipse#2951](https://github.com/eclipse-chemclipse/chemclipse/pull/2951)
+* SVG Export - crop the export when series are outside the bounding box. [SWTChart#598](https://github.com/eclipse-swtchart/swtchart/pull/598)
+
 ## 1.6.20
 * Fix typo in preference page and adjust menu icon package name. [OpenChrom#872](https://github.com/OpenChrom/openchrom/pull/872)
 * Validate new assigner references on internal standard and identifier. [OpenChrom#871](https://github.com/OpenChrom/openchrom/pull/871)
