@@ -1,4 +1,15 @@
 # 1.6
+## 1.6.22
+* Added the Advion UV/DAD `.datx` import converter.
+* Added option to select the position directive for identifier export. [OpenChrom#874](https://github.com/OpenChrom/openchrom/pull/874)
+* Added a button to manually create a new mass spectrum library entry. [ChemClipse#2964](https://github.com/eclipse-chemclipse/chemclipse/pull/2964)
+* Added support to merge selected mass spectra from the library list. [ChemClipse#2962](https://github.com/eclipse-chemclipse/chemclipse/pull/2962)
+* Added a dialog to display the mass spectrum and let the user modify it. [ChemClipse#2961](https://github.com/eclipse-chemclipse/chemclipse/pull/2961)
+* Added an option to show the flavor markers and enable to modify them. [ChemClipse#2960](https://github.com/eclipse-chemclipse/chemclipse/pull/2960)
+* Added a library editor tab item to show and edit the column indices. [ChemClipse#2959](https://github.com/eclipse-chemclipse/chemclipse/pull/2959)
+* Fixed a crash when opening a chromatogram with no explicit converter requested. [ChemClipse#2958](https://github.com/eclipse-chemclipse/chemclipse/pull/2958)
+* Removed unnecessary operating calls for performance increase. [ChemClipse#2957](https://github.com/eclipse-chemclipse/chemclipse/pull/2957)
+
 ## 1.6.21
 * Review and fix to parse column information harmonized. [ChemClipse#2954](https://github.com/eclipse-chemclipse/chemclipse/pull/2954)
 * Add total signal min/max information. [ChemClipse#2953](https://github.com/eclipse-chemclipse/chemclipse/pull/2953)
