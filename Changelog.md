@@ -1,4 +1,22 @@
 # 1.6
+## 1.6.23
+* Added axis settings to the scan chart. [ChemClipse#2967](https://github.com/eclipse-chemclipse/chemclipse/pull/2967)
+* Added settings to the chromatogram heatmap. [ChemClipse#2965](https://github.com/eclipse-chemclipse/chemclipse/pull/2965)
+* Added multiple selections to select view. [ChemClipse#2969](https://github.com/eclipse-chemclipse/chemclipse/pull/2969)
+* Added unique names to the view selection. [ChemClipse#2979](https://github.com/eclipse-chemclipse/chemclipse/pull/2979)
+* Added minor performance improvements. [ChemClipse#2973](https://github.com/eclipse-chemclipse/chemclipse/pull/2973)
+* Added a graphical chart to the subtract mass spectrum filter settings. [ChemClipse#2976](https://github.com/eclipse-chemclipse/chemclipse/pull/2976)
+* Added modifying CAS numbers via the library editor. [ChemClipse#2982](https://github.com/eclipse-chemclipse/chemclipse/pull/2982)
+* Added a button to only show duplicates in the library editor. [ChemClipse#2983](https://github.com/eclipse-chemclipse/chemclipse/pull/2983)
+* Fixed intensity graph background color in light mode. [ChemClipse#2966](https://github.com/eclipse-chemclipse/chemclipse/pull/2966)
+* Fixed centering on retention index label. [ChemClipse#2968](https://github.com/eclipse-chemclipse/chemclipse/pull/2968) [SWTChart#599](https://github.com/eclipse-swtchart/swtchart/pull/599)
+* Fixed mass spectra database not marked for saving after editing. [ChemClipse#2970](https://github.com/eclipse-chemclipse/chemclipse/pull/2970)
+* Fixed MS1 ions storing empty MSn ion transitions. [ChemClipse#2963](https://github.com/eclipse-chemclipse/chemclipse/pull/2963)
+* Fixed checks failing for maximum CAS number. [ChemClipse#2974](https://github.com/eclipse-chemclipse/chemclipse/pull/2974)
+* Fixed ion comparison on non-nominalized spectra. [ChemClipse#2977](https://github.com/eclipse-chemclipse/chemclipse/pull/2977)
+* Fixed duplicate preference pages in the settings button. [ChemClipse#2980](https://github.com/eclipse-chemclipse/chemclipse/pull/2980)
+* Fixed database editor still showing as to be safed after successful export. [ChemClipse#2981](https://github.com/eclipse-chemclipse/chemclipse/pull/2981)
+
 ## 1.6.22
 * Added the Advion UV/DAD `.datx` import converter.
 * Added option to select the position directive for identifier export. [OpenChrom#874](https://github.com/OpenChrom/openchrom/pull/874)
