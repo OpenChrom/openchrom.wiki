@@ -15,7 +15,7 @@
 * Fixed checks failing for maximum CAS number. [ChemClipse#2974](https://github.com/eclipse-chemclipse/chemclipse/pull/2974)
 * Fixed ion comparison on non-nominalized spectra. [ChemClipse#2977](https://github.com/eclipse-chemclipse/chemclipse/pull/2977)
 * Fixed duplicate preference pages in the settings button. [ChemClipse#2980](https://github.com/eclipse-chemclipse/chemclipse/pull/2980)
-* Fixed database editor still showing as to be safed after successful export. [ChemClipse#2981](https://github.com/eclipse-chemclipse/chemclipse/pull/2981)
+* Fixed database editor still showing as to be saved after successful export and <kbd>CTRL</kbd>+<kbd>S</kbd> not working. [ChemClipse#2981](https://github.com/eclipse-chemclipse/chemclipse/pull/2981)
 
 ## 1.6.22
 * Added the Advion UV/DAD `.datx` import converter.
