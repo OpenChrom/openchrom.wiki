@@ -1,4 +1,11 @@
 # 1.6
+## 1.6.24
+* Added Bruker HyStar HPLC-DAD converter for `.sqlite` files inside `.d` folders. [OpenChrom#886](https://github.com/OpenChrom/openchrom/pull/886/)
+* Fixed a crash when two parsers conflict in file endings. [ChemClipse#2996](https://github.com/eclipse-chemclipse/chemclipse/pull/2996)
+* Fixed LC-MS and HPLC-DAD not exporting into one mzML. [ChemClipse#2993](https://github.com/eclipse-chemclipse/chemclipse/pull/2993)
+* Fixed no progress bar showing when loading scan proxies. [ChemClipse#2988](https://github.com/eclipse-chemclipse/chemclipse/pull/2988)
+* Fixed performance problems with LC-MS profile scans with many ions. [ChemClipse#2985](https://github.com/eclipse-chemclipse/chemclipse/pull/2985)
+
 ## 1.6.23
 * Added axis settings to the scan chart. [ChemClipse#2967](https://github.com/eclipse-chemclipse/chemclipse/pull/2967)
 * Added settings to the chromatogram heatmap. [ChemClipse#2965](https://github.com/eclipse-chemclipse/chemclipse/pull/2965)
