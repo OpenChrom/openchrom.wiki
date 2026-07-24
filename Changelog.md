@@ -1,4 +1,14 @@
 # 1.6
+## 1.6.25
+* Added initial support for HP ChemServer. [OpenChrom#888](https://github.com/OpenChrom/openchrom/pull/888)
+* Added configurable axis for GC-FID and HPLC-DAD scan chart. [ChemClipse#3009](https://github.com/eclipse-chemclipse/chemclipse/pull/3009)
+* Added <kbd>key</kbd> styling to HTML help. [ChemClipse#3005](https://github.com/eclipse-chemclipse/chemclipse/pull/3005)
+* Added an editor hotkey <kbd>CTRL</kbd> <kbd>↓</kbd>/<kbd>↑</kbd> for next/previous peak. [ChemClipse#3004](https://github.com/eclipse-chemclipse/chemclipse/pull/3004)
+* Added an addtional column :vertical_traffic_light: for match quality in peak/scan list. [ChemClipse#3001](https://github.com/eclipse-chemclipse/chemclipse/pull/3001)
+* Added configurable axis to peak charts. [ChemClipse#3000](https://github.com/eclipse-chemclipse/chemclipse/pull/3000)
+* Fixed scan chart showing too many decimal places for intensity %. [ChemClipse#2967](https://github.com/eclipse-chemclipse/chemclipse/pull/2967)
+* Added configurable axis to comparison/subtract/combined scan and scan browse. [ChemClipse#2999](https://github.com/eclipse-chemclipse/chemclipse/pull/2999)
+
 ## 1.6.24
 * Added Bruker HyStar HPLC-DAD converter for `.sqlite` files inside `.d` folders. [OpenChrom#886](https://github.com/OpenChrom/openchrom/pull/886/)
 * Fixed a crash when two parsers conflict in file endings. [ChemClipse#2996](https://github.com/eclipse-chemclipse/chemclipse/pull/2996)
