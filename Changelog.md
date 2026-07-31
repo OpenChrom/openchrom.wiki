@@ -1,4 +1,11 @@
 # 1.6
+## 1.6.26
+* Added cleaner MALDI-TOF MS axis labels. [SWTChart#601](https://github.com/eclipse-swtchart/swtchart/pull/601) [ChemClipse#3019](https://github.com/eclipse-chemclipse/chemclipse/pull/3019)
+* Added <kbd>F5</kbd> as a hotkey to refresh Data Explorer. [ChemClipse#3012](https://github.com/eclipse-chemclipse/chemclipse/pull/3012)
+* Fixed a crash when S/N was missing from an mMass `.msd` file. [ChemClipse#3018](https://github.com/eclipse-chemclipse/chemclipse/pull/3018)
+* Fixed target markers missing when a peak was cut on top. [ChemClipse#3016](https://github.com/eclipse-chemclipse/chemclipse/pull/3016)
+* Fixed a crash when data files contain XML characters displayed in UI. [ChemClipse#3014](https://github.com/eclipse-chemclipse/chemclipse/pull/3014)
+
 ## 1.6.25
 * Added initial support for HP ChemServer. [OpenChrom#888](https://github.com/OpenChrom/openchrom/pull/888)
 * Added configurable axis for GC-FID and HPLC-DAD scan chart. [ChemClipse#3009](https://github.com/eclipse-chemclipse/chemclipse/pull/3009)
