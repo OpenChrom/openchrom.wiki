@@ -1,4 +1,23 @@
 # 1.6
+## 1.6.27
+* Use generic IMarkedTraces now. [OpenChrom#893](https://github.com/OpenChrom/openchrom/pull/893)
+* Annotate the default time zone [OpenChrom#892](https://github.com/OpenChrom/openchrom/pull/892)
+* Update NetCDF to 5.10.0 [OpenChrom#891](https://github.com/OpenChrom/openchrom/pull/891)
+* Test CDF metadata [OpenChrom#890](https://github.com/OpenChrom/openchrom/pull/890)
+* Fix volatile application name [OpenChrom#889](https://github.com/OpenChrom/openchrom/pull/889)
+* Update the library entries by importing data from an Excel sheet. [ChemClipse#3031](https://github.com/eclipse-chemclipse/chemclipse/pull/3031)
+* Additionally allow to add a penalty if the reference value is zero. [ChemClipse#3030](https://github.com/eclipse-chemclipse/chemclipse/pull/3030)
+* Remove PartListenerAdapter [ChemClipse#3029](https://github.com/eclipse-chemclipse/chemclipse/pull/3029)
+* Remove ChromatogramEditor3x as it is not needed any longer. [ChemClipse#3028](https://github.com/eclipse-chemclipse/chemclipse/pull/3028)
+* Some warning fixes [ChemClipse#3027](https://github.com/eclipse-chemclipse/chemclipse/pull/3027)
+* Improve database entries merge support and move this to model bundle. [ChemClipse#3026](https://github.com/eclipse-chemclipse/chemclipse/pull/3026)
+* Remove unnecessary org.eclipse.ui dependencies [ChemClipse#3025](https://github.com/eclipse-chemclipse/chemclipse/pull/3025)
+* Update eclipse-jarsigner-plugin to 1.5.7 [ChemClipse#3024](https://github.com/eclipse-chemclipse/chemclipse/pull/3024)
+* Use generic MarkedTraces instead of MarkedIons or MarkedWavelengths. [ChemClipse#3023](https://github.com/eclipse-chemclipse/chemclipse/pull/3023)
+* Add an option to remove invalid CAS number from the library entries. [ChemClipse#3022](https://github.com/eclipse-chemclipse/chemclipse/pull/3022)
+* Additionally check if the database converter supports import/export. [ChemClipse#3021](https://github.com/eclipse-chemclipse/chemclipse/pull/3021)
+* Fix remove empty scans deleting the whole chromatogram when dealing with scan proxies [ChemClipse#3020](https://github.com/eclipse-chemclipse/chemclipse/pull/3020)
+
 ## 1.6.26
 * Added cleaner MALDI-TOF MS axis labels. [SWTChart#601](https://github.com/eclipse-swtchart/swtchart/pull/601) [ChemClipse#3019](https://github.com/eclipse-chemclipse/chemclipse/pull/3019)
 * Added <kbd>F5</kbd> as a hotkey to refresh Data Explorer. [ChemClipse#3012](https://github.com/eclipse-chemclipse/chemclipse/pull/3012)
