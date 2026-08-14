@@ -1,4 +1,17 @@
 # 1.6
+## 1.6.28
+* Display a better error message when plug-in installation fails. [OpenChrom#894](https://github.com/OpenChrom/openchrom/pull/894)
+* Harden XML-based converters against external document embedding. [OpenChrom#895](https://github.com/OpenChrom/openchrom/pull/895) [ChemClipse#3034](https://github.com/eclipse-chemclipse/chemclipse/pull/3034)
+* Harden Data Explorer against `.zip` files with relative paths. [ChemClipse#3035](https://github.com/eclipse-chemclipse/chemclipse/pull/3035)
+* Fixed a crash in mzML parsing. [ChemClipse#3042](https://github.com/eclipse-chemclipse/chemclipse/pull/3042)
+* Fixed a crash in mzXML parsing and read operator. [ChemClipse#3041](https://github.com/eclipse-chemclipse/chemclipse/pull/3041)
+* Fixed combo and spinner widgets being to high. [ChemClipse#3040](https://github.com/eclipse-chemclipse/chemclipse/pull/3040)
+* Fixed column indices not updating when clicking a target. [ChemClipse#3039](https://github.com/eclipse-chemclipse/chemclipse/pull/3039)
+* Added MS Numpress compression for mzML. [ChemClipse#3037](https://github.com/eclipse-chemclipse/chemclipse/pull/3037)
+* Added formula, SMILES, InChI and reference for duplicate detection [ChemClipse#3033](https://github.com/eclipse-chemclipse/chemclipse/pull/3033)
+* Added a dialog to remove invalid CAS from mass spectral libraries. [ChemClipse#3032](https://github.com/eclipse-chemclipse/chemclipse/pull/3032)
+* Removed several MS preferences that are no longer relevant. [ChemClipse#3036](https://github.com/eclipse-chemclipse/chemclipse/pull/3036)
+
 ## 1.6.27
 * Use generic IMarkedTraces now. [OpenChrom#893](https://github.com/OpenChrom/openchrom/pull/893)
 * Annotate the default time zone [OpenChrom#892](https://github.com/OpenChrom/openchrom/pull/892)
