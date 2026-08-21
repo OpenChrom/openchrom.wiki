@@ -1,4 +1,18 @@
 # 1.6
+## 1.6.29
+* Added a connector for MabritecCentral for bacterial identification using MALDI-TOF MS. [OpenChrom#905](https://github.com/OpenChrom/openchrom/pull/905) [ChemClipse#3049](https://github.com/eclipse-chemclipse/chemclipse/pull/3049)
+* Added a numeric taxonomic ID for BLAST hit results. [ChemClipse#3061](https://github.com/eclipse-chemclipse/chemclipse/pull/3061)
+* Added Entrez based queries to filter web BLAST results. [ChemClipse#3059](https://github.com/eclipse-chemclipse/chemclipse/pull/3059)
+* Added megablast as the new default algorithm for DNA alignment. [ChemClipse#3054](https://github.com/eclipse-chemclipse/chemclipse/pull/3054)
+* Added the BLAST executable and database paths to system preferences. [ChemClipse#3051](https://github.com/eclipse-chemclipse/chemclipse/pull/3051)
+* Added a simple peak picker for MALDI-TOF MS. [ChemClipse#3048](https://github.com/eclipse-chemclipse/chemclipse/pull/3048)
+* Added configurable MALDI-TOF MS chart compression. [ChemClipse#3047](https://github.com/eclipse-chemclipse/chemclipse/pull/3047)
+* Added MALDI-TOF MS noise estimation: median and LOESS smoothing. [ChemClipse#3046](https://github.com/eclipse-chemclipse/chemclipse/pull/3046)
+* Fixed large local BLAST database queries consuming a lot of RAM. [ChemClipse#3056](https://github.com/eclipse-chemclipse/chemclipse/pull/3056)
+* Fixed performance with multiple/large `.gaml`, `.mzData`, `.mzXML`, `.mzML` files in Data Explorer. [OpenChrom#903](https://github.com/OpenChrom/openchrom/pull/903), [ChemClipse#3053](https://github.com/eclipse-chemclipse/chemclipse/pull/3053)
+* Fixed indexed mzML without TIC being displayed as empty chromatograms. [ChemClipse#3055](https://github.com/eclipse-chemclipse/chemclipse/pull/3055)
+* Fixed a crash when reading BLAST XML v1. [ChemClipse#3050](https://github.com/eclipse-chemclipse/chemclipse/pull/3050)
+
 ## 1.6.28
 * Display a better error message when plug-in installation fails. [OpenChrom#894](https://github.com/OpenChrom/openchrom/pull/894)
 * Harden XML-based converters against external document embedding. [OpenChrom#895](https://github.com/OpenChrom/openchrom/pull/895) [ChemClipse#3034](https://github.com/eclipse-chemclipse/chemclipse/pull/3034)
