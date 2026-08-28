@@ -1,4 +1,17 @@
 # 1.6
+## 1.6.30
+* Added support for Windows on ARM64. [ChemClipse#3062](https://github.com/eclipse-chemclipse/chemclipse/pull/3062)
+* Added per-wavelength nucleotide-labeled charts for electropherograms. [OpenChrom#910](https://github.com/OpenChrom/openchrom/pull/910) [ChemClipse#3064](https://github.com/eclipse-chemclipse/chemclipse/pull/3064)
+* Added NCBI taxonomy ID and GenBank accession. [ChemClipse#3061](https://github.com/eclipse-chemclipse/chemclipse/pull/3061) [ChemClipse#3066](https://github.com/eclipse-chemclipse/chemclipse/pull/3066)
+* Added support for BLAST matching or single percentage score metrics. [ChemClipse#3067](https://github.com/eclipse-chemclipse/chemclipse/pull/3067) [ChemClipse#3071](https://github.com/eclipse-chemclipse/chemclipse/pull/3071)
+* Added a TopHat baseline subtractor. [ChemClipse#3065](https://github.com/eclipse-chemclipse/chemclipse/pull/3065)
+* Added a Lower Convex Hull Baseline subtractor. [ChemClipse#3077](https://github.com/eclipse-chemclipse/chemclipse/pull/3077)
+* Added auto-detection for local BLAST databases. [ChemClipse#3069](https://github.com/eclipse-chemclipse/chemclipse/pull/3069)
+* Fixed too many results after local BLAST per volume queries. [ChemClipse#3068](https://github.com/eclipse-chemclipse/chemclipse/pull/3068)
+* Fixed chromatogram colors not matching nucleobases. [ChemClipse#3070](https://github.com/eclipse-chemclipse/chemclipse/pull/3070)
+* Fixed target not updating after mass spectrum identification. [ChemClipse#3075](https://github.com/eclipse-chemclipse/chemclipse/pull/3075)
+* Fixed undo for deleting a peak from the peak list. [ChemClipse#3076](https://github.com/eclipse-chemclipse/chemclipse/pull/3076)
+
 ## 1.6.29
 * Added a connector for MabritecCentral for bacterial identification using MALDI-TOF MS. [OpenChrom#905](https://github.com/OpenChrom/openchrom/pull/905) [ChemClipse#3049](https://github.com/eclipse-chemclipse/chemclipse/pull/3049)
 * Added a numeric taxonomic ID for BLAST hit results. [ChemClipse#3061](https://github.com/eclipse-chemclipse/chemclipse/pull/3061)
