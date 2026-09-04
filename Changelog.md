@@ -1,4 +1,24 @@
 # 1.6
+## 1.6.31
+* Added a ZTR electropherogram parser. [ChemClipse#3081](https://github.com/eclipse-chemclipse/chemclipse/pull/3081)
+* Added a :x: delete peak button to the mass spectrum list. [ChemClipse#3084](https://github.com/eclipse-chemclipse/chemclipse/pull/3084)
+* Added a regular expression wizard to import MS library metadata. [ChemClipse#3085](https://github.com/eclipse-chemclipse/chemclipse/pull/3085)
+* Added Lower Convex Hull and TopHat baseline detectors for chromatograms. [ChemClipse#3093](https://github.com/eclipse-chemclipse/chemclipse/pull/3093)
+* Added feedback message when applying empty baselines. [ChemClipse#3094](https://github.com/eclipse-chemclipse/chemclipse/pull/3094)
+* Added support for the MACE `*.mspec` mass spectrum database format. [ChemClipse#3095](https://github.com/eclipse-chemclipse/chemclipse/pull/3095) [ChemClipse#3097](https://github.com/eclipse-chemclipse/chemclipse/pull/3097)
+* Added detector type to the quantitation report. [ChemClipse#3101](https://github.com/eclipse-chemclipse/chemclipse/pull/3101)
+* Added tabs for text fields in MS library metadata. [ChemClipse#3096](https://github.com/eclipse-chemclipse/chemclipse/pull/3096)
+* Added a setting to disable target markers [ChemClipse#3102](https://github.com/eclipse-chemclipse/chemclipse/pull/3102) and disable by default [ChemClipse#3107](https://github.com/eclipse-chemclipse/chemclipse/pull/3107)
+* Added nucleotide statistics. [ChemClipse#3089](https://github.com/eclipse-chemclipse/chemclipse/pull/3089)
+* Added a MALDI baseline preview. [ChemClipse#3108](https://github.com/eclipse-chemclipse/chemclipse/pull/3108) [ChemClipse#3109](https://github.com/eclipse-chemclipse/chemclipse/pull/3109) [ChemClipse#3110](https://github.com/eclipse-chemclipse/chemclipse/pull/3110)
+* Fixed performance of MALDI-TOF MS charting. [ChemClipse#3079](https://github.com/eclipse-chemclipse/chemclipse/pull/3079), [ChemClipse#3080](https://github.com/eclipse-chemclipse/chemclipse/pull/3080)
+* Fixed gaps of unknown length `-` being reported for unknown nucleobases `N`. [ChemClipse#3082](https://github.com/eclipse-chemclipse/chemclipse/pull/3082) [ChemClipse#](https://github.com/eclipse-chemclipse/chemclipse/pull/3098)
+* Fixed set verified target :ballot_box_with_check: checkbox not being editable. [ChemClipse#3087](https://github.com/eclipse-chemclipse/chemclipse/pull/3087)
+* Fixed the findings edit box discarding style. [ChemClipse#3088](https://github.com/eclipse-chemclipse/chemclipse/pull/3088)
+* Fixed identified scans not being displayed in chromatograms. [ChemClipse#3090](https://github.com/eclipse-chemclipse/chemclipse/pull/3090) [#](https://github.com/eclipse-chemclipse/chemclipse/pull/3092)
+* Fixed mzData from CompassXport not being shown in Data Explorer. [ChemClipse#3104](https://github.com/eclipse-chemclipse/chemclipse/pull/3104)
+* Fixed `.ab1` phred scores always counting as bad result. [OpenChrom#911](https://github.com/OpenChrom/openchrom/pull/911)
+
 ## 1.6.30
 * Added support for Windows on ARM64. [ChemClipse#3062](https://github.com/eclipse-chemclipse/chemclipse/pull/3062)
 * Added per-wavelength nucleotide-labeled charts for electropherograms. [OpenChrom#910](https://github.com/OpenChrom/openchrom/pull/910) [ChemClipse#3064](https://github.com/eclipse-chemclipse/chemclipse/pull/3064)
