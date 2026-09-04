@@ -12,10 +12,10 @@
 * Added nucleotide statistics. [ChemClipse#3089](https://github.com/eclipse-chemclipse/chemclipse/pull/3089)
 * Added a MALDI baseline preview. [ChemClipse#3108](https://github.com/eclipse-chemclipse/chemclipse/pull/3108) [ChemClipse#3109](https://github.com/eclipse-chemclipse/chemclipse/pull/3109) [ChemClipse#3110](https://github.com/eclipse-chemclipse/chemclipse/pull/3110)
 * Fixed performance of MALDI-TOF MS charting. [ChemClipse#3079](https://github.com/eclipse-chemclipse/chemclipse/pull/3079), [ChemClipse#3080](https://github.com/eclipse-chemclipse/chemclipse/pull/3080)
-* Fixed gaps of unknown length `-` being reported for unknown nucleobases `N`. [ChemClipse#3082](https://github.com/eclipse-chemclipse/chemclipse/pull/3082) [ChemClipse#](https://github.com/eclipse-chemclipse/chemclipse/pull/3098)
+* Fixed gaps of unknown length `-` being reported for unknown nucleobases `N`. [ChemClipse#3082](https://github.com/eclipse-chemclipse/chemclipse/pull/3082) [ChemClipse#3098](https://github.com/eclipse-chemclipse/chemclipse/pull/3098)
 * Fixed set verified target :ballot_box_with_check: checkbox not being editable. [ChemClipse#3087](https://github.com/eclipse-chemclipse/chemclipse/pull/3087)
 * Fixed the findings edit box discarding style. [ChemClipse#3088](https://github.com/eclipse-chemclipse/chemclipse/pull/3088)
-* Fixed identified scans not being displayed in chromatograms. [ChemClipse#3090](https://github.com/eclipse-chemclipse/chemclipse/pull/3090) [#](https://github.com/eclipse-chemclipse/chemclipse/pull/3092)
+* Fixed identified scans not being displayed in chromatograms. [ChemClipse#3090](https://github.com/eclipse-chemclipse/chemclipse/pull/3090) [ChemClipse#3092](https://github.com/eclipse-chemclipse/chemclipse/pull/3092)
 * Fixed mzData from CompassXport not being shown in Data Explorer. [ChemClipse#3104](https://github.com/eclipse-chemclipse/chemclipse/pull/3104)
 * Fixed `.ab1` phred scores always counting as bad result. [OpenChrom#911](https://github.com/OpenChrom/openchrom/pull/911)
 
