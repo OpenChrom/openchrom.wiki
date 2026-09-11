@@ -1,4 +1,19 @@
 # 1.6
+## 1.6.32
+* Added more sub menus for for chromatogram and targets preferences. [ChemClipse#3113](https://github.com/eclipse-chemclipse/chemclipse/pull/3113), [ChemClipse#3114](https://github.com/eclipse-chemclipse/chemclipse/pull/3114) [ChemClipse#3118](https://github.com/eclipse-chemclipse/chemclipse/pull/3118) [ChemClipse#3128](https://github.com/eclipse-chemclipse/chemclipse/pull/3128)
+* Added rebindable hotkeys for chromatogram chart. [ChemClipse#3119](https://github.com/eclipse-chemclipse/chemclipse/pull/3119)
+* Added a taxonomy report for BLAST results. [ChemClipse#3126](https://github.com/eclipse-chemclipse/chemclipse/pull/3126)
+* Added a filter for uncultured/environmental in local BLAST. [ChemClipse#3127](https://github.com/eclipse-chemclipse/chemclipse/pull/3127)
+* Fixed a crash related to mouse over tooltips. [SWTChart#616](https://github.com/eclipse-swtchart/swtchart/pull/616)
+* Fixed platform not adhering to default perspective setting. [ChemClipse#3111](https://github.com/eclipse-chemclipse/chemclipse/pull/3111)
+* Fixed default ordering of BLAST results. [ChemClipse#3112](https://github.com/eclipse-chemclipse/chemclipse/pull/3112)
+* Fixed incomplete rendering of zoomed in electropherograms. [ChemClipse#3117](https://github.com/eclipse-chemclipse/chemclipse/pull/3117)
+* Fixed retention index of a mass spectrum not being shown in library editor. [ChemClipse#3121](https://github.com/eclipse-chemclipse/chemclipse/pull/3121/)
+* Fixed a crash when selecting default settings for web and local BLAST. [ChemClipse#3123](https://github.com/eclipse-chemclipse/chemclipse/pull/3123)
+* Fixed a crash when clicking the miscellaneous tab on Windows. [ChemClipse#3125](https://github.com/eclipse-chemclipse/chemclipse/pull/3125)
+* Fixed the :question: help button in plug-in installer not being displayed. [OpenChrom#922](https://github.com/OpenChrom/openchrom/pull/922)
+* Fixed a crash when checking for updates on Windows. [OpenChrom#919](https://github.com/OpenChrom/openchrom/pull/919)
+
 ## 1.6.31
 * Added a ZTR electropherogram parser. [ChemClipse#3081](https://github.com/eclipse-chemclipse/chemclipse/pull/3081)
 * Added a :x: delete peak button to the mass spectrum list. [ChemClipse#3084](https://github.com/eclipse-chemclipse/chemclipse/pull/3084)
