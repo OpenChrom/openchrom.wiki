@@ -1,4 +1,24 @@
 # 1.6
+## 1.6.33
+* Added ABIF metadata: user, instrument, date to header data. [OpenChrom#927](https://github.com/OpenChrom/openchrom/pull/927)
+* Added a new perspective: :dna: Gene Analysis with base caller, targets and sequence. [ChemClipse#3157](https://github.com/eclipse-chemclipse/chemclipse/pull/3157)
+* Added database index from NCBI GenInfo when available. [ChemClipse#3155](https://github.com/eclipse-chemclipse/chemclipse/pull/3155)
+* Added support for ambibiuos nucleobases. [ChemClipse#3133](https://github.com/eclipse-chemclipse/chemclipse/pull/3133)
+* Added a library search to Scan Browse. [ChemClipse#3150](https://github.com/eclipse-chemclipse/chemclipse/pull/3150) [ChemClipse#3154](https://github.com/eclipse-chemclipse/chemclipse/pull/3154)
+* Added current library spectrum as named trace in Chromatogram Overlay. [ChemClipse#3153](https://github.com/eclipse-chemclipse/chemclipse/pull/3153) [ChemClipse#3148](https://github.com/eclipse-chemclipse/chemclipse/pull/3148)
+* Added a new hotkey to cycle targets in chromatogram editor. [ChemClipse#3147](https://github.com/eclipse-chemclipse/chemclipse/pull/3147)
+* Added an electropheromgram editor with proper axis and nucleotide coloring. [ChemClipse#3145](https://github.com/eclipse-chemclipse/chemclipse/pull/3145) [ChemClipse#3156](https://github.com/eclipse-chemclipse/chemclipse/pull/3156) [ChemClipse#3151](https://github.com/eclipse-chemclipse/chemclipse/pull/3151)
+* Added a chromatogram filter to clear analysis segments. [ChemClipse#3138](https://github.com/eclipse-chemclipse/chemclipse/pull/3138)
+* Added a chromatogram filter to slice a chromatogram by peaks/segments. [ChemClipse#3134](https://github.com/eclipse-chemclipse/chemclipse/pull/3134) [ChemClipse#3136](https://github.com/eclipse-chemclipse/chemclipse/pull/3136) [ChemClipse#3137](https://github.com/eclipse-chemclipse/chemclipse/pull/3137) [ChemClipse#3139](https://github.com/eclipse-chemclipse/chemclipse/pull/3139)
+* Added a new hotkey that cycles targets from the chromatogram editor. [ChemClipse#3147](https://github.com/eclipse-chemclipse/chemclipse/pull/3147) [ChemClipse#3152](https://github.com/eclipse-chemclipse/chemclipse/pull/3152)
+* Fixed a crash when drawing an axis position marker without a tick format. [SWTChart#619](https://github.com/eclipse-swtchart/swtchart/pull/619)
+* Fixed a text layout resource leak. [SWTChart#620](https://github.com/eclipse-swtchart/swtchart/pull/620)
+* Fixed MassBank precursor ion not being parsed. [ChemClipse#3149](https://github.com/eclipse-chemclipse/chemclipse/pull/3149)
+* Fixed targets column resetting on layout change. [ChemClipse#3146](https://github.com/eclipse-chemclipse/chemclipse/pull/3146)
+* Fixed a background coloring in Comparison Scan. [ChemClipse#3144](https://github.com/eclipse-chemclipse/chemclipse/pull/3144)
+* Fixed a crash relating to header data tabs initialisation on Windows. [ChemClipse#3142](https://github.com/eclipse-chemclipse/chemclipse/pull/3142)
+* Fixed setting locations and use descriptive labels. [ChemClipse#3131](https://github.com/eclipse-chemclipse/chemclipse/pull/3131) [ChemClipse#3132](https://github.com/eclipse-chemclipse/chemclipse/pull/3132)
+
 ## 1.6.32
 * Added more sub menus for for chromatogram and targets preferences. [ChemClipse#3113](https://github.com/eclipse-chemclipse/chemclipse/pull/3113), [ChemClipse#3114](https://github.com/eclipse-chemclipse/chemclipse/pull/3114) [ChemClipse#3118](https://github.com/eclipse-chemclipse/chemclipse/pull/3118) [ChemClipse#3128](https://github.com/eclipse-chemclipse/chemclipse/pull/3128)
 * Added rebindable hotkeys for chromatogram chart. [ChemClipse#3119](https://github.com/eclipse-chemclipse/chemclipse/pull/3119)
