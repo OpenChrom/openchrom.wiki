@@ -1,4 +1,15 @@
 # 1.6
+## 1.6.34
+* Add ABIF well data to the UI [OpenChrom#929](https://github.com/OpenChrom/openchrom/pull/929)
+* More ABIF metadata [OpenChrom#928](https://github.com/OpenChrom/openchrom/pull/928)
+* Repaint the plot area while the PCA selection is dragged [ChemClipse#3163](https://github.com/eclipse-chemclipse/chemclipse/pull/3163)
+* Repaint the plot area when the hovered time range is updated [ChemClipse#3162](https://github.com/eclipse-chemclipse/chemclipse/pull/3162)
+* Fix a crash when the MS database does not define spectrum type [ChemClipse#3161](https://github.com/eclipse-chemclipse/chemclipse/pull/3161)
+* Add an option to handle the TandemMS daughter ion separately on nominal [ChemClipse#3160](https://github.com/eclipse-chemclipse/chemclipse/pull/3160)
+* Validate the project name before asking the workspace root [ChemClipse#3159](https://github.com/eclipse-chemclipse/chemclipse/pull/3159)
+* Reset the perspectives which are hidden on startup [ChemClipse#3158](https://github.com/eclipse-chemclipse/chemclipse/pull/3158)
+* Repaint on mouse move only while a position marker is drawn [SWTChart#621](https://github.com/eclipse-swtchart/swtchart/pull/621)
+
 ## 1.6.33
 * Added ABIF metadata: user, instrument, date to header data. [OpenChrom#927](https://github.com/OpenChrom/openchrom/pull/927)
 * Added a new perspective: :dna: Gene Analysis with base caller, targets and sequence. [ChemClipse#3157](https://github.com/eclipse-chemclipse/chemclipse/pull/3157)
