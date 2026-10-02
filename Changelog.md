@@ -1,14 +1,27 @@
 # 1.6
+## 1.6.35
+* Added Peak Alignment (Batch Deconvolution for GC-MS) [OpenChrom#937](https://github.com/OpenChrom/openchrom/pull/937)
+* Added a Shimadzu Kratos AXIMA MALDI-TOF MS converter. [OpenChrom#935](https://github.com/OpenChrom/openchrom/pull/935)
+* Added a MaSC ESCAPE report. [OpenChrom#933](https://github.com/OpenChrom/openchrom/pull/933)
+* Added a MALDI-TOF MS text report. [ChemClipse#3177](https://github.com/eclipse-chemclipse/chemclipse/pull/3177)
+* Added mass spectrum filters for centroided MALDI-TOF MS. [ChemClipse#3174](https://github.com/eclipse-chemclipse/chemclipse/pull/3174)
+* Added mass spectrum identification for profile spectra with picked peaks. [ChemClipse#3172](https://github.com/eclipse-chemclipse/chemclipse/pull/3172)
+* Added synonyms to the MALDI-TOF MS perspective. [ChemClipse#3169](https://github.com/eclipse-chemclipse/chemclipse/pull/3169)
+* Added next peak hotkey to targets. [ChemClipse#3168](https://github.com/eclipse-chemclipse/chemclipse/pull/3168)
+* Fixed wrong Pareto distance in MS comparators. [ChemClipse#3175](https://github.com/eclipse-chemclipse/chemclipse/pull/3175)
+* Fixed nominal mass spectra comparators being displayed in MALDI-TOF MS. [ChemClipse#3176](https://github.com/eclipse-chemclipse/chemclipse/pull/3176)
+* Fixed update behavior with multiple MALDI-TOF MS tabs open. [ChemClipse#3173](https://github.com/eclipse-chemclipse/chemclipse/pull/3173) [#3170](https://github.com/eclipse-chemclipse/chemclipse/pull/3170)
+* Fixed MALDI-TOF MS peak list not updating for ions or loaded peaks. [ChemClipse#3171](https://github.com/eclipse-chemclipse/chemclipse/pull/3171)
+* Performance improvements. [SWTChart#623](https://github.com/eclipse-swtchart/swtchart/pull/623), [SWTChart#624](https://github.com/eclipse-swtchart/swtchart/pull/624) [SWTChart#622](https://github.com/eclipse-swtchart/swtchart/pull/622), [ChemClipse#3165](https://github.com/eclipse-chemclipse/chemclipse/pull/3165), [ChemClipse#3164](https://github.com/eclipse-chemclipse/chemclipse/pull/3164)
+
 ## 1.6.34
-* Add ABIF well data to the UI [OpenChrom#929](https://github.com/OpenChrom/openchrom/pull/929)
-* More ABIF metadata [OpenChrom#928](https://github.com/OpenChrom/openchrom/pull/928)
-* Repaint the plot area while the PCA selection is dragged [ChemClipse#3163](https://github.com/eclipse-chemclipse/chemclipse/pull/3163)
-* Repaint the plot area when the hovered time range is updated [ChemClipse#3162](https://github.com/eclipse-chemclipse/chemclipse/pull/3162)
-* Fix a crash when the MS database does not define spectrum type [ChemClipse#3161](https://github.com/eclipse-chemclipse/chemclipse/pull/3161)
-* Add an option to handle the TandemMS daughter ion separately on nominal [ChemClipse#3160](https://github.com/eclipse-chemclipse/chemclipse/pull/3160)
-* Validate the project name before asking the workspace root [ChemClipse#3159](https://github.com/eclipse-chemclipse/chemclipse/pull/3159)
-* Reset the perspectives which are hidden on startup [ChemClipse#3158](https://github.com/eclipse-chemclipse/chemclipse/pull/3158)
-* Repaint on mouse move only while a position marker is drawn [SWTChart#621](https://github.com/eclipse-swtchart/swtchart/pull/621)
+* Added more ABIF metadata fields. [OpenChrom#928](https://github.com/OpenChrom/openchrom/pull/928), [OpenChrom#929](https://github.com/OpenChrom/openchrom/pull/929)
+* Fixed a crash when the MS database does not define spectrum type. [ChemClipse#3161](https://github.com/eclipse-chemclipse/chemclipse/pull/3161)
+* Added an option to handle the TandemMS daughter ion separately on nominal. [ChemClipse#3160](https://github.com/eclipse-chemclipse/chemclipse/pull/3160)
+* Added a warning when user chooses invalid project names. [ChemClipse#3159](https://github.com/eclipse-chemclipse/chemclipse/pull/3159)
+* Fixed Data Explorer not initializing correctly at times. [ChemClipse#3158](https://github.com/eclipse-chemclipse/chemclipse/pull/3158)
+* Added experimental read support for `.mzPeak`. [ChemClipse#3072](https://github.com/eclipse-chemclipse/chemclipse/pull/3072)
+* Performance improvements. [ChemClipse#3163](https://github.com/eclipse-chemclipse/chemclipse/pull/3163), [ChemClipse#3162](https://github.com/eclipse-chemclipse/chemclipse/pull/3162), [SWTChart#621](https://github.com/eclipse-swtchart/swtchart/pull/621)
 
 ## 1.6.33
 * Added ABIF metadata: user, instrument, date to header data. [OpenChrom#927](https://github.com/OpenChrom/openchrom/pull/927)
