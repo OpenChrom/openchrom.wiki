@@ -3,11 +3,11 @@
 The CSV (character separated values) file format for chromatography coupled with mass spectrometric detectors is structured in the following way:
 
 ```csv
-RT(milliseconds);RT(minutes) - NOT USED BY IMPORT;RI;15;16;17;18;19;...
-5190;0.0865;0.0;170.0;735.0;1378.0;7122.0;0.0;...
+RT(milliseconds),RT(minutes),RI,15,16,17,18,19,...
+5190,0.0865,0.0,170.0,735.0,1378.0,7122.0,0.0,...
 ```
 
-Loaded into a spreadshirt with separator `;` it results in:
+Loaded into a spreadsheet with separator `,` it results in:
 
 | RT(milliseconds) | RT(minutes) - NOT USED BY IMPORT | RI | 15 | 16 | 17 | 18 | 19 |
 |------------------|----------------------------------|----|----|----|----|----|----|
