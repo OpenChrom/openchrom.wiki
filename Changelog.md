@@ -1,4 +1,18 @@
 # 1.6
+## 1.6.36
+* Added a ChemServer HPLC-DAD/VWD import converter. [OpenChrom#942](https://github.com/OpenChrom/openchrom/pull/942),
+* Added support for ChemServer `.m` process methods. [ChemClipse#3185](https://github.com/eclipse-chemclipse/chemclipse/pull/3185), [ChemClipse#3184](https://github.com/eclipse-chemclipse/chemclipse/pull/3184)
+* Added a CDC Microbenet export to profile and centroided mass spectra. [OpenChrom#938](https://github.com/OpenChrom/openchrom/pull/938)
+* Added support for `.mzPeak` in chunked layout. [ChemClipse#3183](https://github.com/eclipse-chemclipse/chemclipse/pull/3183)
+* Added MS Numpress support to the `.mzPeak` reader. [ChemClipse#3186](https://github.com/eclipse-chemclipse/chemclipse/pull/3186)
+* Added a literature reference to the MaSC ESCAPE report. [ChemClipse#3180](https://github.com/eclipse-chemclipse/chemclipse/pull/3180)
+* Added Baseline Correction with Asymmetric Least Squares (AsLS) Smoothing. [ChemClipse#3179](https://github.com/eclipse-chemclipse/chemclipse/pull/3179)
+* Added MALDI-TOF mass spectra :scissors: edge trimming. [ChemClipse#3178](https://github.com/eclipse-chemclipse/chemclipse/pull/3178)
+* Fixed `.mzPeak` TIC when multiple chromatograms were stored. [ChemClipse#3181](https://github.com/eclipse-chemclipse/chemclipse/pull/3181)
+* Fixed retention time from HP ChemServer `.cdf` exports. [OpenChrom#940](https://github.com/OpenChrom/openchrom/pull/940)
+* Fixed zooming into narrow peaks with large abundance. [SWTChart#626](https://github.com/eclipse-swtchart/swtchart/pull/626)
+* Performance improvements. [SWTChart#627](https://github.com/eclipse-swtchart/swtchart/pull/627), [SWTChart#625](https://github.com/eclipse-swtchart/swtchart/pull/625)
+
 ## 1.6.35
 * Added Peak Alignment (Batch Deconvolution for GC-MS) [OpenChrom#937](https://github.com/OpenChrom/openchrom/pull/937)
 * Added a Shimadzu Kratos AXIMA MALDI-TOF MS converter. [OpenChrom#935](https://github.com/OpenChrom/openchrom/pull/935)
