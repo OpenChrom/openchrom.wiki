@@ -1,4 +1,19 @@
 # 1.6
+## 1.6.37
+* Added a dynamic setting to the Delete Targets filter. [ChemClipse#3206](https://github.com/eclipse-chemclipse/chemclipse/pull/3206)
+* Added a sigmoid threshold peak picker. [ChemClipse#3205](https://github.com/eclipse-chemclipse/chemclipse/pull/3205)
+* Added additional error logging for third-party libraries. [ChemClipse#3201](https://github.com/eclipse-chemclipse/chemclipse/pull/3201)
+* Added batch processing for MALDI-TOF MS. [ChemClipse#3193](https://github.com/eclipse-chemclipse/chemclipse/pull/3193)
+* Added a peak detector as proposed by Vivo-Truyols. [ChemClipse#3191](https://github.com/eclipse-chemclipse/chemclipse/pull/3191), [ChemClipse#3190](https://github.com/eclipse-chemclipse/chemclipse/pull/3190)
+* Fixed editor crashes when icons are missing. [ChemClipse#3198](https://github.com/eclipse-chemclipse/chemclipse/pull/3198)
+* Fixed PDF report generating empty files when append is checked. [ChemClipse#3200](https://github.com/eclipse-chemclipse/chemclipse/pull/3200)
+* Fixed corrupted installations when using the application updater. [ChemClipse#](https://github.com/eclipse-chemclipse/chemclipse/pull/3195)
+* Fixed File Identifier not aborting during spectra comparison. [ChemClipse#3194](https://github.com/eclipse-chemclipse/chemclipse/pull/3194)
+* Fixed a missing icon for the :blue_book: Literature part. [ChemClipse#3187](https://github.com/eclipse-chemclipse/chemclipse/pull/3187)
+* Fixed MS libraries not getting searched for synonyms. [ChemClipse#3188](https://github.com/eclipse-chemclipse/chemclipse/pull/3188) [ChemClipse#3189](https://github.com/eclipse-chemclipse/chemclipse/pull/3189)
+* Removed chromatogram chart compression by default. [ChemClipse#3207](https://github.com/eclipse-chemclipse/chemclipse/pull/3207)
+* Performance improvements. [SWTChart#633](https://github.com/eclipse-swtchart/swtchart/pull/633), [SWTChart#632](https://github.com/eclipse-swtchart/swtchart/pull/632), [SWTChart#631](https://github.com/eclipse-swtchart/swtchart/pull/631), [ChemClipse#3203](https://github.com/eclipse-chemclipse/chemclipse/pull/3203), [ChemClipse#3199](https://github.com/eclipse-chemclipse/chemclipse/pull/3199)
+
 ## 1.6.36
 * Added a ChemServer HPLC-DAD/VWD import converter. [OpenChrom#942](https://github.com/OpenChrom/openchrom/pull/942),
 * Added support for ChemServer `.m` process methods. [ChemClipse#3185](https://github.com/eclipse-chemclipse/chemclipse/pull/3185), [ChemClipse#3184](https://github.com/eclipse-chemclipse/chemclipse/pull/3184)
