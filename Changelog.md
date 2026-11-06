@@ -1,4 +1,16 @@
 # 1.6
+## 1.6.40
+* Fixed a problem of installing plug-ins after using an in-application update. [OpenChrom#977](https://github.com/OpenChrom/openchrom/pull/977)
+* Fixed progress and cancelling of the Remove Empty Scans filter. [ChemClipse#3265](https://github.com/eclipse-chemclipse/chemclipse/pull/3265)
+* Fixed progress and cancelling of the Subtract chromatogram filter [ChemClipse#3262](https://github.com/eclipse-chemclipse/chemclipse/pull/3262)
+* Fixed mzPeak inconsistent data after scan removal. [ChemClipse#3264](https://github.com/eclipse-chemclipse/chemclipse/pull/3264)
+* Fixed mzPeak performance. [ChemClipse#3263](https://github.com/eclipse-chemclipse/chemclipse/pull/3263) [ChemClipse#3260](https://github.com/eclipse-chemclipse/chemclipse/pull/3260) [ChemClipse#3259](https://github.com/eclipse-chemclipse/chemclipse/pull/3259)
+* Fixed inconsistent progress bars. [ChemClipse#3258](https://github.com/eclipse-chemclipse/chemclipse/pull/3258)
+* Fixed a crash when importing SRM data in mzML. [ChemClipse#3256](https://github.com/eclipse-chemclipse/chemclipse/pull/3256)
+* Fixed chromatogram not marking as edited when changing target labels. [ChemClipse#3253](https://github.com/eclipse-chemclipse/chemclipse/pull/3253)
+* Added  support for JCAMP-DX from Bruker CompassXport. [ChemClipse#3257](https://github.com/eclipse-chemclipse/chemclipse/pull/3257)
+* Added experimental mzPeak export [ChemClipse#3254](https://github.com/eclipse-chemclipse/chemclipse/pull/3254)
+
 ## 1.6.39
 * Added a BLAST database downloader. [ChemClipse#3241](https://github.com/eclipse-chemclipse/chemclipse/pull/3241)
 * Added more vector graphics icons for high-resolution screens. [ChemClipse#3239](https://github.com/eclipse-chemclipse/chemclipse/pull/3239)
