@@ -1,4 +1,13 @@
 # 1.6
+## 1.6.41
+* Fixed consecutive progress bars. [ChemClipse#3295](https://github.com/eclipse-chemclipse/chemclipse/pull/3295) [ChemClipse#3294](https://github.com/eclipse-chemclipse/chemclipse/pull/3294) [ChemClipse#3293](https://github.com/eclipse-chemclipse/chemclipse/pull/3293) [ChemClipse#3292](https://github.com/eclipse-chemclipse/chemclipse/pull/3292) [ChemClipse#3291](https://github.com/eclipse-chemclipse/chemclipse/pull/3291) [ChemClipse#3290](https://github.com/eclipse-chemclipse/chemclipse/pull/3290) [ChemClipse#3287](https://github.com/eclipse-chemclipse/chemclipse/pull/3287) [ChemClipse#3286](https://github.com/eclipse-chemclipse/chemclipse/pull/3286) [ChemClipse#3285](https://github.com/eclipse-chemclipse/chemclipse/pull/3285) [ChemClipse#3282](https://github.com/eclipse-chemclipse/chemclipse/pull/3282) [ChemClipse#3277](https://github.com/eclipse-chemclipse/chemclipse/pull/3277) [ChemClipse#3266](https://github.com/eclipse-chemclipse/chemclipse/pull/3266) [OpenChrom#985](https://github.com/OpenChrom/openchrom/pull/985)
+* Added progress bars to text-based file formats. [ChemClipse#3284](https://github.com/eclipse-chemclipse/chemclipse/pull/3284)
+* Added progress bars to mzData converter. [ChemClipse#3288](https://github.com/eclipse-chemclipse/chemclipse/pull/3288)
+* Fixed distorted mzML sample names from msconvert. [ChemClipse#3283](https://github.com/eclipse-chemclipse/chemclipse/pull/3283)
+* Fixed negative abundance getting cut off from imported peaks. [ChemClipse#3274](https://github.com/eclipse-chemclipse/chemclipse/pull/3274)
+* Fixed JMol structures being rendered in 2D. [OpenChrom#986](https://github.com/OpenChrom/openchrom/pull/986)
+* Removed web-based molecule image generators. [ChemClipse#3279](https://github.com/eclipse-chemclipse/chemclipse/pull/3279)
+
 ## 1.6.40
 * Fixed a problem of installing plug-ins after using an in-application update. [OpenChrom#977](https://github.com/OpenChrom/openchrom/pull/977)
 * Fixed progress and cancelling of the Remove Empty Scans filter. [ChemClipse#3265](https://github.com/eclipse-chemclipse/chemclipse/pull/3265)
