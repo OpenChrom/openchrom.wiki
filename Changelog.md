@@ -1,4 +1,22 @@
 # 1.6
+## 1.6.42
+* Added support for HPLC-DAD peaks into PCA. [ChemClipse#3296](https://github.com/eclipse-chemclipse/chemclipse/pull/3296)
+* Added a quantifier filter for ISTD to adjust compensation factors. [ChemClipse#3303](https://github.com/eclipse-chemclipse/chemclipse/pull/3303)
+* Added a Bruker timsTOF `.tdf` converter. [OpenChrom#991](https://github.com/OpenChrom/openchrom/pull/991)
+* Added a Bruker Ion Trap `.yep` converter. [OpenChrom#993](https://github.com/OpenChrom/openchrom/pull/993)
+* Added a new color palette Okabe-Ito. [ChemClipse#3304](https://github.com/eclipse-chemclipse/chemclipse/pull/3304)
+* Added MSn and ion mobility to mzMLb reader. [OpenChrom#](https://github.com/OpenChrom/openchrom/pull/992)
+* Added transparency to the application icon. [OpenChrom#](https://github.com/OpenChrom/openchrom/pull/994)
+* Fixed mzML history being read twice. [ChemClipse#3297](https://github.com/eclipse-chemclipse/chemclipse/pull/3297)
+* Fixed mzML retention time precision on import. [ChemClipse#3299](https://github.com/eclipse-chemclipse/chemclipse/pull/3299)
+* Fixed zero value removal filter filling gaps when there is not enough signal. [ChemClipse#3301](https://github.com/eclipse-chemclipse/chemclipse/pull/3301)
+* Fixed the SCIEX `.wiff` converter. [OpenChrom#82](https://github.com/OpenChrom/openchrom/issues/82) [OpenChrom#750](https://github.com/OpenChrom/openchrom/issues/750) [OpenChrom#452](https://github.com/OpenChrom/openchrom/issues/452)
+* Fixed progress bars. [OpenChrom#987](https://github.com/OpenChrom/openchrom/pull/987) [OpenChrom#988](https://github.com/OpenChrom/openchrom/pull/988) [OpenChrom#995](https://github.com/OpenChrom/openchrom/pull/995) [OpenChrom#996](https://github.com/OpenChrom/openchrom/pull/996) [OpenChrom#998](https://github.com/OpenChrom/openchrom/pull/998) [OpenChrom#1002](https://github.com/OpenChrom/openchrom/pull/1002) [OpenChrom#1001](https://github.com/OpenChrom/openchrom/pull/1001)
+* Fixed a crash when opening large mzMLb files. [OpenChrom#990](https://github.com/OpenChrom/openchrom/pull/990)
+* Fixed crashes in mzMLb import/export. [OpenChrom#999](https://github.com/OpenChrom/openchrom/pull/999) [OpenChrom#1000](https://github.com/OpenChrom/openchrom/pull/1000)
+* Fixed AMDIS (external) not aborting when the user cancels. [OpenChrom#1003](https://github.com/OpenChrom/openchrom/pull/1003)
+* Performance improvements [ChemClipse#3302](https://github.com/eclipse-chemclipse/chemclipse/pull/3302)
+
 ## 1.6.41
 * Fixed consecutive progress bars. [ChemClipse#3295](https://github.com/eclipse-chemclipse/chemclipse/pull/3295) [ChemClipse#3294](https://github.com/eclipse-chemclipse/chemclipse/pull/3294) [ChemClipse#3293](https://github.com/eclipse-chemclipse/chemclipse/pull/3293) [ChemClipse#3292](https://github.com/eclipse-chemclipse/chemclipse/pull/3292) [ChemClipse#3291](https://github.com/eclipse-chemclipse/chemclipse/pull/3291) [ChemClipse#3290](https://github.com/eclipse-chemclipse/chemclipse/pull/3290) [ChemClipse#3287](https://github.com/eclipse-chemclipse/chemclipse/pull/3287) [ChemClipse#3286](https://github.com/eclipse-chemclipse/chemclipse/pull/3286) [ChemClipse#3285](https://github.com/eclipse-chemclipse/chemclipse/pull/3285) [ChemClipse#3282](https://github.com/eclipse-chemclipse/chemclipse/pull/3282) [ChemClipse#3277](https://github.com/eclipse-chemclipse/chemclipse/pull/3277) [ChemClipse#3266](https://github.com/eclipse-chemclipse/chemclipse/pull/3266) [OpenChrom#985](https://github.com/OpenChrom/openchrom/pull/985)
 * Added progress bars to text-based file formats. [ChemClipse#3284](https://github.com/eclipse-chemclipse/chemclipse/pull/3284)
