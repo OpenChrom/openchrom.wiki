@@ -1,7 +1,9 @@
 # 1.6
 ## 1.6.44
+* Added user process settings to MALDI and general preferences. [ChemClipse#3332](https://github.com/eclipse-chemclipse/chemclipse/pull/3332)
 * Fixed sorting of high-resolution ions in scan table. [ChemClipse#3331](https://github.com/eclipse-chemclipse/chemclipse/pull/3331)
 * Fixed mass spectra library reporting saving when export was impossible. [ChemClipse#3324](https://github.com/eclipse-chemclipse/chemclipse/pull/3324)
+* Performance improvements [ChemClipse#3335](https://github.com/eclipse-chemclipse/chemclipse/pull/3335) [ChemClipse#3334](https://github.com/eclipse-chemclipse/chemclipse/pull/3334) [ChemClipse#3333](https://github.com/eclipse-chemclipse/chemclipse/pull/3333)
 
 ## 1.6.43
 * Added chart axis move and stretchers using mouse buttons. [SWTChart#639](https://github.com/eclipse-swtchart/swtchart/pull/639)
