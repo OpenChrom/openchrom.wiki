@@ -3,6 +3,8 @@
 * Added user process settings to MALDI and general preferences. [ChemClipse#3332](https://github.com/eclipse-chemclipse/chemclipse/pull/3332)
 * Fixed sorting of high-resolution ions in scan table. [ChemClipse#3331](https://github.com/eclipse-chemclipse/chemclipse/pull/3331)
 * Fixed mass spectra library reporting saving when export was impossible. [ChemClipse#3324](https://github.com/eclipse-chemclipse/chemclipse/pull/3324)
+* Fixed MALDI toolbar process method creation and :red_circle: recording. [ChemClipse#3336](https://github.com/eclipse-chemclipse/chemclipse/pull/3336)
+* Fixed <kbd>CTRL</kbd> + <kbd>3</kbd> commands not working on reload. [ChemClipse#3337](https://github.com/eclipse-chemclipse/chemclipse/pull/3337)
 * Performance improvements [ChemClipse#3335](https://github.com/eclipse-chemclipse/chemclipse/pull/3335) [ChemClipse#3334](https://github.com/eclipse-chemclipse/chemclipse/pull/3334) [ChemClipse#3333](https://github.com/eclipse-chemclipse/chemclipse/pull/3333)
 
 ## 1.6.43
