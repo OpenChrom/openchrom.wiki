@@ -1,4 +1,30 @@
 # 1.6
+## 1.6.44
+* Fixed sorting of high-resolution ions in scan table. [ChemClipse#3331](https://github.com/eclipse-chemclipse/chemclipse/pull/3331)
+* Fixed mass spectra library reporting saving when export was impossible. [ChemClipse#3324](https://github.com/eclipse-chemclipse/chemclipse/pull/3324)
+
+## 1.6.43
+* Added chart axis move and stretchers using mouse buttons. [SWTChart#639](https://github.com/eclipse-swtchart/swtchart/pull/639)
+* Added directory creation, file deletion, copy and rename to the Data Explorer. [ChemClipse#3307](https://github.com/eclipse-chemclipse/chemclipse/pull/3307) [ChemClipse#3308](https://github.com/eclipse-chemclipse/chemclipse/pull/3308) [ChemClipse#3310](https://github.com/eclipse-chemclipse/chemclipse/pull/3310)
+* Added a Y-axis unit for chromatograms when available. [ChemClipse#3309](https://github.com/eclipse-chemclipse/chemclipse/pull/3309)
+* Added a processor menu blacklist to trim the user interface. [ChemClipse#3315](https://github.com/eclipse-chemclipse/chemclipse/pull/3315)
+* Added copy and paste for process method entries. [ChemClipse#3316](https://github.com/eclipse-chemclipse/chemclipse/pull/3316)
+* Added a setting to ignore certain m/z when labeling unknowns. [ChemClipse#3318](https://github.com/eclipse-chemclipse/chemclipse/pull/3318)
+* Added MSn support when reading from mzML. [ChemClipse#3319](https://github.com/eclipse-chemclipse/chemclipse/pull/3319)
+* Added a mass shifter for MALDI-TOF MS spectra. [ChemClipse#3322](https://github.com/eclipse-chemclipse/chemclipse/pull/3322)
+* Added MSn related fields to .msp export. [ChemClipse#3325](https://github.com/eclipse-chemclipse/chemclipse/pull/3325)
+* Fixed mouse move area selection if <kbd>Shift</kbd> is pressed. [SWTChart#638](https://github.com/eclipse-swtchart/swtchart/pull/638)
+* Fixed a crash in chromatogram heatmap. [ChemClipse#3312](https://github.com/eclipse-chemclipse/chemclipse/pull/3312)
+* Fixed a crash in peak traces. [ChemClipse#3314](https://github.com/eclipse-chemclipse/chemclipse/pull/3314)
+* Fixed triple quad ion transitions being truncated to nominal mass. [ChemClipse#3300](https://github.com/eclipse-chemclipse/chemclipse/pull/3300)
+* Fixed unrelated standalone mass spectrum filters being displayed for chromatograms. [ChemClipse#3317](https://github.com/eclipse-chemclipse/chemclipse/pull/3317)
+* Fixed saving mass spectra as file not reporting success. [ChemClipse#3320](https://github.com/eclipse-chemclipse/chemclipse/pull/3320)
+* Fixed ion transitions not being kept after centroidization. [ChemClipse#3321](https://github.com/eclipse-chemclipse/chemclipse/pull/3321)
+* Fixed Targets, Scan Chart/Table displaying empty RI/RT/Scan info on standalone mass spectra and added precursor ion. [ChemClipse#3327](https://github.com/eclipse-chemclipse/chemclipse/pull/3327)
+* Fixed a crash when switching between high-resolution ions in mass spectrum editor. [ChemClipse#3329](https://github.com/eclipse-chemclipse/chemclipse/pull/3329)
+* Fixed non-MSn ions not being searchable in scan table. [ChemClipse#3330](https://github.com/eclipse-chemclipse/chemclipse/pull/3330)
+* Performance improvements [OpenChrom#1007](https://github.com/OpenChrom/openchrom/pull/1007)
+
 ## 1.6.42
 * Added support for HPLC-DAD peaks into PCA. [ChemClipse#3296](https://github.com/eclipse-chemclipse/chemclipse/pull/3296)
 * Added a quantifier filter for ISTD to adjust compensation factors. [ChemClipse#3303](https://github.com/eclipse-chemclipse/chemclipse/pull/3303)
