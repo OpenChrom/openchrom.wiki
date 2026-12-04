@@ -1,11 +1,21 @@
 # 1.6
 ## 1.6.44
 * Added user process settings to MALDI and general preferences. [ChemClipse#3332](https://github.com/eclipse-chemclipse/chemclipse/pull/3332)
+* Added JMol preferences and polished rendering. [OpenChrom#1017](https://github.com/OpenChrom/openchrom/pull/1017)
+* Added profile vs. centroided mass spectrum type from `.cdf` files. [OpenChrom#1014](https://github.com/OpenChrom/openchrom/pull/1014)
+* Added intensity units for `.cdf` files. [OpenChrom#1013](https://github.com/OpenChrom/openchrom/pull/1013)
+* Added a :warning: flag for quantitation outside min/max area. [ChemClipse#3360](https://github.com/eclipse-chemclipse/chemclipse/pull/3360)
+* Added help preferences. [ChemClipse#3355](https://github.com/eclipse-chemclipse/chemclipse/pull/3355)
+* Added support for JCAMP-DX ion mobility spectra. [ChemClipse#3350](https://github.com/eclipse-chemclipse/chemclipse/pull/3350)
+* Added support for more subvariants of JCAMP-DX IR and NMR. [ChemClipse#3345](https://github.com/eclipse-chemclipse/chemclipse/pull/3345)
 * Fixed sorting of high-resolution ions in scan table. [ChemClipse#3331](https://github.com/eclipse-chemclipse/chemclipse/pull/3331)
 * Fixed mass spectra library reporting saving when export was impossible. [ChemClipse#3324](https://github.com/eclipse-chemclipse/chemclipse/pull/3324)
 * Fixed MALDI toolbar process method creation and :red_circle: recording. [ChemClipse#3336](https://github.com/eclipse-chemclipse/chemclipse/pull/3336)
-* Fixed <kbd>CTRL</kbd> + <kbd>3</kbd> commands not working on reload. [ChemClipse#3337](https://github.com/eclipse-chemclipse/chemclipse/pull/3337)
-* Performance improvements [ChemClipse#3335](https://github.com/eclipse-chemclipse/chemclipse/pull/3335) [ChemClipse#3334](https://github.com/eclipse-chemclipse/chemclipse/pull/3334) [ChemClipse#3333](https://github.com/eclipse-chemclipse/chemclipse/pull/3333)
+* Fixed last chromatogram export folders not getting stored. [ChemClipse#3362](https://github.com/eclipse-chemclipse/chemclipse/pull/3362)
+* Fixed a crash when opening HPLC-FLD files. [ChemClipse#3359](https://github.com/eclipse-chemclipse/chemclipse/pull/3359)
+* Fixed stalls with NIST (external) in batch processing. [ChemClipse#3343](https://github.com/eclipse-chemclipse/chemclipse/pull/3343)
+* Fixed MALDI-TOF MS processor toolbar and macro recording. [ChemClipse#3336](https://github.com/eclipse-chemclipse/chemclipse/pull/3336)
+* Performance improvements [ChemClipse#3335](https://github.com/eclipse-chemclipse/chemclipse/pull/3335) [ChemClipse#3334](https://github.com/eclipse-chemclipse/chemclipse/pull/3334) [ChemClipse#3333](https://github.com/eclipse-chemclipse/chemclipse/pull/3333) [ChemClipse#3361](https://github.com/eclipse-chemclipse/chemclipse/pull/3361) [ChemClipse#3354](https://github.com/eclipse-chemclipse/chemclipse/pull/3354) [ChemClipse#](https://github.com/eclipse-chemclipse/chemclipse/pull/3349) [ChemClipse#3353](https://github.com/eclipse-chemclipse/chemclipse/pull/3353) [ChemClipse#3346](https://github.com/eclipse-chemclipse/chemclipse/pull/3346) [ChemClipse#3341](https://github.com/eclipse-chemclipse/chemclipse/pull/3341)
 
 ## 1.6.43
 * Added chart axis move and stretchers using mouse buttons. [SWTChart#639](https://github.com/eclipse-swtchart/swtchart/pull/639)
