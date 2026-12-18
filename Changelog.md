@@ -1,4 +1,18 @@
 # 1.6
+## 1.6.46 :christmas_tree: 
+* Added support for 3D fluorimetry from Thermo `.gaml` files. [OpenChrom#1040](https://github.com/OpenChrom/openchrom/pull/1040) [ChemClipse#3436](https://github.com/eclipse-chemclipse/chemclipse/pull/3436)
+* Added a reader for `.mgf` files as mass spectra with more optional fields. [OpenChrom#1038](https://github.com/OpenChrom/openchrom/pull/1038) [OpenChrom#1039](https://github.com/OpenChrom/openchrom/pull/1039)
+* Added a sum formula calculator from high-res m/z. [OpenChrom#1037](https://github.com/OpenChrom/openchrom/pull/1037)
+* Added a converter for Shimadzu LabSolutions TOC `*.tlx` and `*.pkt` files. [OpenChrom#1036](https://github.com/OpenChrom/openchrom/pull/1036)
+* Added an MS identification target report as `.csv`. [ChemClipse#3429](https://github.com/eclipse-chemclipse/chemclipse/pull/3429)
+* Added support for labelled FT-IR peaks [ChemClipse#3416](https://github.com/eclipse-chemclipse/chemclipse/pull/3416)
+* Added FT-IR band identification. [ChemClipse#3418](https://github.com/eclipse-chemclipse/chemclipse/pull/3418)
+* Fixed the CHROMuLAN installer entry. [OpenChrom#1035](https://github.com/OpenChrom/openchrom/pull/1035)
+* Fixed a crash in mass spectrum library editor. [ChemClipse#3433](https://github.com/eclipse-chemclipse/chemclipse/pull/3433) [ChemClipse#3435](https://github.com/eclipse-chemclipse/chemclipse/pull/3435) [ChemClipse#3434](https://github.com/eclipse-chemclipse/chemclipse/pull/3434)
+* Fixed chromatogram baseline with intensity zero always being displayed. [ChemClipse#3431](https://github.com/eclipse-chemclipse/chemclipse/pull/3431)
+* Fixed a crash when restoring processor settings on panels with tables. [ChemClipse#3430](https://github.com/eclipse-chemclipse/chemclipse/pull/3430)
+* Fixed visual polish problems with the UI theme. [ChemClipse#3428](https://github.com/eclipse-chemclipse/chemclipse/pull/3428) [ChemClipse#3427](https://github.com/eclipse-chemclipse/chemclipse/pull/3427) [ChemClipse#3426](https://github.com/eclipse-chemclipse/chemclipse/pull/3426) [ChemClipse#3424](https://github.com/eclipse-chemclipse/chemclipse/pull/3424) [ChemClipse#3425](https://github.com/eclipse-chemclipse/chemclipse/pull/3425) [ChemClipse#3422](https://github.com/eclipse-chemclipse/chemclipse/pull/3422) [ChemClipse#3423](https://github.com/eclipse-chemclipse/chemclipse/pull/3423) [ChemClipse#3421](https://github.com/eclipse-chemclipse/chemclipse/pull/3421) [ChemClipse#3420](https://github.com/eclipse-chemclipse/chemclipse/pull/3420) [ChemClipse#3419](https://github.com/eclipse-chemclipse/chemclipse/pull/3419) [ChemClipse#3415](https://github.com/eclipse-chemclipse/chemclipse/pull/3415)
+
 ## 1.6.45
 * Fixed chart legend not updating on button press. [SWTChart#645](https://github.com/eclipse-swtchart/swtchart/pull/645)
 * Fixed area for negative intensity in chromatograms. [SWTChart#642](https://github.com/eclipse-swtchart/swtchart/pull/642) [ChemClipse#3381](https://github.com/eclipse-chemclipse/chemclipse/pull/3381)
